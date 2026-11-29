@@ -20,18 +20,6 @@
     ],
     "WaveSpeed": [
       {
-        "key": "abb0f495a22e4db27e5b42588e2b04004f310e21",
-        "url": "https://wavespeed.ai/blog/posts/ai-video-generation-models-2026/",
-        "date": "2026-11-22",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
-      {
-        "key": "f5d6ab9cd0c4c40e56fd9d92275109de05ee06a4",
-        "url": "https://wavespeed.ai/blog/posts/longcat-avatar-is-live-on-wavespeedai-ultra-realistic-lip-synced-avatar-videos-up-to-2-minutes/",
-        "date": "2026-11-21",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
-      {
         "key": "48fb092bc7cd53190becfdec01f32a96ccccb7c5",
         "url": "https://wavespeed.ai/blog/posts/wavespeedai-vs-kie-ai-comparison/",
         "date": "2026-11-23",
@@ -46,12 +34,6 @@
     ],
     "WeShop AI": [],
     "Atlas Cloud": [
-      {
-        "key": "c03bc16e4f516e22fca1f26ea0bb05759fc4baf1",
-        "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
-        "date": "2026-11-22T05:12:23.660Z",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
       {
         "key": "6bd9c5fa1c623c71981992d3d632dfee92f8b6a6",
         "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
@@ -246,24 +228,6 @@
     ],
     "Higgsfield": [
       {
-        "key": "2d80c710ec8a0f6450aa51fa2d0051c2d43544d5",
-        "url": "https://higgsfield.ai/blog/best-text-to-video-ai-generators",
-        "date": "2026-11-21T17:52:00.000Z",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
-      {
-        "key": "022ae214b5d9645d4bb1c407b00781d36adc1884",
-        "url": "https://higgsfield.ai/blog/seedance-unlimited",
-        "date": "2026-11-21T15:03:00.000Z",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
-      {
-        "key": "d8a7408d8ef1a3d7aebb9d5ccdfa0a73456fe76a",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-11-21",
-        "reportedAt": "2026-11-22T07:57:05.617Z"
-      },
-      {
         "key": "85d434374bc831ba0e6c886d16a2ca07e3aa873f",
         "url": "https://higgsfield.ai/blog/news",
         "date": "2026-11-23",
@@ -316,6 +280,24 @@
         "url": "https://higgsfield.ai/blog/higgsfield-black-friday-market",
         "date": "2026-11-27T13:26:00.000Z",
         "reportedAt": "2026-11-28T08:52:33.362Z"
+      },
+      {
+        "key": "c676d366849a141a9f9b76c4cc5520cbfb75f485",
+        "url": "https://higgsfield.ai/blog/best-ai-video-makers-for-youtube",
+        "date": "2026-11-28T16:47:00.000Z",
+        "reportedAt": "2026-11-29T08:40:39.095Z"
+      },
+      {
+        "key": "41e4af31f0b542de2861f88f6cf5773c281ec16e",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-11-28T16:47:00.000Z",
+        "reportedAt": "2026-11-29T08:40:39.095Z"
+      },
+      {
+        "key": "80006088cea36cd26734d84089921dc8a148bfae",
+        "url": "https://higgsfield.ai/blog/best-ai-photography-tools-for-ecommerce-in-2026",
+        "date": "Nov 28, 2026",
+        "reportedAt": "2026-11-29T08:40:39.095Z"
       }
     ]
   }
