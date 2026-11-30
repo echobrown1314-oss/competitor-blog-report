@@ -18,28 +18,9 @@
         "reportedAt": "2026-11-24T10:51:10.914Z"
       }
     ],
-    "WaveSpeed": [
-      {
-        "key": "48fb092bc7cd53190becfdec01f32a96ccccb7c5",
-        "url": "https://wavespeed.ai/blog/posts/wavespeedai-vs-kie-ai-comparison/",
-        "date": "2026-11-23",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
-      {
-        "key": "864a66e0d2d869608c9d3db5ae883d810b51f8fd",
-        "url": "https://wavespeed.ai/blog/posts/wavespeedai-vs-lovart-comparison/",
-        "date": "2026-11-23",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      }
-    ],
+    "WaveSpeed": [],
     "WeShop AI": [],
     "Atlas Cloud": [
-      {
-        "key": "6bd9c5fa1c623c71981992d3d632dfee92f8b6a6",
-        "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
-        "date": "2026-11-23T00:47:09.784Z",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
       {
         "key": "66549b73066968c23734d4122ae05e8052630648",
         "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
@@ -57,30 +38,6 @@
       }
     ],
     "Pollo AI": [
-      {
-        "key": "ae67169b6c586164824b1d9efccabadfb8e01168",
-        "url": "https://pollo.ai/hub/ai-photo-editor-free-no-sign-up",
-        "date": "Nov 23, 2026",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
-      {
-        "key": "f37237188b5662afdf3d1cdd23e1456fa8caf17a",
-        "url": "https://pollo.ai/hub/best-ai-photo-editors-online-free-no-restrictions",
-        "date": "Nov 23, 2026",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
-      {
-        "key": "4cd47d41c4b6cdf5a53900896ead41c972b80472",
-        "url": "https://pollo.ai/hub/how-to-expand-an-image",
-        "date": "Nov 23, 2026",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
-      {
-        "key": "2ba2543ddc225eeaf26169ee1a649fc0a725a8b9",
-        "url": "https://pollo.ai/hub/how-to-create-a-gta-6-video-without-recording-gameplay",
-        "date": "Nov 23, 2026",
-        "reportedAt": "2026-11-23T08:57:00.300Z"
-      },
       {
         "key": "db8f649fcfa087399e88fdb0270823d108e712ef",
         "url": "https://pollo.ai/hub/everygen-ai-alternatives",
@@ -224,6 +181,42 @@
         "url": "https://pollo.ai/hub/capcut-mcp-alternatives",
         "date": "Nov 26, 2026",
         "reportedAt": "2026-11-27T09:37:27.385Z"
+      },
+      {
+        "key": "918d44d415fa8df7f295694051008c23d5ee6d1f",
+        "url": "https://pollo.ai/hub/ai-saas-ad-prompts-product-demos-social-campaigns",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "9d03432e08b68dcc4b9fd0e058a59d62fb2579a7",
+        "url": "https://pollo.ai/hub/midjourney-vs-canva",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "6abd42727718bc6ebb4c57d8350c868ca9cc812a",
+        "url": "https://pollo.ai/hub/invideo-mcp-review",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "73e7bae0314a6340b00eda278f75dedd8ecdb059",
+        "url": "https://pollo.ai/hub/pollo-mcp-vs-invideo-mcp",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "13f45502b35176218e2f81b3302ae9d820737740",
+        "url": "https://pollo.ai/hub/invideo-mcp-alternatives",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "a6ae78cdf3533b8526a096240b767a70a8b5f218",
+        "url": "https://pollo.ai/hub/openart-mcp-review",
+        "date": "Nov 30, 2026",
+        "reportedAt": "2026-11-30T09:46:55.426Z"
       }
     ],
     "Higgsfield": [
