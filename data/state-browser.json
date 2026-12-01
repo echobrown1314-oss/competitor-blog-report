@@ -10,15 +10,33 @@
       }
     ],
     "Topview": [],
-    "DataCamp": [
+    "DataCamp": [],
+    "WaveSpeed": [
       {
-        "key": "6d9f626f4150dd90070fd995f4fd7374d0cde317",
-        "url": "https://www.datacamp.com/blog/glm-5-4-vs-claude-opus-5-5",
-        "date": "November 24, 2026",
-        "reportedAt": "2026-11-24T10:51:10.914Z"
+        "key": "3f015e3a8080dfbadbc2ac0b4fecb3e78a2bd9b6",
+        "url": "https://wavespeed.ai/blog/posts/best-runwayml-alternatives-2026/",
+        "date": "2026-12-01",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "ca1519c5b11b537b094ebcc61ee2b83208de64da",
+        "url": "https://wavespeed.ai/blog/posts/gemini-omni-flash-vs-seedance-2-kling-3/",
+        "date": "2026-12-01",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "1f9594d144841ce3fb95e013771820878d7b7dcc",
+        "url": "https://wavespeed.ai/blog/posts/kling-3-0-omni-explained/",
+        "date": "2026-12-01",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "af2b1a6a9a2ac3258b4bd935df7743dd317ea249",
+        "url": "https://wavespeed.ai/blog/posts/where-to-try-happyhorse-1-0/",
+        "date": "2026-12-01",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
       }
     ],
-    "WaveSpeed": [],
     "WeShop AI": [],
     "Atlas Cloud": [
       {
@@ -38,18 +56,6 @@
       }
     ],
     "Pollo AI": [
-      {
-        "key": "db8f649fcfa087399e88fdb0270823d108e712ef",
-        "url": "https://pollo.ai/hub/everygen-ai-alternatives",
-        "date": "Nov 24, 2026",
-        "reportedAt": "2026-11-24T10:51:10.914Z"
-      },
-      {
-        "key": "8446fbd1cc63045e717177fc8169a3651427c2f5",
-        "url": "https://pollo.ai/hub/ai-video-editor-online-free",
-        "date": "Nov 23, 2026",
-        "reportedAt": "2026-11-24T10:51:10.914Z"
-      },
       {
         "key": "9050bd607508273ae7d09de94c483eb6a5d6b56f",
         "url": "https://pollo.ai/hub/ai-food-photography-prompts-restaurants-delivery-brands",
@@ -217,15 +223,15 @@
         "url": "https://pollo.ai/hub/openart-mcp-review",
         "date": "Nov 30, 2026",
         "reportedAt": "2026-11-30T09:46:55.426Z"
+      },
+      {
+        "key": "ea8298261e5996698063f454393e5d0849ea6ac1",
+        "url": "https://pollo.ai/hub/ai-video-prompts-camera-angles-cinematic-movement",
+        "date": "Dec 1, 2026",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "85d434374bc831ba0e6c886d16a2ca07e3aa873f",
-        "url": "https://higgsfield.ai/blog/news",
-        "date": "2026-11-23",
-        "reportedAt": "2026-11-24T10:51:10.914Z"
-      },
       {
         "key": "5701db856e0b3434227890d2a55e5836bc29cfb2",
         "url": "https://higgsfield.ai/blog/10-best-ai-lip-sync-tools-for-any-language-2026",
@@ -291,6 +297,12 @@
         "url": "https://higgsfield.ai/blog/best-ai-photography-tools-for-ecommerce-in-2026",
         "date": "Nov 28, 2026",
         "reportedAt": "2026-11-29T08:40:39.095Z"
+      },
+      {
+        "key": "73c474b0d91c9c97d746bc09fcae9acd5604e3b3",
+        "url": "https://higgsfield.ai/blog/best-ai-video-tools-for-brand-marketing-videos-in-2026",
+        "date": "Dec 1, 2026",
+        "reportedAt": "2026-12-01T17:18:10.309Z"
       }
     ]
   }
