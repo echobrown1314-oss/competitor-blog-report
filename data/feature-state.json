@@ -130,7 +130,7 @@
       {
         "id": "8bd607640ae6a74fa42be353347735f680fdd1cc",
         "title": "Canvas",
-        "url": "https://higgsfield.ai/canvas",
+        "url": "https://higgsfield.ai/es/canvas",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
@@ -180,18 +180,18 @@
         "id": "36c00591bfcd05064aa6fef6935dd87b68328a2c",
         "title": "Skill",
         "url": "https://www.flova.ai/en/skill/",
-        "lastmod": "2026-11-10T03:13:02.460Z",
+        "lastmod": "2026-12-02T14:51:26.017Z",
         "publishedAt": "",
-        "updatedAt": "2026-11-10T03:13:02.460Z",
+        "updatedAt": "2026-12-02T14:51:26.017Z",
         "canonicalKey": "flova.ai/skill"
       },
       {
         "id": "da5948162c254fbb846e788414c253c4f8c05c8e",
         "title": "Agent CLI",
         "url": "https://www.flova.ai/en/agent-cli/",
-        "lastmod": "2026-11-10T03:13:02.460Z",
+        "lastmod": "2026-12-02T14:51:26.017Z",
         "publishedAt": "",
-        "updatedAt": "2026-11-10T03:13:02.460Z",
+        "updatedAt": "2026-12-02T14:51:26.017Z",
         "canonicalKey": "flova.ai/agent-cli"
       },
       {
@@ -411,7 +411,7 @@
         "url": "https://www.topview.ai/image-character-swap",
         "lastmod": "2026-04-23",
         "publishedAt": "2026",
-        "updatedAt": "Tue, 10 Nov 2026 08:10:05 GMT",
+        "updatedAt": "2026-04-23",
         "canonicalKey": "topview.ai/image-character-swap"
       },
       {
@@ -454,18 +454,18 @@
         "id": "ed5e8440d6af277d50e65833c82805095382d602",
         "title": "AI Image Generator",
         "url": "https://www.topview.ai/ai-image-generator",
-        "lastmod": "2026-10-09T03:30:21Z",
+        "lastmod": "2026-12-02T03:38:43Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-10-09T03:30:21Z",
+        "updatedAt": "2026-12-02T03:38:43Z",
         "canonicalKey": "topview.ai/ai-image-generator"
       },
       {
         "id": "9b49fd78d5219283dff382a7cf1ac03f5acbfd29",
         "title": "Motion Studio",
         "url": "https://www.topview.ai/motion-studio",
-        "lastmod": "2026-10-09T03:30:21Z",
+        "lastmod": "2026-12-02T03:38:43Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-10-09T03:30:21Z",
+        "updatedAt": "2026-12-02T03:38:43Z",
         "canonicalKey": "topview.ai/motion-studio"
       },
       {
@@ -492,7 +492,7 @@
         "url": "https://www.topview.ai/topview-skill",
         "lastmod": "",
         "publishedAt": "2026",
-        "updatedAt": "Tue, 10 Nov 2026 07:58:59 GMT",
+        "updatedAt": "",
         "canonicalKey": "topview.ai/topview-skill"
       },
       {
@@ -500,8 +500,8 @@
         "title": "Video Character Swap",
         "url": "https://www.topview.ai/video-character-swap",
         "lastmod": "",
-        "publishedAt": "2026-07-16",
-        "updatedAt": "Tue, 10 Nov 2026 07:56:58 GMT",
+        "publishedAt": "2026-09-20T11:52:28Z",
+        "updatedAt": "",
         "canonicalKey": "topview.ai/video-character-swap"
       },
       {
