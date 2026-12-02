@@ -16,6 +16,7 @@ const MAKEVIRAL_TEMPLATES = "https://www.makeviral.ai/templates?sort=new";
 const MAKEVIRAL_BLOG = "https://www.makeviral.ai/blog";
 const DETAIL_PAGE_LIMIT = 25;
 const WINDOW_MS = 24 * 60 * 60 * 1000;
+const TEMPLATE_SOURCE_KEYS = new Set(['mediaio-video', 'mediaio-image', 'makeviral-templates']);
 
 function parseEnv(text) {
   const env = {};
@@ -129,10 +130,12 @@ function normalizeEffectItems(items, category) {
     const name = normalizeText(item.name);
     const image = item.image ? new URL(item.image, MEDIA_IO_EFFECTS) : null;
     const imagePath = image ? `${image.origin}${image.pathname}` : "";
+    const detailUrl = new URL("create", MEDIA_IO_EFFECTS);
+    detailUrl.searchParams.set("uni_fun_code", id);
     return {
       id: `${category}:${id}`,
       name: name || id,
-      url: MEDIA_IO_EFFECTS,
+      url: detailUrl.toString(),
       category,
       signature: stableHash(`${name}\n${imagePath}`),
       detail: ""
@@ -415,7 +418,7 @@ function enqueueEvent(state, event) {
 function sourceScanIsRecent(sourceState, now) {
   if (!sourceState?.lastSuccessfulScanAt) return false;
   const lastScan = Date.parse(sourceState.lastSuccessfulScanAt);
-  return Number.isFinite(lastScan) && now.getTime() - lastScan <= WINDOW_MS + 15 * 60 * 1000;
+  return Number.isFinite(lastScan) && now.getTime() - lastScan <= WINDOW_MS;
 }
 
 function eventForItem(sourceKey, item, kind, generatedAt, reason, precision = "observed") {
@@ -465,7 +468,12 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
     };
     nextItems[item.id] = record;
 
-    if (!previous) {
+    if (!previous && TEMPLATE_SOURCE_KEYS.has(sourceKey)) {
+      if (!baseline && recentComparison) {
+        enqueueEvent(state, eventForItem(sourceKey, record, 'new', generatedAt, '与上次成功快照相比，新模板首次出现在官方目录'));
+        changedCount += 1;
+      }
+    } else if (!previous) {
       const publish = publishedWithinWindow(item.publishedAt, generatedAt);
       if (item.publishedAt && publish.fresh) {
         enqueueEvent(state, eventForItem(sourceKey, record, "published", generatedAt, "官网详情页的 datePublished 落在监测窗口内", publish.precision));
@@ -477,7 +485,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
         enqueueEvent(state, eventForItem(sourceKey, record, "new", generatedAt, "目录中新出现该条目；详情页没有可解析的发布日期"));
         changedCount += 1;
       }
-    } else {
+    } else if (!TEMPLATE_SOURCE_KEYS.has(sourceKey)) {
       const publish = publishedWithinWindow(item.publishedAt, generatedAt);
       const modified = publishedWithinWindow(item.modifiedAt, generatedAt);
       const modifiedChanged = item.modifiedAt && previous.modifiedAt && item.modifiedAt !== previous.modifiedAt && modified.fresh;
@@ -510,72 +518,19 @@ function cleanOldReported(state, now) {
   }
 }
 
-function renderReport(state, generatedAt, errors) {
-  const windowStart = new Date(generatedAt.getTime() - WINDOW_MS);
-  const events = state.pending;
-  const lines = [
-    "# AI 竞品玩法上新日报",
-    "",
-    `监测窗口：${dateTimeInBeijing(windowStart)} 至 ${dateTimeInBeijing(generatedAt)}（北京时间）`,
-    "",
-    `待发送变化：${events.length} 项`,
-    ""
-  ];
-
-  if (!events.length) lines.push("过去 24 小时未发现可确认的新玩法或页面更新。", "");
-  const groupedEvents = events.reduce((groups, event) => {
-    (groups[event.sourceName] ||= []).push(event);
-    return groups;
-  }, {});
-  for (const [sourceName, sourceEvents] of Object.entries(groupedEvents)) {
-    lines.push(`## ${sourceName}（${sourceEvents.length}）`);
-    for (const event of sourceEvents) {
-      lines.push(`- **${event.kind}**：${event.name}`);
-      lines.push(`  - 信号：${event.reason}`);
-      lines.push(`  - 日期：${event.date}${event.precision === "day" ? "（官网仅标自然日，按北京时间今日/昨日归档）" : ""}`);
-      if (event.detectedAt && Date.parse(event.detectedAt) < windowStart.getTime()) {
-        lines.push(`  - 补发：首次发现于 ${dateTimeInBeijing(new Date(event.detectedAt))}（此前钉钉发送未完成）`);
-      }
-      if (event.detail) lines.push(`  - 摘要：${event.detail}`);
-      lines.push(`  - ${event.url}`);
-    }
-    lines.push("");
-  }
-  if (errors.length) {
-    lines.push("## 监测状态", "");
-    for (const error of errors) lines.push(`- ${error}`);
-    lines.push("");
-  }
-  lines.push("说明：Media.io 目录没有公开到分钟的发布时间，按每日快照差分确认；MakeViral 模板优先读取详情页结构化日期。首次运行只建基线，不把存量目录算作上新。", "");
-  return lines.join("\n");
+function templateLaunchEvents(state) {
+  return state.pending.filter((event) => TEMPLATE_SOURCE_KEYS.has(event.sourceKey)
+    && ['新上架', '新发现'].includes(event.kind));
 }
 
-function renderDingTalkText(state, generatedAt, errors) {
-  const events = state.pending;
-  const lines = [
-    "AI 竞品玩法上新日报",
-    `监测窗口：${dateTimeInBeijing(new Date(generatedAt.getTime() - WINDOW_MS))} - ${dateTimeInBeijing(generatedAt)}（北京时间）`,
-    `变化：${events.length} 项`,
-    ""
-  ];
-  if (!events.length) lines.push("过去 24 小时未发现可确认的新玩法或页面更新。", "");
-  for (const event of events.slice(0, 55)) {
-    lines.push(`${event.sourceName}｜${event.kind}：${event.name}`);
-    lines.push(`信号：${event.reason}`);
-    if (event.date) lines.push(`日期：${event.date}${event.precision === "day" ? "（自然日精度）" : ""}`);
-    if (event.detectedAt && Date.parse(event.detectedAt) < generatedAt.getTime() - WINDOW_MS) {
-      lines.push(`补发：首次发现于 ${dateTimeInBeijing(new Date(event.detectedAt))}`);
-    }
-    if (event.detail) lines.push(`摘要：${event.detail}`);
-    lines.push(event.url, "");
-  }
-  if (events.length > 55) lines.push(`另有 ${events.length - 55} 项，详见仓库内 data/effects-report-latest.md。`, "");
-  if (errors.length) {
-    lines.push("监测状态：");
-    for (const error of errors) lines.push(`- ${error}`);
-  }
-  lines.push("注：首次运行只建基线；Media.io 按目录差分，MakeViral 读取模板详情日期。详报见 GitHub Actions 产物/仓库文件。");
-  return lines.join("\n").slice(0, 19000);
+function renderReport(state) {
+  const events = templateLaunchEvents(state);
+  if (!events.length) return '无\n';
+  return events.map((event) => event.sourceName + '｜' + event.name + '\n' + event.url).join('\n\n') + '\n';
+}
+
+function renderDingTalkText(state) {
+  return renderReport(state).trimEnd();
 }
 
 async function sendToDingTalk(text, env) {
@@ -711,13 +666,13 @@ async function main() {
     await browser.close().catch(() => {});
   }
 
-  const markdown = renderReport(state, generatedAt, status);
+  const markdown = renderReport(state);
   await fs.writeFile(REPORT_FILE, markdown, "utf8");
   await saveState(state);
 
   let sendResult;
   try {
-    sendResult = await sendToDingTalk(renderDingTalkText(state, generatedAt, status), env);
+    sendResult = await sendToDingTalk(renderDingTalkText(state), env);
   } catch (error) {
     console.error(`[钉钉发送失败] ${error instanceof Error ? error.message : String(error)}`);
     process.exitCode = 1;
