@@ -32,8 +32,12 @@ jobs:
           }
           const content = [
             "【模拟测试｜非真实上新】",
+            "",
             "Media.io 图片特效｜Take Photo with Santa",
-            "https://www.media.io/ai/effect/create?uni_fun_code=effects_image_take_photo_with_santa"
+            "https://www.media.io/ai/effect/create?uni_fun_code=effects_image_take_photo_with_santa",
+            "",
+            "MakeViral 趋势模板｜Stones to Castle AI Trend",
+            "https://www.makeviral.ai/templates/stones-to-castle-ai-trend"
           ].join("\n");
           const response = await fetch(url, {
             method: "POST",
