@@ -8,7 +8,7 @@ const DATA_DIR = path.join(ROOT, "data");
 const STATE_FILE = path.join(DATA_DIR, "effects-state.json");
 const REPORT_FILE = path.join(DATA_DIR, "effects-report-latest.md");
 const TIME_ZONE = "Asia/Shanghai";
-const MEDIA_IO_EFFECTS = "https://www.media.io/ai/zh/effect/";
+const MEDIA_IO_EFFECTS = "https://www.media.io/ai/effect/";
 const MEDIA_IO_HOME = "https://www.media.io/";
 const MEDIA_IO_CHANGELOG = "https://www.media.io/whats-new.html";
 const MAKEVIRAL_HOME = "https://www.makeviral.ai/";
@@ -151,6 +151,11 @@ async function waitForEffects(page) {
   );
 }
 
+async function clickMediaIoImageTab(page) {
+  const imageTab = page.getByText(/^(?:(?:AI\s+)?Images?(?:\s+Effects?)?|Photos?(?:\s+Effects?)?)$/i).first();
+  await imageTab.click({ timeout: 10000 });
+}
+
 async function scrapeMediaIo(context) {
   const page = await context.newPage();
   try {
@@ -162,7 +167,7 @@ async function scrapeMediaIo(context) {
       image: element.querySelector("img")?.getAttribute("src") || ""
     })));
 
-    await page.getByText("图片", { exact: true }).click({ timeout: 10000 });
+    await clickMediaIoImageTab(page);
     await waitForEffects(page);
     const imageRaw = await page.evaluate(() => [...document.querySelectorAll(".effect-item[effect-id]")].map((element) => ({
       id: element.getAttribute("effect-id"),
@@ -573,10 +578,10 @@ async function main() {
 
   const browser = await chromium.launch({ headless: true, args: ["--no-sandbox", "--disable-dev-shm-usage"] });
   const context = await browser.newContext({
-    locale: "zh-CN",
+    locale: "en-US",
     timezoneId: TIME_ZONE,
     userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
-    extraHTTPHeaders: { "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.7" }
+    extraHTTPHeaders: { "Accept-Language": "en-US,en;q=0.9" }
   });
 
   try {
