@@ -1,0 +1,50 @@
+name: DingTalk Sample Template Message
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+      DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+    steps:
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - name: Send simulated template example
+        run: |
+          node --input-type=module <<'NODE'
+          import crypto from "node:crypto";
+          if (!process.env.DINGTALK_WEBHOOK) throw new Error("DINGTALK_WEBHOOK is not configured");
+          const url = new URL(process.env.DINGTALK_WEBHOOK);
+          const secret = process.env.DINGTALK_SECRET || "";
+          if (secret) {
+            const timestamp = Date.now();
+            url.searchParams.set("timestamp", String(timestamp));
+            url.searchParams.set("sign", crypto.createHmac("sha256", secret).update(String(timestamp) + "\n" + secret).digest("base64"));
+          }
+          const content = [
+            "【模拟测试｜非真实上新】",
+            "Media.io 图片特效｜Take Photo with Santa",
+            "https://www.media.io/ai/zh/effect/create?uni_fun_code=effects_image_take_photo_with_santa"
+          ].join("\n");
+          const response = await fetch(url, {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ msgtype: "text", text: { content } }),
+            signal: AbortSignal.timeout(20000)
+          });
+          const result = await response.json();
+          if (!response.ok || result.errcode !== 0) {
+            throw new Error("DingTalk rejected sample: HTTP " + response.status + ", errcode " + result.errcode);
+          }
+          console.log(content);
+          console.log("DingTalk send success");
+          NODE
