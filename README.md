@@ -127,3 +127,14 @@ DRY_RUN_DINGTALK=1
 - `Imagine.art`
 - `InVideo`
 
+## Media.io / MakeViral 玩法上新监测
+
+新增独立日报工作流 `.github/workflows/competitor-effects-daily.yml`，每天北京时间 09:00 运行，并把结果发到同一组钉钉机器人：
+
+- Media.io：AI 特效视频/图片目录、首页 `What's New` 卡片、官方版本历史。
+- MakeViral：按官方模板目录的 `sort=new` 顺序识别模板，检查详情页 `datePublished` / `dateModified`；同时监控首页工具入口和官方博客文章。
+
+首次运行建立存量基线，不会把已有条目批量报成上新。Media.io 特效卡片没有单条上架时间，按相邻成功快照差分；官方版本历史和 MakeViral 博客使用页面标出的日期。自然日精度的日期会在日报中标注。若钉钉发送失败，变化保存在 `data/effects-state.json` 的待发送队列中，下次运行重试。
+
+本工作流复用已有 GitHub Actions Secrets：`DINGTALK_WEBHOOK`、`DINGTALK_SECRET`。本地执行命令：`npm run run:effects`。
+
