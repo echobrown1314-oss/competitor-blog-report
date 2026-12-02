@@ -308,12 +308,13 @@ async function scrapeMakeViralFeatureLinks(context) {
           name: name || url.pathname,
           url: url.toString(),
           category: "feature",
-          signature: stableHash(`${url.pathname}\n${name}`),
+          signatureText: `${url.pathname}
+${name}`,
           detail: ""
         }];
       });
     });
-    if (!items.length) throw new Error("首页没有返回可用的工具/玩法入口");
+    for (const item of items) { item.signature = stableHash(item.signatureText); delete item.signatureText; } if (!items.length) throw new Error("首页没有返回可用的工具/玩法入口");
     return items;
   } finally {
     await page.close().catch(() => {});
@@ -498,7 +499,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
     currentCount: items.length,
     lastSuccessfulScanAt: generatedAt.toISOString()
   };
-  if (baseline) errors.push(`${sourceInfo(sourceKey).name}：首次基线 ${items.length} 项`);
+  
   return changedCount;
 }
 
@@ -684,8 +685,8 @@ async function main() {
     try {
       const featureItems = await scrapeMakeViralFeatureLinks(context);
       successfulSources += 1;
-      const count = mergeSnapshot(state, "makeviral-features", featureItems, generatedAt, status);
-      status.push(`MakeViral 工具/玩法入口：本次 ${featureItems.length} 项`);
+      const prior = state.sources["makeviral-features"]; const count = mergeSnapshot(state, "makeviral-features", featureItems, generatedAt, status);
+      status.push(`MakeViral 工具/玩法入口：本次 ${featureItems.length} 项${!prior?.lastSuccessfulScanAt ? "（基线）" : ""}`);
       if (count > 0) console.log(`[makeviral-features] 新增或变化 ${count} 项`);
     } catch (error) {
       failedSources += 1;
