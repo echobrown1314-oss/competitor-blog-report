@@ -7,6 +7,12 @@
         "url": "https://www.mindvideo.ai/blog/thanksgiving-ai-prompts/",
         "date": "2026-11-27",
         "reportedAt": "2026-11-27T09:37:27.385Z"
+      },
+      {
+        "key": "b8bc5d6a08c4b3553272ed1b553c0930ba1e9fd4",
+        "url": "https://www.mindvideo.ai/blog/ai-christmas-image-prompts/",
+        "date": "2026-12-02",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
       }
     ],
     "Topview": [],
@@ -35,6 +41,18 @@
         "url": "https://wavespeed.ai/blog/posts/where-to-try-happyhorse-1-0/",
         "date": "2026-12-01",
         "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "db3a6070f5ca1c907d6e987528b70ac9c9639460",
+        "url": "https://wavespeed.ai/blog/posts/best-ai-image-generators-2026/",
+        "date": "2026-12-02",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "db1818422b6eb395a7bdfddb2240bdf04f3cc550",
+        "url": "https://wavespeed.ai/blog/posts/best-ideogram-alternative-2026/",
+        "date": "2026-12-02",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
       }
     ],
     "WeShop AI": [],
@@ -47,39 +65,8 @@
       }
     ],
     "TopMediai": [],
-    "JXP": [
-      {
-        "key": "9448e9219e1ffec30968bf078ac1f865aa9c39b3",
-        "url": "https://www.jxp.com/blog/gta-6-filter",
-        "date": "2026-11-25T09:03:51.000Z",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      }
-    ],
+    "JXP": [],
     "Pollo AI": [
-      {
-        "key": "9050bd607508273ae7d09de94c483eb6a5d6b56f",
-        "url": "https://pollo.ai/hub/ai-food-photography-prompts-restaurants-delivery-brands",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      },
-      {
-        "key": "5daa0f2d93a38d4b809d545600658f9a6f0048d8",
-        "url": "https://pollo.ai/hub/best-ai-image-sharpeners",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      },
-      {
-        "key": "045f8a7770b59f15aa7ae1430ff0d958eda5355f",
-        "url": "https://pollo.ai/hub/best-ai-flat-lay-generators",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      },
-      {
-        "key": "9abfdaf70200020ba2bb55ed400d19bbe4dd2f7d",
-        "url": "https://pollo.ai/hub/best-ai-character-generators",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      },
       {
         "key": "0522ef09254d7a26de6c4ee1aaee6a3e2714cbfb",
         "url": "https://pollo.ai/hub/ai-product-video-prompts-ads-listings-social-media",
@@ -229,6 +216,18 @@
         "url": "https://pollo.ai/hub/ai-video-prompts-camera-angles-cinematic-movement",
         "date": "Dec 1, 2026",
         "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "bc1f3d6661e2dfaa179f9f5d14935592590c8b91",
+        "url": "https://pollo.ai/hub/ai-video-transition-prompts-short-form-content",
+        "date": "Dec 2, 2026",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "a27cdf6a820de99e427cbe0f46c862c9d5a8ab70",
+        "url": "https://pollo.ai/hub/best-photo-to-cartoon-ai-converters",
+        "date": "Dec 2, 2026",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
       }
     ],
     "Higgsfield": [
@@ -303,6 +302,36 @@
         "url": "https://higgsfield.ai/blog/best-ai-video-tools-for-brand-marketing-videos-in-2026",
         "date": "Dec 1, 2026",
         "reportedAt": "2026-12-01T17:18:10.309Z"
+      },
+      {
+        "key": "f79fbdbe0e4f9f5a0d7223fa83926aa94517c09e",
+        "url": "https://higgsfield.ai/blog/best-ai-face-swap-tools-2026",
+        "date": "2026-12-02T21:44:00.000Z",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "b946bb39275aedead2cedcc6e9a07a0554b4934e",
+        "url": "https://higgsfield.ai/blog/best-ai-tools-for-game-trailers",
+        "date": "2026-12-02T19:37:00.000Z",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "8555fc10d6e9ad7bd0e182d98dc5d5c5c85a56d7",
+        "url": "https://higgsfield.ai/blog/enterprise-ai-video-tools-2026",
+        "date": "2026-12-02T14:02:00.000Z",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "a56772b87b8377a38e57d231c6d37ad5432a64f8",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-02T14:02:00.000Z",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "5a3593dc92225aac42b62b72cc0a3f278ba033b9",
+        "url": "https://higgsfield.ai/blog/how-to-make-marketing-videos-with-ai-for-your-brand",
+        "date": "Dec 2, 2026",
+        "reportedAt": "2026-12-02T22:39:21.706Z"
       }
     ]
   }

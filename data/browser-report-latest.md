@@ -1,17 +1,23 @@
 # 竞品博客监测日报
 
-生成时间：2026/12/02 01:18（上海）
+生成时间：2026/12/03 06:39（上海）
 
-新增文章总数：6
+新增文章总数：10
 
-## WaveSpeed（4）
-- [7 Best RunwayML Alternatives in 2026: Cheaper, Faster AI Video Generation - WaveSpeed Blog](https://wavespeed.ai/blog/posts/best-runwayml-alternatives-2026/) | 2026-12-01
-- [Gemini Omni Flash vs Seedance 2.0 vs Kling 3.0: Best AI Video Model for Multimodal Creation - WaveSpeed Blog](https://wavespeed.ai/blog/posts/gemini-omni-flash-vs-seedance-2-kling-3/) | 2026-12-01
-- [Kling 3.0 Omni Explained: Multi-Shot Storyboarding, Native Audio, and Where It Beats Veo - WaveSpeed Blog](https://wavespeed.ai/blog/posts/kling-3-0-omni-explained/) | 2026-12-01
-- [Where to Try HappyHorse-1.0: Access and Availability - WaveSpeed Blog](https://wavespeed.ai/blog/posts/where-to-try-happyhorse-1-0/) | 2026-12-01
+## MindVideo（1）
+- [MindVideo AI: All-in-One AI Video Generator & Creative Platform](https://www.mindvideo.ai/blog/ai-christmas-image-prompts/) | 2026-12-02
 
-## Pollo AI（1）
-- [Just a moment...](https://pollo.ai/hub/ai-video-prompts-camera-angles-cinematic-movement) | Dec 1, 2026
+## WaveSpeed（2）
+- [10 Best AI Image Generators in 2026 (Leaderboards + Prices) - WaveSpeed Blog](https://wavespeed.ai/blog/posts/best-ai-image-generators-2026/) | 2026-12-02
+- [8 Best Ideogram Alternatives in 2026 (for Text in Images) - WaveSpeed Blog](https://wavespeed.ai/blog/posts/best-ideogram-alternative-2026/) | 2026-12-02
 
-## Higgsfield（1）
-- [Best AI Video Tools for Brand Marketing Videos in 2026](https://higgsfield.ai/blog/best-ai-video-tools-for-brand-marketing-videos-in-2026) | Dec 1, 2026
+## Pollo AI（2）
+- [Just a moment...](https://pollo.ai/hub/ai-video-transition-prompts-short-form-content) | Dec 2, 2026
+- [Just a moment...](https://pollo.ai/hub/best-photo-to-cartoon-ai-converters) | Dec 2, 2026
+
+## Higgsfield（5）
+- [12 Best AI Face Swap Tools in 2026](https://higgsfield.ai/blog/best-ai-face-swap-tools-2026) | 2026-12-02T21:44:00.000Z
+- [8 Best AI Tools for Game Trailers in 2026](https://higgsfield.ai/blog/best-ai-tools-for-game-trailers) | 2026-12-02T19:37:00.000Z
+- [What AI Video Tools Do Enterprise Teams Actually Use in 2026?](https://higgsfield.ai/blog/enterprise-ai-video-tools-2026) | 2026-12-02T14:02:00.000Z
+- [Comparisons — articles from the Higgsfield blog](https://higgsfield.ai/blog/Comparisons) | 2026-12-02T14:02:00.000Z
+- [How To Make Marketing Videos With AI For Your Brand (Step-by-Step)](https://higgsfield.ai/blog/how-to-make-marketing-videos-with-ai-for-your-brand) | Dec 2, 2026
