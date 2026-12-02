@@ -430,7 +430,7 @@ function eventForItem(sourceKey, item, kind, generatedAt, reason, precision = "o
     name: item.name,
     url: item.url || info.url,
     detail: item.detail || "",
-    date: item.publishedAt || item.modifiedAt || dateTimeInBeijing(generatedAt),
+    date: kind === "published" ? item.publishedAt : item.modifiedAt || dateTimeInBeijing(generatedAt),
     detectedAt: generatedAt.toISOString(),
     reason,
     precision
