@@ -2,6 +2,12 @@ name: DingTalk Sample Template Message
 
 on:
   workflow_dispatch:
+    inputs:
+      send_latest_report:
+        description: Send the latest formatted template report instead of a simulated sample
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -14,14 +20,19 @@ jobs:
       DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
       DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
     steps:
+      - name: Checkout
+        uses: actions/checkout@v5
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
           node-version: "24"
-      - name: Send simulated template example
+      - name: Send template report or simulated example
+        env:
+          SEND_LATEST_REPORT: ${{ inputs.send_latest_report }}
         run: |
           node --input-type=module <<'NODE'
           import crypto from "node:crypto";
+          import fs from "node:fs/promises";
           if (!process.env.DINGTALK_WEBHOOK) throw new Error("DINGTALK_WEBHOOK is not configured");
           const url = new URL(process.env.DINGTALK_WEBHOOK);
           const secret = process.env.DINGTALK_SECRET || "";
@@ -30,15 +41,29 @@ jobs:
             url.searchParams.set("timestamp", String(timestamp));
             url.searchParams.set("sign", crypto.createHmac("sha256", secret).update(String(timestamp) + "\n" + secret).digest("base64"));
           }
-          const content = [
-            "【模拟测试｜非真实上新】",
-            "",
-            "Media.io 图片特效｜Take Photo with Santa",
-            "https://www.media.io/ai/effect/create?uni_fun_code=effects_image_take_photo_with_santa",
-            "",
-            "MakeViral 趋势模板｜Stones to Castle AI Trend",
-            "https://www.makeviral.ai/templates/stones-to-castle-ai-trend"
-          ].join("\n");
+          const now = new Date();
+          const generatedAt = new Intl.DateTimeFormat("zh-CN", {
+            timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit",
+            hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+          }).format(now);
+          const reportDate = new Intl.DateTimeFormat("en-CA", {
+            timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit"
+          }).format(now);
+          const content = process.env.SEND_LATEST_REPORT === "true"
+            ? (await fs.readFile("data/effects-report-latest.md", "utf8")).trimEnd()
+            : [
+                "竞品模板页监测日报（模拟测试｜非真实上新）",
+                `生成时间：${generatedAt}（上海）`,
+                "",
+                "Media.io 图片特效：1 个模板页",
+                `- Take Photo with Santa | ${reportDate}`,
+                "https://www.media.io/ai/effect/create?uni_fun_code=effects_image_take_photo_with_santa",
+                "",
+                "MakeViral 趋势模板：1 个模板页",
+                "- Stones to Castle AI Trend | 2026-10-22",
+                "https://www.makeviral.ai/templates/stones-to-castle-ai-trend"
+              ].join("\n");
+          if (!content) throw new Error("Template report content is empty");
           const response = await fetch(url, {
             method: "POST",
             headers: { "content-type": "application/json" },
