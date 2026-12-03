@@ -438,6 +438,7 @@ function eventForItem(sourceKey, item, kind, generatedAt, reason, precision = "o
     name: item.name,
     url: item.url || info.url,
     detail: item.detail || "",
+    publishedAt: item.publishedAt || "",
     date: kind === "published" ? item.publishedAt : item.modifiedAt || dateTimeInBeijing(generatedAt),
     detectedAt: generatedAt.toISOString(),
     reason,
@@ -528,14 +529,53 @@ function templateLaunchEvents(state) {
     && ['新上架', '新发现'].includes(event.kind));
 }
 
-function renderReport(state) {
-  const events = templateLaunchEvents(state);
-  if (!events.length) return '无\n';
-  return events.map((event) => event.sourceName + '｜' + event.name + '\n' + event.url).join('\n\n') + '\n';
+function reportEventDate(event) {
+  const publishedAt = String(event.publishedAt || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)) return publishedAt;
+  if (publishedAt) {
+    const publishedTimestamp = Date.parse(publishedAt);
+    if (Number.isFinite(publishedTimestamp)) return beijingDate(new Date(publishedTimestamp));
+  }
+
+  const detectedTimestamp = Date.parse(event.detectedAt || "");
+  return Number.isFinite(detectedTimestamp)
+    ? `${beijingDate(new Date(detectedTimestamp))}（监测发现）`
+    : "日期未知";
 }
 
-function renderDingTalkText(state) {
-  return renderReport(state).trimEnd();
+function renderReport(state, generatedAt = new Date()) {
+  const events = templateLaunchEvents(state);
+  const sections = new Map();
+  for (const event of events) {
+    if (!sections.has(event.sourceName)) sections.set(event.sourceName, []);
+    sections.get(event.sourceName).push(event);
+  }
+
+  const lines = [
+    "竞品模板页监测日报",
+    `生成时间：${dateTimeInBeijing(generatedAt)}（上海）`,
+    ""
+  ];
+
+  if (!events.length) {
+    lines.push("无");
+    return `${lines.join("\n")}\n`;
+  }
+
+  for (const [sourceName, sourceEvents] of sections) {
+    lines.push(`${sourceName}：${sourceEvents.length} 个模板页`);
+    for (const event of sourceEvents) {
+      lines.push(`- ${event.name} | ${reportEventDate(event)}`);
+      lines.push(event.url);
+    }
+    lines.push("");
+  }
+
+  return `${lines.join("\n").trimEnd()}\n`;
+}
+
+function renderDingTalkText(state, generatedAt = new Date()) {
+  return renderReport(state, generatedAt).trimEnd();
 }
 
 async function sendToDingTalk(text, env) {
@@ -671,13 +711,13 @@ async function main() {
     await browser.close().catch(() => {});
   }
 
-  const markdown = renderReport(state);
+  const markdown = renderReport(state, generatedAt);
   await fs.writeFile(REPORT_FILE, markdown, "utf8");
   await saveState(state);
 
   let sendResult;
   try {
-    sendResult = await sendToDingTalk(renderDingTalkText(state), env);
+    sendResult = await sendToDingTalk(renderDingTalkText(state, generatedAt), env);
   } catch (error) {
     console.error(`[钉钉发送失败] ${error instanceof Error ? error.message : String(error)}`);
     process.exitCode = 1;
