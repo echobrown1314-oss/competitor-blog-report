@@ -1,74 +1,56 @@
-Media.io 视频特效｜Pet Crystal Celebration
+竞品模板页监测日报
+生成时间：2026/12/03 10:01（上海）
+
+Media.io 视频特效：18 个模板页
+- Pet Crystal Celebration | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_pet_crystal_celebration
-
-Media.io 视频特效｜Pet Holiday Globe
+- Pet Holiday Globe | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_pet_holiday_globe
-
-Media.io 视频特效｜Paws New Runway
+- Paws New Runway | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_paws_new_runway
-
-Media.io 视频特效｜Pet Red Carpet
+- Pet Red Carpet | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_pet_red_carpet
-
-Media.io 视频特效｜Unveiling the Gift
+- Unveiling the Gift | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_unveiling_the_gift
-
-Media.io 视频特效｜Christmas Gifts Revealed
+- Christmas Gifts Revealed | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_christmas_gifts_revealed
-
-Media.io 视频特效｜Christmas Unboxing
+- Christmas Unboxing | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_christmas_unboxing
-
-Media.io 视频特效｜Rotating camera movement
+- Rotating camera movement | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_rotating_camera_movement
-
-Media.io 视频特效｜Dynamic Camera Movement
+- Dynamic Camera Movement | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_dynamic_camera_movement
-
-Media.io 视频特效｜Creative Christmas Products
+- Creative Christmas Products | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_creative_christmas_products
-
-Media.io 视频特效｜Christmas Products
+- Christmas Products | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_christmas_products
-
-Media.io 视频特效｜Santa Claus Gifts
+- Santa Claus Gifts | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_santa_claus_gifts
-
-Media.io 视频特效｜Unboxing a gift
+- Unboxing a gift | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_unboxing_a_gift
-
-Media.io 视频特效｜Santa Toast
+- Santa Toast | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_santa_toast
-
-Media.io 视频特效｜FROST KICK
+- FROST KICK | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_frost_kick
-
-Media.io 视频特效｜Festive Showdown
+- Festive Showdown | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_festive_showdown
-
-Media.io 视频特效｜Snow Mission
+- Snow Mission | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_snow_mission
-
-Media.io 视频特效｜Tavern Christmas
+- Tavern Christmas | 2026-12-03（监测发现）
 https://www.media.io/ai/effect/create?uni_fun_code=effects_video_tavern_christmas
 
-MakeViral 趋势模板｜I Want You Back Dance AI Trend
+MakeViral 趋势模板：7 个模板页
+- I Want You Back Dance AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/i-want-you-back-dance-ai-trend
-
-MakeViral 趋势模板｜Aura Flex AI Trend
+- Aura Flex AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/aura-flex-ai-trend
-
-MakeViral 趋势模板｜Shake It Off Dance AI Trend
+- Shake It Off Dance AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/shake-it-off-dance-ai-trend
-
-MakeViral 趋势模板｜123-78 Dance AI Trend
+- 123-78 Dance AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/boynextdoor-123-78-dance-ai-trend
-
-MakeViral 趋势模板｜He Wanna Pay Full Price AI Trend
+- He Wanna Pay Full Price AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/he-wanna-pay-full-price-ai-trend
-
-MakeViral 趋势模板｜Icy Blue Snowflake AI Trend
+- Icy Blue Snowflake AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/icy-blue-snowflake-ai-portrait
-
-MakeViral 趋势模板｜Sedaya Noch AI Trend
+- Sedaya Noch AI Trend | 2026-12-02
 https://www.makeviral.ai/templates/sedaya-noch-ai-trend
