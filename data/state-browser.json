@@ -56,59 +56,10 @@
       }
     ],
     "WeShop AI": [],
-    "Atlas Cloud": [
-      {
-        "key": "66549b73066968c23734d4122ae05e8052630648",
-        "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
-        "date": "2026-11-24T22:10:30.457Z",
-        "reportedAt": "2026-11-25T09:46:04.657Z"
-      }
-    ],
+    "Atlas Cloud": [],
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "0522ef09254d7a26de6c4ee1aaee6a3e2714cbfb",
-        "url": "https://pollo.ai/hub/ai-product-video-prompts-ads-listings-social-media",
-        "date": "Nov 26, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "47b57950bf13358d500fc31d2fb33f356e05e262",
-        "url": "https://pollo.ai/hub/ai-food-photography-prompts-restaurants-delivery-brands",
-        "date": "Nov 26, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "4ee1dcc291add088bc28e2697c830d5f1fe4a38e",
-        "url": "https://pollo.ai/hub/best-ai-photo-editors-online-free-no-restrictions",
-        "date": "Nov 26, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "44259c6444833387cbbfed3bb83dd80c3290a6db",
-        "url": "https://pollo.ai/hub/best-ai-image-generator-prompts",
-        "date": "Nov 26, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "31b7aa659dac17274285e807dd080fc5748a147f",
-        "url": "https://pollo.ai/hub/free-ai-logo-generator-no-watermark",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "fa4c015aba853ad30ef30ac07b9f86a1671e069c",
-        "url": "https://pollo.ai/hub/best-free-ai-logo-generators-plans-and-paywalls",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "11f814cd44b408b713e36773d5346ae2c8c603c0",
-        "url": "https://pollo.ai/hub/free-text-to-video-ai",
-        "date": "Nov 25, 2026",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
       {
         "key": "4bbe50d29f428da20f7d4b48d5425d6713b74ab6",
         "url": "https://pollo.ai/hub/pollo-mcp-vs-openart-mcp",
@@ -228,39 +179,69 @@
         "url": "https://pollo.ai/hub/best-photo-to-cartoon-ai-converters",
         "date": "Dec 2, 2026",
         "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "54268224fa663234e7e4a6a8ff7fe8acb6f96712",
+        "url": "https://pollo.ai/hub/chatgpt-video-generation-after-sora",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "33d27f76223e45dcb97221be613f5b9f4b382d6f",
+        "url": "https://pollo.ai/hub/how-to-use-seedance-in-chatgpt-and-claude",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "88990ea2047f0f8fcce2229ebc115db0309bc78e",
+        "url": "https://pollo.ai/hub/how-to-use-nano-banana-in-chatgpt-and-claude",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "ce18bfa62bf27fbf82350ccdb30d6906bf923985",
+        "url": "https://pollo.ai/hub/can-chatgpt-create-videos",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "9c0f22e2695b943addbfc865d7e9b32be4cd3dab",
+        "url": "https://pollo.ai/hub/how-to-use-pollo-ai-in-chatgpt",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "a696b1829cc4b6b32001523f49155be796d1bec8",
+        "url": "https://pollo.ai/hub/claude-ai-video-tools-no-setup",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "8b7857c83a59b4ac70cd63ccb41d8381c86e4eb9",
+        "url": "https://pollo.ai/hub/how-to-use-nano-banana-in-chatgpt",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "76adb23a0c24f5ad578caaf599a446928516dd8c",
+        "url": "https://pollo.ai/hub/how-to-animate-an-image-in-claude",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "4218e02c81763410a32b74efe868b9229591ea96",
+        "url": "https://pollo.ai/hub/how-to-animate-an-image-in-chatgpt",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "ffc49a6dc1c6ade82ad34b673e7c5b6d9470c77e",
+        "url": "https://pollo.ai/hub/ai-video-prompt-templates-multilingual-campaigns",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "5701db856e0b3434227890d2a55e5836bc29cfb2",
-        "url": "https://higgsfield.ai/blog/10-best-ai-lip-sync-tools-for-any-language-2026",
-        "date": "2026-11-26T00:00:00.000Z",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "64e25f460945594bf51e0d35a12a7b111e4780b3",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-11-26",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "41467e664a8631133aa76da66c8dc718bc2f9816",
-        "url": "https://higgsfield.ai/blog/best-ways-to-access-magi-2",
-        "date": "2026-11-25T18:24:00.000Z",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "6e0a2ff35d201f04577345df2fe4264dc89d24a1",
-        "url": "https://higgsfield.ai/blog/best-ways-to-access-gemini-omni-flash-2026",
-        "date": "2026-11-25T16:17:00.000Z",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
-      {
-        "key": "0ee0be01c084efbf0a265e7f7a72c1d66870783e",
-        "url": "https://higgsfield.ai/blog/higgsfield-magi-2",
-        "date": "2026-11-25T11:35:00.000Z",
-        "reportedAt": "2026-11-26T09:25:52.704Z"
-      },
       {
         "key": "89a30276e3a0b7789b10fda900d7337047acf7fa",
         "url": "https://higgsfield.ai/blog/best-free-ai-video-generators",
@@ -332,6 +313,54 @@
         "url": "https://higgsfield.ai/blog/how-to-make-marketing-videos-with-ai-for-your-brand",
         "date": "Dec 2, 2026",
         "reportedAt": "2026-12-02T22:39:21.706Z"
+      },
+      {
+        "key": "4f35b0d29775c4bc88267429032ad897bdc3cb3e",
+        "url": "https://higgsfield.ai/blog/best-artlist-alternatives-ai-video-2026",
+        "date": "2026-12-03T20:15:00.000Z",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "df837442ce0dfefb849fe47b09a21049e857bbcd",
+        "url": "https://higgsfield.ai/blog/higgsfield-vs-openart-2026",
+        "date": "2026-12-03T18:28:00.000Z",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "3e15c54dafafc1b1191696271996d7a018aae459",
+        "url": "https://higgsfield.ai/blog/best-ai-video-mcp-servers",
+        "date": "2026-12-03T14:37:00.000Z",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "47f052ded4bd2d327ba1f9539dc0be2eee06a088",
+        "url": "https://higgsfield.ai/blog/best-ai-tools-restaurant-ads-2026",
+        "date": "2026-12-03T14:23:00.000Z",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "bcc0d4509c11596dc184939777b005a74d6ff08e",
+        "url": "https://higgsfield.ai/blog/meet-higgsfield-isekai",
+        "date": "2026-12-03T09:46:00.000Z",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "d56a463ac79808b00e2357de232e89fbfd2db537",
+        "url": "https://higgsfield.ai/blog/how-to-animate-product-photos-with-ai",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "53947b495e370a8f293c4d0a3c3c1231457e5e3a",
+        "url": "https://higgsfield.ai/blog/best-ai-headshot-generators",
+        "date": "Dec 3, 2026",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
+      },
+      {
+        "key": "b1aa998336c1c6ddca0660f1926f30ea4718732f",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-03",
+        "reportedAt": "2026-12-04T02:10:08.553Z"
       }
     ]
   }
