@@ -50,7 +50,20 @@
       }
     ],
     "WeShop AI": [],
-    "Atlas Cloud": [],
+    "Atlas Cloud": [
+      {
+        "key": "74f862dd6b5ac7e51765e980eec6ac3f24ac5944",
+        "url": "https://www.atlascloud.ai/blog/case-studies/seedance-2.0-pricing-full-cost-breakdown-2026",
+        "date": "2026-12-07T08:47:57.998Z",
+        "reportedAt": "2026-12-07T09:44:16.642Z"
+      },
+      {
+        "key": "cd2b54c91d8e09dfdb7b6c170e5b7498e9eef782",
+        "url": "https://www.atlascloud.ai/blog/ai-updates/best-seedance-2-0-prompts-guide",
+        "date": "2026-12-07T08:25:39.491Z",
+        "reportedAt": "2026-12-07T09:44:16.642Z"
+      }
+    ],
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
@@ -239,6 +252,18 @@
         "url": "https://pollo.ai/hub/can-chatgpt-create-videos",
         "date": "Dec 4, 2026",
         "reportedAt": "2026-12-05T08:57:55.554Z"
+      },
+      {
+        "key": "0e50e1eb02d2a4c3bc19db16a33ae64cbfa1e049",
+        "url": "https://pollo.ai/hub/magi-2-review",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-07T09:44:16.642Z"
+      },
+      {
+        "key": "b288c7347423d92ff6c76ec3b8a69380b4eff72b",
+        "url": "https://pollo.ai/hub/how-to-edit-text-in-images-for-free-in-seconds",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-07T09:44:16.642Z"
       }
     ],
     "Higgsfield": [
