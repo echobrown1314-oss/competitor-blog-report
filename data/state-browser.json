@@ -62,47 +62,23 @@
         "url": "https://www.atlascloud.ai/blog/ai-updates/best-seedance-2-0-prompts-guide",
         "date": "2026-12-07T08:25:39.491Z",
         "reportedAt": "2026-12-07T09:44:16.642Z"
+      },
+      {
+        "key": "c5b20eff3a74b993bddc6ac08d5085f4f85300a0",
+        "url": "https://www.atlascloud.ai/blog/ai-updates/seedance-2.0-mini-overview",
+        "date": "2026-12-07T15:21:24.196Z",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "12b03e06d6fbfef21b4b440d8cfb4f13a0251361",
+        "url": "https://www.atlascloud.ai/blog/case-studies/how-to-access-seedance-2-0-api-free",
+        "date": "2026-12-07T15:20:17.375Z",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
       }
     ],
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "918d44d415fa8df7f295694051008c23d5ee6d1f",
-        "url": "https://pollo.ai/hub/ai-saas-ad-prompts-product-demos-social-campaigns",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
-      {
-        "key": "9d03432e08b68dcc4b9fd0e058a59d62fb2579a7",
-        "url": "https://pollo.ai/hub/midjourney-vs-canva",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
-      {
-        "key": "6abd42727718bc6ebb4c57d8350c868ca9cc812a",
-        "url": "https://pollo.ai/hub/invideo-mcp-review",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
-      {
-        "key": "73e7bae0314a6340b00eda278f75dedd8ecdb059",
-        "url": "https://pollo.ai/hub/pollo-mcp-vs-invideo-mcp",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
-      {
-        "key": "13f45502b35176218e2f81b3302ae9d820737740",
-        "url": "https://pollo.ai/hub/invideo-mcp-alternatives",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
-      {
-        "key": "a6ae78cdf3533b8526a096240b767a70a8b5f218",
-        "url": "https://pollo.ai/hub/openart-mcp-review",
-        "date": "Nov 30, 2026",
-        "reportedAt": "2026-11-30T09:46:55.426Z"
-      },
       {
         "key": "ea8298261e5996698063f454393e5d0849ea6ac1",
         "url": "https://pollo.ai/hub/ai-video-prompts-camera-angles-cinematic-movement",
@@ -264,6 +240,72 @@
         "url": "https://pollo.ai/hub/how-to-edit-text-in-images-for-free-in-seconds",
         "date": "Dec 7, 2026",
         "reportedAt": "2026-12-07T09:44:16.642Z"
+      },
+      {
+        "key": "df0c6d91948ad1f852455a370a6484a4ac78396b",
+        "url": "https://pollo.ai/hub/viral-sora-prompts",
+        "date": "Dec 8, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "41d4af047f5f6e33d0823f535b5f664b3471080d",
+        "url": "https://pollo.ai/hub/how-to-use-happywan",
+        "date": "Dec 8, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "be9b15738de8ad6b4f0c9b5c122229eacbd58133",
+        "url": "https://pollo.ai/hub/what-is-happywan",
+        "date": "Dec 8, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "2d95732f866d5dd9dd6a152b0de2fe987bb3bd3a",
+        "url": "https://pollo.ai/hub/how-to-use-midjourney-in-chatgpt",
+        "date": "Dec 8, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "bac272dcab58731e3dcb5da1b24f7a289a4e1afc",
+        "url": "https://pollo.ai/hub/happywan-prompt-guide",
+        "date": "Dec 8, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "133f9cb51385f76041b1bd7dadc9533672ac8b19",
+        "url": "https://pollo.ai/hub/how-to-use-midjourney-in-claude",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "d80385fb1b23c0a244013ce103afc80ec69b3147",
+        "url": "https://pollo.ai/hub/how-to-use-nano-banana-2-in-claude",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "a50eb67797b604f1cbb055f5efe6f813326b0315",
+        "url": "https://pollo.ai/hub/how-to-make-ugc-video-ads-in-claude",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "2813e476fa2ee4dfd94b877be867140a55451b4e",
+        "url": "https://pollo.ai/hub/how-to-make-ai-video-of-photo-without-looking-strange",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "9a67f6856bfaf1edf686d1adbcd260eef5a1b8a0",
+        "url": "https://pollo.ai/hub/how-to-make-video-using-photos-and-music",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "3124fd8b99f8fc2106a659b33faba0e3d15f1c64",
+        "url": "https://pollo.ai/hub/how-to-make-a-video-clearer",
+        "date": "Dec 7, 2026",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
       }
     ],
     "Higgsfield": [
@@ -446,6 +488,18 @@
         "url": "https://higgsfield.ai/blog/best-cinematic-ai-video-generators",
         "date": "2026-12-05T14:50:00.000Z",
         "reportedAt": "2026-12-06T08:48:14.370Z"
+      },
+      {
+        "key": "3fc73f9fb0dec6fb5a2b50cbd97a5019a52e313d",
+        "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
+        "date": "2026-12-07T18:00:00.000Z",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "07bcefd8d1898fe0456f5611bfd37352f06838de",
+        "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield",
+        "date": "2026-12-07T16:46:00.000Z",
+        "reportedAt": "2026-12-08T11:48:59.980Z"
       }
     ]
   }
