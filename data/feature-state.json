@@ -137,31 +137,13 @@
         "canonicalKey": "higgsfield.ai/canvas"
       },
       {
-        "id": "4fdbbc2f10df6c6f4cf60a75ebb59686ae377de9",
-        "title": "Cinematic Video Generator",
-        "url": "https://higgsfield.ai/cinematic-video-generator",
+        "id": "2d2be644c06edd3922d0facea9c6d7f5e1995ec7",
+        "title": "Supercomputer",
+        "url": "https://higgsfield.ai/supercomputer",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "higgsfield.ai/cinematic-video-generator"
-      },
-      {
-        "id": "000b47223aef845bf5eca6c8d9999dfa86f94591",
-        "title": "Upscale",
-        "url": "https://higgsfield.ai/upscale",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "higgsfield.ai/upscale"
-      },
-      {
-        "id": "389b2d96e84a48ab59006d635c2cd2d9f2889eb8",
-        "title": "Character",
-        "url": "https://higgsfield.ai/character",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "higgsfield.ai/character"
+        "canonicalKey": "higgsfield.ai/supercomputer"
       }
     ],
     "LibTV": [
@@ -180,18 +162,18 @@
         "id": "36c00591bfcd05064aa6fef6935dd87b68328a2c",
         "title": "Skill",
         "url": "https://www.flova.ai/en/skill/",
-        "lastmod": "2026-12-03T13:09:23.187Z",
+        "lastmod": "2026-12-09T11:38:23.740Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-03T13:09:23.187Z",
+        "updatedAt": "2026-12-09T11:38:23.740Z",
         "canonicalKey": "flova.ai/skill"
       },
       {
         "id": "da5948162c254fbb846e788414c253c4f8c05c8e",
         "title": "Agent CLI",
         "url": "https://www.flova.ai/en/agent-cli/",
-        "lastmod": "2026-12-03T13:09:23.187Z",
+        "lastmod": "2026-12-09T11:38:23.740Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-03T13:09:23.187Z",
+        "updatedAt": "2026-12-09T11:38:23.740Z",
         "canonicalKey": "flova.ai/agent-cli"
       },
       {
@@ -382,9 +364,9 @@
         "id": "2655f5d0b06c642c1f1d1984a23c3018b0137c0a",
         "title": "AI Avatar",
         "url": "https://www.topview.ai/ai-avatar",
-        "lastmod": "2026-12-03T11:05:27Z",
+        "lastmod": "2026-12-04T09:10:26Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-03T11:05:27Z",
+        "updatedAt": "2026-12-04T09:10:26Z",
         "canonicalKey": "topview.ai/ai-avatar"
       },
       {
@@ -400,9 +382,9 @@
         "id": "578cdb11daed52555ba57a02cfb69d22b4a325aa",
         "title": "Motion Control",
         "url": "https://www.topview.ai/motion-control",
-        "lastmod": "2026-09-28T07:37:36Z",
+        "lastmod": "2026-12-09T06:25:11Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-09-28T07:37:36Z",
+        "updatedAt": "2026-12-09T06:25:11Z",
         "canonicalKey": "topview.ai/motion-control"
       },
       {
@@ -427,9 +409,9 @@
         "id": "8f5d8b8c8513ddbf986c0b78e6231dc92bdc09e1",
         "title": "Image Upscale",
         "url": "https://www.topview.ai/image-upscale",
-        "lastmod": "2026-09-28T07:37:36Z",
+        "lastmod": "2026-12-04T14:23:53Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-09-28T07:37:36Z",
+        "updatedAt": "2026-12-04T14:23:53Z",
         "canonicalKey": "topview.ai/image-upscale"
       },
       {
@@ -500,8 +482,8 @@
         "title": "Video Character Swap",
         "url": "https://www.topview.ai/video-character-swap",
         "lastmod": "",
-        "publishedAt": "2026-09-20T11:52:28Z",
-        "updatedAt": "",
+        "publishedAt": "2026",
+        "updatedAt": "Wed, 09 Dec 2026 12:31:01 GMT",
         "canonicalKey": "topview.ai/video-character-swap"
       },
       {
@@ -1534,15 +1516,6 @@
         "canonicalKey": "artlist.io/ai/avatars"
       },
       {
-        "id": "bf720b7e7cebbe257962b55977e4543e443e7f5b",
-        "title": "Lipsync",
-        "url": "https://artlist.io/artlist.io/ai/lipsync",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "artlist.io/artlist.io/ai/lipsync"
-      },
-      {
         "id": "42ae5f5e7cb009c9dd6935f9a46d1f34381167e9",
         "title": "Dubbing",
         "url": "https://artlist.io/ai/dubbing",
@@ -1552,13 +1525,58 @@
         "canonicalKey": "artlist.io/ai/dubbing"
       },
       {
-        "id": "8b562305a644fae442334e2049faed3a0cc89928",
-        "title": "GPT Image 2",
-        "url": "https://artlist.io/ai/models/gpt-image-2",
+        "id": "6ea844005f51e0a006ed237f984a5741c9bb060d",
+        "title": "3d Model Generator",
+        "url": "https://artlist.io/ai/3d-model-generator",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "artlist.io/ai/models/gpt-image-2"
+        "canonicalKey": "artlist.io/ai/3d-model-generator"
+      },
+      {
+        "id": "c25ef1070ea92987487f9d3e135a6e757db308e4",
+        "title": "Image Editor",
+        "url": "https://artlist.io/ai/image-editor",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/image-editor"
+      },
+      {
+        "id": "b80bfd7e18e3a44a1a9603e0a31983392328b637",
+        "title": "New",
+        "url": "https://image-editor.artlist.io/project/new",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "image-editor.artlist.io/project/new"
+      },
+      {
+        "id": "753a949eb34ca22a778e52c660dfb41f369282fe",
+        "title": "Agent",
+        "url": "https://artlist.io/ai/agent",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/agent"
+      },
+      {
+        "id": "15a5a40b332802d3f425b2400b23e1d9a1bb7954",
+        "title": "Chats",
+        "url": "https://toolkit.artlist.io/chats",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "toolkit.artlist.io/chats"
+      },
+      {
+        "id": "866317f1a6d9fae3527bafbc08c2cc0a86e05753",
+        "title": "Nano Banana 3",
+        "url": "https://artlist.io/ai/models/nano-banana-3",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/models/nano-banana-3"
       },
       {
         "id": "e0294720b145b4b9158613224b8a28f500456f6c",
