@@ -14,9 +14,12 @@ const MEDIA_IO_CHANGELOG = "https://www.media.io/whats-new.html";
 const MAKEVIRAL_HOME = "https://www.makeviral.ai/";
 const MAKEVIRAL_TEMPLATES = "https://www.makeviral.ai/templates?sort=new";
 const MAKEVIRAL_BLOG = "https://www.makeviral.ai/blog";
+const KAPWING_CATALOG = "https://www.kapwing.com/kai/explore";
+const DREAMINA_SITEMAP = "https://dreamina.capcut.com/sitemap.xml";
+const DISCOVERY_SOURCE_KEYS = new Set(["kapwing-templates", "dreamina-templates"]);
 const DETAIL_PAGE_LIMIT = 25;
 const WINDOW_MS = 24 * 60 * 60 * 1000;
-const TEMPLATE_SOURCE_KEYS = new Set(['mediaio-video', 'mediaio-image', 'makeviral-templates']);
+const TEMPLATE_SOURCE_KEYS = new Set(['mediaio-video', 'mediaio-image', 'makeviral-templates', ...DISCOVERY_SOURCE_KEYS]);
 
 function parseEnv(text) {
   const env = {};
@@ -119,6 +122,8 @@ function sourceInfo(sourceKey) {
     "mediaio-whats-new": { name: "Media.io 官网 What's New", url: MEDIA_IO_HOME },
     "mediaio-changelog": { name: "Media.io 版本更新记录", url: MEDIA_IO_CHANGELOG },
     "makeviral-templates": { name: "MakeViral 趋势模板", url: MAKEVIRAL_TEMPLATES },
+    "kapwing-templates": { name: "Kapwing AI 模板", url: KAPWING_CATALOG },
+    "dreamina-templates": { name: "Dreamina AI 玩法页", url: DREAMINA_SITEMAP },
     "makeviral-blog": { name: "MakeViral 官方博客", url: MAKEVIRAL_BLOG },
     "makeviral-features": { name: "MakeViral 工具/玩法入口", url: MAKEVIRAL_HOME }
   }[sourceKey] || { name: sourceKey, url: "" };
@@ -291,6 +296,101 @@ async function scrapeMakeViralTemplates(context) {
     });
     if (!items.length) throw new Error("模板目录没有返回可用条目");
     return items.map((item) => ({ ...item, signature: stableHash(item.signatureText), detail: "" }));
+  } finally {
+    await page.close().catch(() => {});
+  }
+}
+
+
+function templateFromUrl(url, title) {
+  const id = url.pathname.replace(/\/$/, "");
+  return {
+    id,
+    name: normalizeText(title) || id.split("/").at(-1).replace(/-/g, " "),
+    url: new URL(id, url.origin).href,
+    category: "template",
+    signature: stableHash(id)
+  };
+}
+
+async function scrapeKapwingTemplates(context) {
+  const page = await context.newPage();
+  try {
+    await page.goto(KAPWING_CATALOG, { waitUntil: "domcontentloaded", timeout: 30000 });
+    const selector = 'a[href^="/kai/create/"], a[href^="https://www.kapwing.com/kai/create/"]';
+    const cards = page.locator(selector);
+    await cards.first().waitFor({ state: "attached", timeout: 25000 });
+    let links;
+    for (let batch = 0; batch < 10; batch += 1) {
+      links = await cards.evaluateAll((anchors) => anchors.map((anchor) => ({
+        href: anchor.href,
+        title: anchor.querySelector("h2, h3, h4")?.textContent
+          || anchor.getAttribute("aria-label") || anchor.textContent
+      })));
+      if (batch === 9) break;
+      await cards.last().scrollIntoViewIfNeeded();
+      try {
+        await page.waitForFunction(({ selector, count }) =>
+          document.querySelectorAll(selector).length > count,
+        { selector, count: links.length }, { timeout: 3500 });
+      } catch (error) {
+        if (error.name !== "TimeoutError") throw error;
+        break;
+      }
+    }
+    const entries = new Map();
+    for (const { href, title } of links) {
+      const url = new URL(href);
+      if (url.origin !== new URL(KAPWING_CATALOG).origin || !/^\/kai\/create\/[^/]+\/?$/.test(url.pathname)) continue;
+      const item = templateFromUrl(url, title);
+      entries.set(item.id, item);
+    }
+    if (!entries.size) throw new Error("模板目录没有返回可用条目");
+    return [...entries.values()];
+  } finally {
+    await page.close().catch(() => {});
+  }
+}
+
+async function sitemapLocations(request, url) {
+  const response = await request.get(url, { timeout: 30000 });
+  try {
+    if (!response.ok()) throw new Error("站点地图 HTTP " + response.status() + "：" + url);
+    const xml = await response.text();
+    if (!/<(?:sitemapindex|urlset)\b/.test(xml)) throw new Error("站点地图格式异常：" + url);
+    return [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)]
+      .map((match) => new URL(match[1].replaceAll("&amp;", "&"), url));
+  } finally {
+    await response.dispose();
+  }
+}
+
+async function scrapeDreaminaTemplates(context) {
+  const origin = new URL(DREAMINA_SITEMAP).origin;
+  const index = await sitemapLocations(context.request, DREAMINA_SITEMAP);
+  const englishMaps = index.filter((url) => url.origin === origin
+    && /^\/sitemap\/new\/[^/]+\/default\/[^/]+\.xml$/.test(url.pathname));
+  if (!englishMaps.length) throw new Error("未找到英文站点地图");
+  const pages = await mapWithConcurrency(englishMaps, 3,
+    (url) => sitemapLocations(context.request, url.href));
+  const entries = new Map();
+  for (const url of pages.flat()) {
+    if (url.origin !== origin || !/^\/ai-(?:image|video)\/[^/]+\/?$/.test(url.pathname)) continue;
+    const item = templateFromUrl(url);
+    entries.set(item.id, item);
+  }
+  if (!entries.size) throw new Error("英文站点地图没有返回 AI 图片或视频玩法页");
+  return [...entries.values()];
+}
+
+async function readTemplateTitle(context, item) {
+  const page = await context.newPage();
+  try {
+    await page.goto(item.url, { waitUntil: "domcontentloaded", timeout: 12000 });
+    const heading = await page.locator("h1").first().textContent({ timeout: 4000 });
+    return { ...item, name: normalizeText(heading) || item.name };
+  } catch {
+    return item;
   } finally {
     await page.close().catch(() => {});
   }
@@ -475,7 +575,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
     nextItems[item.id] = record;
 
     if (!previous && TEMPLATE_SOURCE_KEYS.has(sourceKey)) {
-      if (!baseline && recentComparison) {
+      if (!baseline && (recentComparison || DISCOVERY_SOURCE_KEYS.has(sourceKey))) {
         enqueueEvent(state, eventForItem(sourceKey, record, 'new', generatedAt, '与上次成功快照相比，新模板首次出现在官方目录'));
         changedCount += 1;
       }
@@ -513,7 +613,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
     currentCount: items.length,
     lastSuccessfulScanAt: generatedAt.toISOString()
   };
-  
+
   return changedCount;
 }
 
@@ -655,6 +755,32 @@ async function main() {
         failedSources += 1;
         status.push(`${sourceInfo(sourceKey).name}采集失败：${error instanceof Error ? error.message : String(error)}`);
         console.log(`[异常] ${sourceKey}：${error instanceof Error ? error.message : String(error)}`);
+      }
+    }
+
+
+    for (const [sourceKey, scrape] of [
+      ["kapwing-templates", scrapeKapwingTemplates],
+      ["dreamina-templates", scrapeDreaminaTemplates]
+    ]) {
+      try {
+        let items = await scrape(context);
+        const prior = state.sources[sourceKey];
+        const oldItems = prior?.items || {};
+        if (sourceKey === "dreamina-templates" && Object.keys(oldItems).length) {
+          const candidates = items.filter((item) => !oldItems[item.id]).slice(0, DETAIL_PAGE_LIMIT);
+          const details = await mapWithConcurrency(candidates, 3,
+            (item) => readTemplateTitle(context, item));
+          const byId = new Map(details.map((item) => [item.id, item]));
+          items = items.map((item) => byId.get(item.id)
+            || (oldItems[item.id] ? { ...item, name: oldItems[item.id].name } : item));
+        }
+        const count = mergeSnapshot(state, sourceKey, items, generatedAt, status);
+        successfulSources += 1;
+        console.log("[" + sourceKey + "] 本次 " + items.length + " 项，" + (prior ? "新发现 " + count + " 项" : "已建立基线"));
+      } catch (error) {
+        failedSources += 1;
+        console.log("[异常] " + sourceKey + "：" + (error instanceof Error ? error.message : String(error)));
       }
     }
 
