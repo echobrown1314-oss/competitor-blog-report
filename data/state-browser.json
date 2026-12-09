@@ -13,30 +13,6 @@
     "DataCamp": [],
     "WaveSpeed": [
       {
-        "key": "3f015e3a8080dfbadbc2ac0b4fecb3e78a2bd9b6",
-        "url": "https://wavespeed.ai/blog/posts/best-runwayml-alternatives-2026/",
-        "date": "2026-12-01",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
-      {
-        "key": "ca1519c5b11b537b094ebcc61ee2b83208de64da",
-        "url": "https://wavespeed.ai/blog/posts/gemini-omni-flash-vs-seedance-2-kling-3/",
-        "date": "2026-12-01",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
-      {
-        "key": "1f9594d144841ce3fb95e013771820878d7b7dcc",
-        "url": "https://wavespeed.ai/blog/posts/kling-3-0-omni-explained/",
-        "date": "2026-12-01",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
-      {
-        "key": "af2b1a6a9a2ac3258b4bd935df7743dd317ea249",
-        "url": "https://wavespeed.ai/blog/posts/where-to-try-happyhorse-1-0/",
-        "date": "2026-12-01",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
-      {
         "key": "db3a6070f5ca1c907d6e987528b70ac9c9639460",
         "url": "https://wavespeed.ai/blog/posts/best-ai-image-generators-2026/",
         "date": "2026-12-02",
@@ -79,12 +55,6 @@
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "ea8298261e5996698063f454393e5d0849ea6ac1",
-        "url": "https://pollo.ai/hub/ai-video-prompts-camera-angles-cinematic-movement",
-        "date": "Dec 1, 2026",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
       {
         "key": "bc1f3d6661e2dfaa179f9f5d14935592590c8b91",
         "url": "https://pollo.ai/hub/ai-video-transition-prompts-short-form-content",
@@ -306,15 +276,63 @@
         "url": "https://pollo.ai/hub/how-to-make-a-video-clearer",
         "date": "Dec 7, 2026",
         "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "548f4162a423369961625d8ccf4554278e9e5403",
+        "url": "https://pollo.ai/hub/nano-banana-3-overview",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "f810b73e34d6ace149307a29fa96ad5de2d8ed87",
+        "url": "https://pollo.ai/hub/best-nano-banana-3-prompts",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "78b2bdbbb6f2b455af6c9f75636533ee20865822",
+        "url": "https://pollo.ai/hub/christmas-video-prompts",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "7c531ad4c3e8ee6ba08350bf4b66d53ec2983d0a",
+        "url": "https://pollo.ai/hub/ai-video-pricing-in-chatgpt",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "ad5bacad2fb9d289a09a2f0362277132665e85f5",
+        "url": "https://pollo.ai/hub/happywan-vs-seedance-2-5",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "6aa679ab2c0ed979c038e43a5ee9411b759eb576",
+        "url": "https://pollo.ai/hub/ai-video-cost-calculator",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "a6e69f3f5152dfbe98242ca965873a9a6a0149ef",
+        "url": "https://pollo.ai/hub/how-to-use-happywan",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "e2f113056ffef536153c3408f5e9c0ed0d6f1d38",
+        "url": "https://pollo.ai/hub/what-is-happywan",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "67832ac4f312f7d82824dde00cbb30c68fcd388a",
+        "url": "https://pollo.ai/hub/happywan-prompt-guide",
+        "date": "Dec 9, 2026",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "73c474b0d91c9c97d746bc09fcae9acd5604e3b3",
-        "url": "https://higgsfield.ai/blog/best-ai-video-tools-for-brand-marketing-videos-in-2026",
-        "date": "Dec 1, 2026",
-        "reportedAt": "2026-12-01T17:18:10.309Z"
-      },
       {
         "key": "f79fbdbe0e4f9f5a0d7223fa83926aa94517c09e",
         "url": "https://higgsfield.ai/blog/best-ai-face-swap-tools-2026",
@@ -500,6 +518,36 @@
         "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield",
         "date": "2026-12-07T16:46:00.000Z",
         "reportedAt": "2026-12-08T11:48:59.980Z"
+      },
+      {
+        "key": "99db397c466c34e4abdb1f5b7c0cc015e992f458",
+        "url": "https://higgsfield.ai/blog/how-to-make-ai-avatar-2026",
+        "date": "2026-12-08T22:14:00.000Z",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "d8bcafa8eee91d768db23d4465a0f00709d69972",
+        "url": "https://higgsfield.ai/blog/nano-banana-3-on-higgsfield",
+        "date": "2026-12-08T18:00:00.000Z",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "e98c4423017f1860ac6d378552ab0b5b84b93359",
+        "url": "https://higgsfield.ai/blog/higgsfield-vs-magnific-2026",
+        "date": "2026-12-08T17:15:00.000Z",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "80393a4aefffa874bef4bcd8c75eaa6347a1a573",
+        "url": "https://higgsfield.ai/blog/higgsfield-vs-adobe-firefly-2026",
+        "date": "2026-12-08T16:10:00.000Z",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
+      },
+      {
+        "key": "654b9a19e50feef8075be2af90a8677620a4dc37",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-08",
+        "reportedAt": "2026-12-09T12:39:43.431Z"
       }
     ]
   }
