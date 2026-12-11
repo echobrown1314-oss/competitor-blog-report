@@ -252,6 +252,13 @@ async function sitemapLocations(request, url) {
   }
 }
 
+function isDreaminaTemplate(pathname) {
+  const slug = pathname.match(/^\/ai-(?:image|video)\/([^/]+)\/?$/)?.[1];
+  if (!slug || /^(?:how|why|what|turn|convert|fix|can|does|should|best|top)-/.test(slug)) return false;
+  return /(?:^|-)(?:trend|effect|filter|template|meme)s?(?:-|$)/.test(slug)
+    || slug === "mourinho-pressure-ai";
+}
+
 async function scrapeDreaminaTemplates(context) {
   const origin = new URL(DREAMINA_SITEMAP).origin;
   const index = await sitemapLocations(context.request, DREAMINA_SITEMAP);
@@ -262,7 +269,7 @@ async function scrapeDreaminaTemplates(context) {
     (url) => sitemapLocations(context.request, url.href));
   const entries = new Map();
   for (const url of pages.flat()) {
-    if (url.origin !== origin || !/^\/ai-(?:image|video)\/[^/]+\/?$/.test(url.pathname)) continue;
+    if (url.origin !== origin || !isDreaminaTemplate(url.pathname)) continue;
     const item = templateFromUrl(url);
     entries.set(item.id, item);
   }
@@ -513,7 +520,8 @@ function cleanOldReported(state, now) {
 
 function templateLaunchEvents(state) {
   return state.pending.filter((event) => TEMPLATE_SOURCE_KEYS.has(event.sourceKey)
-    && ['新上架', '新发现'].includes(event.kind));
+    && ['新上架', '新发现'].includes(event.kind)
+    && (event.sourceKey !== "dreamina-templates" || isDreaminaTemplate(new URL(event.url).pathname)));
 }
 
 function reportEventDate(event) {
