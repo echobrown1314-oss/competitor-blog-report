@@ -551,7 +551,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
   const oldItems = oldSource.items && typeof oldSource.items === "object" ? oldSource.items : {};
   const baseline = Object.keys(oldItems).length === 0;
   const recentComparison = sourceScanIsRecent(oldSource, generatedAt);
-  if (oldSource.lastSuccessfulScanAt && !recentComparison) {
+  if (!TEMPLATE_SOURCE_KEYS.has(sourceKey) && oldSource.lastSuccessfulScanAt && !recentComparison) {
     errors.push(`${sourceInfo(sourceKey).name}：与上次成功快照间隔超过 24 小时，无法确认无日期条目的上新时点`);
   }
   const nextItems = { ...oldItems };
@@ -575,7 +575,7 @@ function mergeSnapshot(state, sourceKey, items, generatedAt, errors) {
     nextItems[item.id] = record;
 
     if (!previous && TEMPLATE_SOURCE_KEYS.has(sourceKey)) {
-      if (!baseline && (recentComparison || DISCOVERY_SOURCE_KEYS.has(sourceKey))) {
+      if (!baseline) {
         enqueueEvent(state, eventForItem(sourceKey, record, 'new', generatedAt, '与上次成功快照相比，新模板首次出现在官方目录'));
         changedCount += 1;
       }
@@ -674,8 +674,18 @@ function renderReport(state, generatedAt = new Date()) {
   return `${lines.join("\n").trimEnd()}\n`;
 }
 
-function renderDingTalkText(state, generatedAt = new Date()) {
-  return renderReport(state, generatedAt).trimEnd();
+function dingTalkBatches(events, generatedAt) {
+  const batches = [[]];
+  for (const event of events) {
+    const batch = batches.at(-1);
+    const candidate = [...batch, event];
+    if (batch.length && Buffer.byteLength(renderReport({ pending: candidate }, generatedAt)) > 1800) {
+      batches.push([event]);
+    } else {
+      batch.push(event);
+    }
+  }
+  return batches;
 }
 
 async function sendToDingTalk(text, env) {
@@ -841,25 +851,35 @@ async function main() {
   await fs.writeFile(REPORT_FILE, markdown, "utf8");
   await saveState(state);
 
-  let sendResult;
+  const batches = dingTalkBatches(templateLaunchEvents(state), generatedAt);
   try {
-    sendResult = await sendToDingTalk(renderDingTalkText(state, generatedAt), env);
+    for (const [index, batch] of batches.entries()) {
+      if (index > 0 && env.DRY_RUN_DINGTALK !== "1") {
+        await new Promise((resolve) => setTimeout(resolve, 3500));
+      }
+      const message = renderReport({ pending: batch }, generatedAt).trimEnd();
+      const result = await sendToDingTalk(message, env);
+      if (result.skipped) continue;
+      const sentKeys = new Set(batch.map((event) => event.key));
+      for (const key of sentKeys) state.reported[key] = generatedAt.toISOString();
+      state.pending = state.pending.filter((event) => !sentKeys.has(event.key));
+      await saveState(state);
+      console.log("钉钉发送：第 " + (index + 1) + "/" + batches.length + " 批成功，" + batch.length + " 个模板页");
+    }
+    if (env.DRY_RUN_DINGTALK !== "1") {
+      state.pending = templateLaunchEvents(state);
+      await saveState(state);
+    }
   } catch (error) {
-    console.error(`[钉钉发送失败] ${error instanceof Error ? error.message : String(error)}`);
+    console.error("[钉钉发送失败]", error instanceof Error ? error.message : String(error));
     process.exitCode = 1;
     return;
-  }
-
-  if (!sendResult.skipped) {
-    for (const event of state.pending) state.reported[event.key] = generatedAt.toISOString();
-    state.pending = [];
-    await saveState(state);
   }
 
   if (failedSources > 0 || successfulSources === 0) process.exitCode = 1;
 
   console.log(markdown);
-  console.log(sendResult.skipped ? "钉钉发送：DRY_RUN_DINGTALK=1，已跳过" : "钉钉发送：成功");
+  console.log(env.DRY_RUN_DINGTALK === "1" ? "钉钉发送：DRY_RUN_DINGTALK=1，已跳过" : "钉钉发送：成功");
 }
 
 await main();
