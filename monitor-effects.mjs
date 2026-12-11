@@ -8,18 +8,17 @@ const DATA_DIR = path.join(ROOT, "data");
 const STATE_FILE = path.join(DATA_DIR, "effects-state.json");
 const REPORT_FILE = path.join(DATA_DIR, "effects-report-latest.md");
 const TIME_ZONE = "Asia/Shanghai";
-const MEDIA_IO_EFFECTS = "https://www.media.io/ai/effect/";
-const MEDIA_IO_HOME = "https://www.media.io/";
-const MEDIA_IO_CHANGELOG = "https://www.media.io/whats-new.html";
 const MAKEVIRAL_HOME = "https://www.makeviral.ai/";
 const MAKEVIRAL_TEMPLATES = "https://www.makeviral.ai/templates?sort=new";
 const MAKEVIRAL_BLOG = "https://www.makeviral.ai/blog";
 const KAPWING_CATALOG = "https://www.kapwing.com/kai/explore";
 const DREAMINA_SITEMAP = "https://dreamina.capcut.com/sitemap.xml";
-const DISCOVERY_SOURCE_KEYS = new Set(["kapwing-templates", "dreamina-templates"]);
+const VISMUSE_TEMPLATES = "https://vismuse.com/templates";
+const VISMUSE_TRENDS = "https://vismuse.com/app/video-trends";
+const DISCOVERY_SOURCE_KEYS = new Set(["kapwing-templates", "dreamina-templates", "vismuse-templates", "vismuse-trends"]);
 const DETAIL_PAGE_LIMIT = 25;
 const WINDOW_MS = 24 * 60 * 60 * 1000;
-const TEMPLATE_SOURCE_KEYS = new Set(['mediaio-video', 'mediaio-image', 'makeviral-templates', ...DISCOVERY_SOURCE_KEYS]);
+const TEMPLATE_SOURCE_KEYS = new Set(['makeviral-templates', ...DISCOVERY_SOURCE_KEYS]);
 
 function parseEnv(text) {
   const env = {};
@@ -117,152 +116,14 @@ function publishedWithinWindow(value, now) {
 
 function sourceInfo(sourceKey) {
   return {
-    "mediaio-video": { name: "Media.io 视频特效", url: MEDIA_IO_EFFECTS },
-    "mediaio-image": { name: "Media.io 图片特效", url: MEDIA_IO_EFFECTS },
-    "mediaio-whats-new": { name: "Media.io 官网 What's New", url: MEDIA_IO_HOME },
-    "mediaio-changelog": { name: "Media.io 版本更新记录", url: MEDIA_IO_CHANGELOG },
     "makeviral-templates": { name: "MakeViral 趋势模板", url: MAKEVIRAL_TEMPLATES },
+    "vismuse-templates": { name: "Vismuse 视觉模板", url: VISMUSE_TEMPLATES },
+    "vismuse-trends": { name: "Vismuse 视频趋势", url: VISMUSE_TRENDS },
     "kapwing-templates": { name: "Kapwing AI 模板", url: KAPWING_CATALOG },
     "dreamina-templates": { name: "Dreamina AI 玩法页", url: DREAMINA_SITEMAP },
     "makeviral-blog": { name: "MakeViral 官方博客", url: MAKEVIRAL_BLOG },
     "makeviral-features": { name: "MakeViral 工具/玩法入口", url: MAKEVIRAL_HOME }
   }[sourceKey] || { name: sourceKey, url: "" };
-}
-
-function normalizeEffectItems(items, category) {
-  return items.map((item) => {
-    const id = normalizeText(item.id);
-    const name = normalizeText(item.name);
-    const image = item.image ? new URL(item.image, MEDIA_IO_EFFECTS) : null;
-    const imagePath = image ? `${image.origin}${image.pathname}` : "";
-    const detailUrl = new URL("create", MEDIA_IO_EFFECTS);
-    detailUrl.searchParams.set("uni_fun_code", id);
-    return {
-      id: `${category}:${id}`,
-      name: name || id,
-      url: detailUrl.toString(),
-      category,
-      signature: stableHash(`${name}\n${imagePath}`),
-      detail: ""
-    };
-  }).filter((item) => item.id && item.name);
-}
-
-async function waitForEffects(page) {
-  await page.waitForFunction(
-    () => document.querySelectorAll(".effect-item[effect-id]").length > 0,
-    null,
-    { timeout: 25000 }
-  );
-}
-
-async function clickMediaIoImageTab(page) {
-  const imageTab = page.getByText(/^(?:(?:AI\s+)?Images?(?:\s+Effects?)?|Photos?(?:\s+Effects?)?)$/i).first();
-  await imageTab.click({ timeout: 10000 });
-}
-
-async function scrapeMediaIo(context) {
-  const page = await context.newPage();
-  try {
-    await page.goto(MEDIA_IO_EFFECTS, { waitUntil: "domcontentloaded", timeout: 30000 });
-    await waitForEffects(page);
-    const videoRaw = await page.evaluate(() => [...document.querySelectorAll(".effect-item[effect-id]")].map((element) => ({
-      id: element.getAttribute("effect-id"),
-      name: element.querySelector(".name")?.textContent?.trim() || "",
-      image: element.querySelector("img")?.getAttribute("src") || ""
-    })));
-
-    await clickMediaIoImageTab(page);
-    await waitForEffects(page);
-    const imageRaw = await page.evaluate(() => [...document.querySelectorAll(".effect-item[effect-id]")].map((element) => ({
-      id: element.getAttribute("effect-id"),
-      name: element.querySelector(".name")?.textContent?.trim() || "",
-      image: element.querySelector("img")?.getAttribute("src") || ""
-    })));
-
-    if (!videoRaw.length || !imageRaw.length) {
-      throw new Error(`目录不完整（视频 ${videoRaw.length}，图片 ${imageRaw.length}）`);
-    }
-    return {
-      "mediaio-video": normalizeEffectItems(videoRaw, "video"),
-      "mediaio-image": normalizeEffectItems(imageRaw, "image")
-    };
-  } finally {
-    await page.close().catch(() => {});
-  }
-}
-
-async function scrapeMediaIoWhatsNew(context) {
-  const page = await context.newPage();
-  try {
-    await page.goto(MEDIA_IO_HOME, { waitUntil: "domcontentloaded", timeout: 30000 });
-    await page.waitForFunction(() => document.querySelectorAll("#whats-new-discover a.whats-new-card").length > 0, null, { timeout: 20000 });
-    return await page.evaluate(() => {
-      const seen = new Set();
-      return [...document.querySelectorAll("#whats-new-discover a.whats-new-card")].flatMap((anchor) => {
-        const url = new URL(anchor.href, location.origin);
-        const title = (anchor.querySelector("h3")?.innerText || "").replace(/\s+/g, " ").trim();
-        const summary = (anchor.querySelector("p")?.innerText || "").replace(/\s+/g, " ").trim();
-        const id = `${url.pathname}::${title.toLowerCase()}`;
-        if (!title || seen.has(id)) return [];
-        seen.add(id);
-        return [{
-          id,
-          name: title,
-          url: url.toString(),
-          category: "homepage-whats-new",
-          signatureText: `${title}\n${summary}`
-        }];
-      });
-    }).then((items) => items.map((item) => ({ ...item, signature: stableHash(item.signatureText), detail: item.signatureText.split("\n")[1] || "" })));
-  } finally {
-    await page.close().catch(() => {});
-  }
-}
-
-function normalizeMonthDay(monthName, day, year) {
-  const month = new Map([
-    ["january", "01"], ["february", "02"], ["march", "03"], ["april", "04"],
-    ["may", "05"], ["june", "06"], ["july", "07"], ["august", "08"],
-    ["september", "09"], ["october", "10"], ["november", "11"], ["december", "12"]
-  ]).get(String(monthName).toLowerCase());
-  if (!month || !year) return "";
-  return `${year}-${month}-${String(day).padStart(2, "0")}`;
-}
-
-async function scrapeMediaIoChangelog(context) {
-  const page = await context.newPage();
-  try {
-    await page.goto(MEDIA_IO_CHANGELOG, { waitUntil: "domcontentloaded", timeout: 30000 });
-    await page.waitForFunction(() => document.querySelectorAll(".system-box .row.justify-content-end h2").length > 0, null, { timeout: 20000 });
-    const rawItems = await page.evaluate(() => [...document.querySelectorAll(".system-box .row.justify-content-end")].flatMap((row) => {
-      const version = row.querySelector("h2")?.innerText?.trim() || "";
-      const dateText = row.querySelector("h2")?.parentElement?.children[1]?.innerText?.trim() || "";
-      const versionDate = dateText.match(/([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?/i);
-      const year = (row.closest(".version-wrapper")?.innerText || "").match(/\b20\d{2}\b/)?.[0] || "";
-      if (!version) return [];
-      return [{
-        id: version.toLowerCase().replace(/\s+/g, "-"),
-        name: version,
-        url: location.href,
-        category: "release-note",
-        publishedAt: versionDate && year ? `${versionDate[1]} ${versionDate[2]} ${year}` : "",
-        signatureText: (row.innerText || "").replace(/\s+/g, " ").trim()
-      }];
-    }));
-    return rawItems.map((item) => {
-      const date = item.publishedAt.match(/^([A-Za-z]+)\s+(\d+)\s+(\d{4})$/);
-      const publishedAt = date ? normalizeMonthDay(date[1], date[2], date[3]) : "";
-      return {
-        ...item,
-        publishedAt,
-        signature: stableHash(item.signatureText),
-        detail: item.signatureText.replace(/^Version\s+\S+\s*/, "").slice(0, 700)
-      };
-    });
-  } finally {
-    await page.close().catch(() => {});
-  }
 }
 
 async function scrapeMakeViralTemplates(context) {
@@ -311,6 +172,32 @@ function templateFromUrl(url, title) {
     category: "template",
     signature: stableHash(id)
   };
+}
+
+
+async function scrapeVismuseCatalog(context, catalog, selector, pathPattern) {
+  const page = await context.newPage();
+  try {
+    const response = await page.goto(catalog, { waitUntil: "domcontentloaded", timeout: 30000 });
+    if (!response?.ok()) throw new Error("Vismuse 目录 HTTP " + response?.status());
+    const cards = page.locator(selector);
+    await cards.first().waitFor({ state: "attached", timeout: 15000 });
+    const links = await cards.evaluateAll((anchors) => anchors.map((anchor) => ({
+      href: anchor.href,
+      title: anchor.closest("article")?.querySelector("h2, h3")?.textContent || anchor.innerText
+    })));
+    const entries = new Map();
+    for (const { href, title } of links) {
+      const url = new URL(href);
+      if (url.origin !== "https://vismuse.com" || !pathPattern.test(url.pathname)) continue;
+      const item = templateFromUrl(url, title);
+      entries.set(item.id, item);
+    }
+    if (!entries.size) throw new Error("Vismuse 目录没有返回可用条目");
+    return [...entries.values()];
+  } finally {
+    await page.close().catch(() => {});
+  }
 }
 
 async function scrapeKapwingTemplates(context) {
@@ -735,43 +622,13 @@ async function main() {
   });
 
   try {
-    try {
-      const mediaSources = await scrapeMediaIo(context);
-      successfulSources += Object.keys(mediaSources).length;
-      for (const [sourceKey, items] of Object.entries(mediaSources)) {
-        const prior = state.sources[sourceKey];
-        const count = mergeSnapshot(state, sourceKey, items, generatedAt, status);
-        status.push(`${sourceInfo(sourceKey).name}：本次 ${items.length} 项${!prior?.lastSuccessfulScanAt ? "（基线）" : ""}`);
-        if (count > 0) console.log(`[${sourceKey}] 新增或变化 ${count} 项`);
-      }
-    } catch (error) {
-      failedSources += 2;
-      status.push(`Media.io 采集失败：${error instanceof Error ? error.message : String(error)}`);
-      console.log(`[异常] Media.io：${error instanceof Error ? error.message : String(error)}`);
-    }
-
-    for (const [sourceKey, scrape] of [
-      ["mediaio-whats-new", () => scrapeMediaIoWhatsNew(context)],
-      ["mediaio-changelog", () => scrapeMediaIoChangelog(context)]
-    ]) {
-      try {
-        const items = await scrape();
-        successfulSources += 1;
-        const prior = state.sources[sourceKey];
-        const count = mergeSnapshot(state, sourceKey, items, generatedAt, status);
-        status.push(`${sourceInfo(sourceKey).name}：本次 ${items.length} 项${!prior?.lastSuccessfulScanAt ? "（基线）" : ""}`);
-        if (count > 0) console.log(`[${sourceKey}] 新增或变化 ${count} 项`);
-      } catch (error) {
-        failedSources += 1;
-        status.push(`${sourceInfo(sourceKey).name}采集失败：${error instanceof Error ? error.message : String(error)}`);
-        console.log(`[异常] ${sourceKey}：${error instanceof Error ? error.message : String(error)}`);
-      }
-    }
-
-
     for (const [sourceKey, scrape] of [
       ["kapwing-templates", scrapeKapwingTemplates],
-      ["dreamina-templates", scrapeDreaminaTemplates]
+      ["dreamina-templates", scrapeDreaminaTemplates],
+      ["vismuse-templates", () => scrapeVismuseCatalog(context, VISMUSE_TEMPLATES,
+        'a[class*="overviewTemplateCard"][href^="/templates/"]', /^\/templates\/[^/]+\/?$/)],
+      ["vismuse-trends", () => scrapeVismuseCatalog(context, VISMUSE_TRENDS,
+        'article a[href^="/tools/"]', /^\/tools\/[^/]+\/?$/)]
     ]) {
       try {
         let items = await scrape(context);
