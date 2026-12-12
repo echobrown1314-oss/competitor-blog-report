@@ -1,28 +1,20 @@
 # 竞品博客监测日报
 
-生成时间：2026/12/12 00:18（上海）
+生成时间：2026/12/12 23:32（上海）
 
-新增文章总数：17
+新增文章总数：11
 
-## Atlas Cloud（1）
-- [Open vs Closed AI Models in 2026: It Depends on What You](https://www.atlascloud.ai/blog/case-studies/open-vs-closed-ai-models-2026) | 2026-12-10T17:27:13.354Z
+## Atlas Cloud（2）
+- [Open vs Closed AI Models in 2026: It Depends on What You](https://www.atlascloud.ai/blog/case-studies/open-vs-closed-ai-models-2026) | 2026-12-11T18:27:47.983Z
+- [Eight in Ten Image Requests Are Edits: AI Media Trends, November 2026](https://www.atlascloud.ai/blog/case-studies/ai-media-trends-november-2026) | 2026-12-11T18:27:47.299Z
 
-## Pollo AI（10）
-- [Just a moment...](https://pollo.ai/hub/best-ai-image-model-for-ads) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/how-to-create-your-own-superhero-story) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/best-heygen-alternatives-2027) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/sora-in-claude) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/best-talking-head-video-editors) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/best-talking-head-tools-in-chatgpt) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/image-to-video-prompts-for-creators) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/image-to-video-prompts-fun-creative) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/image-to-video-prompts-family-memories) | Dec 11, 2026
-- [Just a moment...](https://pollo.ai/hub/image-to-video-prompts) | Dec 11, 2026
-
-## Higgsfield（6）
-- [How to Turn a Manga or Webtoon into Anime with AI](https://higgsfield.ai/blog/how-to-turn-manga-into-anime-with-ai) | 2026-12-11T01:34:00.000Z
-- [9 Best AI Video Translators in 2026 (Compared)](https://higgsfield.ai/blog/best-ai-video-translators) | 2026-12-10T20:11:00.000Z
-- [Best All-in-One Subscription for AI Images and Video in 2026](https://higgsfield.ai/blog/best-all-in-one-subscription-ai-images-video) | 2026-12-10T18:34:00.000Z
-- [Higgsfield Musical Cards: Make a Personalized Song Card With AI](https://higgsfield.ai/blog/higgsfield-musical-cards) | 2026-12-10T17:24:00.000Z
-- [Best AI Video Generators for Long Videos in 2026, Compared by Length](https://higgsfield.ai/blog/best-ai-video-generators-long-videos) | 2026-12-10T16:23:00.000Z
-- [Comparisons — articles from the Higgsfield blog](https://higgsfield.ai/blog/Comparisons) | 2026-12-10T16:23:00.000Z
+## Higgsfield（9）
+- [How to Make Real Estate Video Ads with AI](https://higgsfield.ai/blog/how-to-make-real-estate-video-ads-with-ai) | 2026-12-12T13:53:00.000Z
+- [AI Video Production Workflow for Social Media Agencies (Step-by-Step)](https://higgsfield.ai/blog/ai-video-production-workflow-social-media-agencies) | 2026-12-12T11:06:00.000Z
+- [Comparisons — articles from the Higgsfield blog](https://higgsfield.ai/blog/Comparisons) | 2026-12-12T11:06:00.000Z
+- [How to Keep a Character](https://higgsfield.ai/blog/keep-ai-character-consistent) | 2026-12-12T09:57:00.000Z
+- [Best AI Video Editing Tools for Professionals in 2026](https://higgsfield.ai/blog/best-ai-video-editing-tools-professionals-2026) | 2026-12-11T20:57:00.000Z
+- [Why AI Video Generations Fail: Causes, Fixes, and What Happens to Your Credits (2026)](https://higgsfield.ai/blog/why-ai-video-generations-fail) | 2026-12-11T19:00:00.000Z
+- [Credits vs Unlimited Plans for AI Video Generation in 2026: Pricing and Services Explained](https://higgsfield.ai/blog/credits-vs-unlimited-ai-video-generation) | 2026-12-11T17:55:00.000Z
+- [Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work](https://higgsfield.ai/blog/soungyun-park-woojin-park-mute) | 2026-12-11T16:22:00.000Z
+- [Creator Stories — articles from the Higgsfield blog](https://higgsfield.ai/blog/creatorstories) | 2026-12-11T16:22:00.000Z
