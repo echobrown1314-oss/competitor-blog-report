@@ -1,86 +1,44 @@
 竞品模板页监测日报
-生成时间：2026/12/12 23:10（上海）
+生成时间：2026/12/13 21:57（上海）
 
-Kapwing AI 模板：7 个模板页
-- Outdoor Gym Fail AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/outdoor-gym-fail-ai-video-generator
-- Stones to Castle AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/stones-to-castle-ai-video-generator
-- Desert Car Jump AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/desert-car-jump-ai-video-generator
-- GTA 6 Jet Ski Dog AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/gta-6-jet-ski-dog-ai-video-generator
-- Kittens Dancing on the Beach AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/kittens-dancing-on-the-beach-ai-video-generator
-- Slap Fight AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/slap-fight-ai-video-generator
-- Phone on the Train AI Video Generator | 2026-12-12（监测发现）
-https://www.kapwing.com/kai/create/phone-on-the-train-ai-video-generator
+Vismuse 视频趋势：9 个模板页
+- Barbie Girl Dance AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/barbie-girl-dance-ai
+- Ho Ho Ho Dance AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/ho-ho-ho-dance-ai
+- Soy Adicto al Peligro AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/soy-adicto-al-peligro-ai
+- WYW My Sweetie AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/wyw-my-sweetie-ai
+- INMU KING Dance AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/inmu-king-dance-ai
+- I Want a Hamburger Please Sir AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/i-want-a-hamburger-please-sir-ai
+- Patrick Rabbit AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/patrick-rabbit-ai
+- Riding a Donkey AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/riding-a-donkey-ai
+- Elf Yourself AI | 2026-12-13（监测发现）
+https://vismuse.com/tools/elf-yourself-ai
 
-Dreamina AI 玩法页：5 个模板页
-- Avengers AI Trend Prompts for an Original Six-Friend Superhero Lineup | 2026-12-12（监测发现）
-https://dreamina.capcut.com/ai-image/avengers-ai-trend
-- Inverted Hand Square Glitch Prompts for a Finger-Tap Transition | 2026-12-12（监测发现）
-https://dreamina.capcut.com/ai-video/inverted-hand-square-glitch-effect
-- La Bamba AI Video Trend Prompts for a Subway Singalong | 2026-12-12（监测发现）
-https://dreamina.capcut.com/ai-video/la-bamba-ai-video-trend
-- Pass the Dutchie Dance Trend Prompts for Duos and Trios | 2026-12-12（监测发现）
-https://dreamina.capcut.com/ai-video/pass-the-dutchie-dance-trend
-- Santa Rooftop AI Christmas Wishlist Prompts for a Holiday Reveal | 2026-12-12（监测发现）
-https://dreamina.capcut.com/ai-video/santa-rooftop-ai-christmas-wishlist-trend
-
-Vismuse 视频趋势：11 个模板页
-- Santa Down the Chimney AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/santa-down-the-chimney-ai
-- JCPenney Christmas Photoshoot AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/jcpenney-christmas-photoshoot-ai
-- Jingle Bell Rock Dance AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/jingle-bell-rock-dance-ai
-- Christmas Chibi Heart AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/christmas-chibi-heart-ai
-- Christmas Cat Snow AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/christmas-cat-snow-ai
-- Personalized Santa Video AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/personalized-santa-video-ai
-- Ebrio de Amor AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/ebrio-de-amor-ai
-- Okan Buruk Düşme AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/okan-buruk-dusme-ai
-- Santa Cat Money Tricycle AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/santa-cat-money-tricycle-ai
-- Wimpy Kid Christmas Dance AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/wimpy-kid-christmas-dance-ai
-- Elf Shower Scene AI | 2026-12-12（监测发现）
-https://vismuse.com/tools/elf-shower-scene-ai
-
-MakeViral 趋势模板：15 个模板页
-- Patrick Rabbit Dance AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/patrick-dance-ai-trend
-- AI Statue Trend | 2026-12-12
-https://www.makeviral.ai/templates/sculpt-your-own-statue-ai-trend
-- Lamborghini AI Trend | 2026-12-11
-https://www.makeviral.ai/templates/lamborghini-ai-trend
-- Cat Chopping Meat AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/mince-meat-ai-trend
-- House of Gucci Chocolate Meme AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/cioccolato-expert-ai-trend
-- INMU KING Dance AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/inmu-king-dance-ai-trend
-- Stage Walk AI Trend | 2026-12-11
-https://www.makeviral.ai/templates/stage-walk-ai-trend
-- I Want a Hamburger Please Sir AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/i-want-a-hamburger-pet-ai-trend
-- Christmas Transition AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/christmas-transition-ai-trend
-- Blurred Lines Dance AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/blurred-lines-dance-ai-trend
-- Losing Our Baby Faces Together AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/losing-our-baby-faces-together-ai
-- Riding Donkey AI Trend | 2026-12-12
-https://www.makeviral.ai/templates/donkey-race-ai-trend
-- Analog Horror AI Trend | 2026-12-11
-https://www.makeviral.ai/templates/analog-horror-ai-trend
-- CJ Meme AI Trend | 2026-12-11
-https://www.makeviral.ai/templates/cj-meme-ai-trend
-- Lefty Gunplay AI Trend | 2026-12-11
-https://www.makeviral.ai/templates/lefty-gunplay-ai-trend
+MakeViral 趋势模板：10 个模板页
+- Christmas Lights Portrait AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/black-and-white-christmas-lights-portrait-ai
+- Candy Cane Christmas Portrait AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/candy-cane-christmas-glam-ai-portrait
+- Alsana Keloğlan AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/keloglan-ai-trend
+- Rafadan Tayfa Pide AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/rafadan-tayfa-ai-trend
+- Bol Bol Kozalak AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/bol-kozalak-ai-trend
+- Found You On Craigslist AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/found-you-on-craigslist-ai-trend
+- JD Habibi AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/jd-habibi-dance-ai-trend
+- Great Teacher Onizuka AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/great-teacher-onizuka-ai-trend
+- Miss Mary Mack Dance AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/miss-mary-mack-dance-ai-trend
+- Jingle Bells Singing Cat AI Trend | 2026-12-13
+https://www.makeviral.ai/templates/jingle-bells-singing-cat-ai-trend
