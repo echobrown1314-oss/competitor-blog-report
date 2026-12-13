@@ -386,54 +386,6 @@
     ],
     "Higgsfield": [
       {
-        "key": "be79c80a21e3f3ce891769357af7b1c982af7789",
-        "url": "https://higgsfield.ai/blog/best-ai-tools-for-ad-creative-testing-in-2026",
-        "date": "2026-12-06T00:54:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "2a301d0fcf614b5023aecbe2371199c953873391",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-06T00:54:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "736bd3f84dbcc8fa4af3601a5d83bb563c0d2f02",
-        "url": "https://higgsfield.ai/blog/best-ai-music-video-generators",
-        "date": "2026-12-05T17:58:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "09b01d724465d22ec23d23abfce788f3de3e8fd6",
-        "url": "https://higgsfield.ai/blog/Best-Enterprise-AI-Video-Platforms-in-2026",
-        "date": "2026-12-05T15:14:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "bd4e70d2b5ea13e5042ad93ada5c5bcb44f78798",
-        "url": "https://higgsfield.ai/blog/best-canva-alternatives-for-ai-videos-and-images",
-        "date": "2026-12-05T15:08:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "3ea1677fc87f01aafbf48f3f4be29523ee7191ae",
-        "url": "https://higgsfield.ai/blog/best-ai-video-ad-tools-for-small-business-in-2026",
-        "date": "2026-12-05T15:07:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "d54d04e63c86c03337e5b9d40623bb8b49a95633",
-        "url": "https://higgsfield.ai/blog/best-ai-meme-generators-in-2026",
-        "date": "2026-12-05T15:06:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
-        "key": "c2035ccb9ffaf1fc21f1ede4ba862fe0b057e0b0",
-        "url": "https://higgsfield.ai/blog/best-cinematic-ai-video-generators",
-        "date": "2026-12-05T14:50:00.000Z",
-        "reportedAt": "2026-12-06T08:48:14.370Z"
-      },
-      {
         "key": "3fc73f9fb0dec6fb5a2b50cbd97a5019a52e313d",
         "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
         "date": "2026-12-07T18:00:00.000Z",
@@ -600,6 +552,12 @@
         "url": "https://higgsfield.ai/blog/creatorstories",
         "date": "2026-12-11T16:22:00.000Z",
         "reportedAt": "2026-12-12T15:32:17.370Z"
+      },
+      {
+        "key": "1145f4176dd8c8baf6d06ac9fe2554ca2ea9b5a1",
+        "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
+        "date": "2026-12-12T17:53:00.000Z",
+        "reportedAt": "2026-12-13T14:21:44.163Z"
       }
     ]
   }
