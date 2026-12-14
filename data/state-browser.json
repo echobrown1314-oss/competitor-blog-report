@@ -8,18 +8,6 @@
     "WeShop AI": [],
     "Atlas Cloud": [
       {
-        "key": "74f862dd6b5ac7e51765e980eec6ac3f24ac5944",
-        "url": "https://www.atlascloud.ai/blog/case-studies/seedance-2.0-pricing-full-cost-breakdown-2026",
-        "date": "2026-12-07T08:47:57.998Z",
-        "reportedAt": "2026-12-07T09:44:16.642Z"
-      },
-      {
-        "key": "cd2b54c91d8e09dfdb7b6c170e5b7498e9eef782",
-        "url": "https://www.atlascloud.ai/blog/ai-updates/best-seedance-2-0-prompts-guide",
-        "date": "2026-12-07T08:25:39.491Z",
-        "reportedAt": "2026-12-07T09:44:16.642Z"
-      },
-      {
         "key": "c5b20eff3a74b993bddc6ac08d5085f4f85300a0",
         "url": "https://www.atlascloud.ai/blog/ai-updates/seedance-2.0-mini-overview",
         "date": "2026-12-07T15:21:24.196Z",
@@ -119,18 +107,6 @@
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "0e50e1eb02d2a4c3bc19db16a33ae64cbfa1e049",
-        "url": "https://pollo.ai/hub/magi-2-review",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-07T09:44:16.642Z"
-      },
-      {
-        "key": "b288c7347423d92ff6c76ec3b8a69380b4eff72b",
-        "url": "https://pollo.ai/hub/how-to-edit-text-in-images-for-free-in-seconds",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-07T09:44:16.642Z"
-      },
       {
         "key": "df0c6d91948ad1f852455a370a6484a4ac78396b",
         "url": "https://pollo.ai/hub/viral-sora-prompts",
@@ -382,6 +358,78 @@
         "url": "https://pollo.ai/hub/image-to-video-prompts",
         "date": "Dec 11, 2026",
         "reportedAt": "2026-12-11T16:18:31.474Z"
+      },
+      {
+        "key": "002e43c0f90cffd9e2b5c771624294f07a6f53f4",
+        "url": "https://pollo.ai/hub/best-midjourney-prompts",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "baa9fcce5613d090d46533e384ededb6405d0570",
+        "url": "https://pollo.ai/hub/how-to-check-if-ai-image-is-copyrighted",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "d0453c12830a42ea59c837a1b579dbce094d0b04",
+        "url": "https://pollo.ai/hub/brand-safety-ai-trust-is-the-product",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "3881b19f0b995a56dfa7461e2870d725bfff6d8b",
+        "url": "https://pollo.ai/hub/how-to-use-seedance-2-5-in-claude",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "81c26214c61374bd57302e2d30d4d50bef3b5ac7",
+        "url": "https://pollo.ai/hub/how-to-use-seedance-2-5-in-chatgpt",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "6065c97dd35602a1ece7035c187a13d7d1995a8f",
+        "url": "https://pollo.ai/hub/how-to-use-kling-4-in-claude",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "d61936fde634c4bce057dcf0dbff73166313f4b1",
+        "url": "https://pollo.ai/hub/how-to-use-kling-4-in-chatgpt",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "b084d6c9d84a8280c8c6ff17c077235aa3f43ca3",
+        "url": "https://pollo.ai/hub/kling-4-in-chatgpt-and-claude",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "c6c646bf8a1cadc64e37ee259bb5bc561cd8dfb9",
+        "url": "https://pollo.ai/hub/ai-photo-editing-prompts",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "5047b6c5e9d42574c288662e91fab0890d03466a",
+        "url": "https://pollo.ai/hub/best-talking-head-video-tools",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "d92b1f6c5555bf28758d2c221a70306bdf2e934b",
+        "url": "https://pollo.ai/hub/best-ai-image-model-for-ads",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "6b4d8e440963f27c4d38afc16e35de49fc0ff7ae",
+        "url": "https://pollo.ai/hub/best-tiktok-talking-head-video-tools",
+        "date": "Dec 14, 2026",
+        "reportedAt": "2026-12-14T15:31:40.146Z"
       }
     ],
     "Higgsfield": [
