@@ -162,18 +162,18 @@
         "id": "36c00591bfcd05064aa6fef6935dd87b68328a2c",
         "title": "Skill",
         "url": "https://www.flova.ai/en/skill/",
-        "lastmod": "2026-12-10T13:24:51.591Z",
+        "lastmod": "2026-12-15T13:39:12.089Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-10T13:24:51.591Z",
+        "updatedAt": "2026-12-15T13:39:12.089Z",
         "canonicalKey": "flova.ai/skill"
       },
       {
         "id": "da5948162c254fbb846e788414c253c4f8c05c8e",
         "title": "Agent CLI",
         "url": "https://www.flova.ai/en/agent-cli/",
-        "lastmod": "2026-12-10T13:24:51.591Z",
+        "lastmod": "2026-12-15T13:39:12.089Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-10T13:24:51.591Z",
+        "updatedAt": "2026-12-15T13:39:12.089Z",
         "canonicalKey": "flova.ai/agent-cli"
       },
       {
@@ -197,67 +197,13 @@
     ],
     "Deevid AI": [
       {
-        "id": "8998003b13e858a11a014a8ac728fd0ad3023bbf",
-        "title": "Image To Video",
-        "url": "https://deevid.ai/app/explore/image-to-video",
+        "id": "08a59f9837f4aac693a5fed85395ded3f32d7aea",
+        "title": "Text To Video",
+        "url": "https://deevid.ai/text-to-video",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/image-to-video"
-      },
-      {
-        "id": "b2af8794bcbd9f70f5f880dcc52618ff802c36bb",
-        "title": "AI Ad",
-        "url": "https://deevid.ai/app/explore/ai-ad",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/ai-ad"
-      },
-      {
-        "id": "c0cf84e121352df3a0fabc4d483fb1857bcfd9f6",
-        "title": "AI Image Generator",
-        "url": "https://deevid.ai/app/explore/ai-image-generator",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/ai-image-generator"
-      },
-      {
-        "id": "3077b5e42c7f553fa8a5d1cdc81e648e72898ebb",
-        "title": "AI Avatar",
-        "url": "https://deevid.ai/app/explore/ai-avatar",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/ai-avatar"
-      },
-      {
-        "id": "750120982ee8456d82b6d30acb0a80251163c512",
-        "title": "Text To Speech",
-        "url": "https://deevid.ai/app/explore/text-to-speech",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/text-to-speech"
-      },
-      {
-        "id": "3066fa26d22b1061447a380bc346e3ba90a07cb3",
-        "title": "AI Music Generator",
-        "url": "https://deevid.ai/app/explore/ai-music-generator",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/app/explore/ai-music-generator"
-      },
-      {
-        "id": "5f597b2ce781d1cb75fea2969b9aa1f5249b255a",
-        "title": "Reference To Video",
-        "url": "https://deevid.ai/reference-to-video",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/reference-to-video"
+        "canonicalKey": "deevid.ai/text-to-video"
       },
       {
         "id": "881b68d15c43ed08770e73ba7c69b11ae9900c1d",
@@ -267,15 +213,6 @@
         "publishedAt": "",
         "updatedAt": "",
         "canonicalKey": "deevid.ai/image-to-video"
-      },
-      {
-        "id": "08a59f9837f4aac693a5fed85395ded3f32d7aea",
-        "title": "Text To Video",
-        "url": "https://deevid.ai/text-to-video",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/text-to-video"
       },
       {
         "id": "f876c5b8027ae36dd4cad988f5457e2fe949b85d",
@@ -296,15 +233,6 @@
         "canonicalKey": "deevid.ai/ai-image-editor"
       },
       {
-        "id": "334a5c199900e9c8c64fbe470753205fbf50d45d",
-        "title": "AI Video Editor",
-        "url": "https://deevid.ai/ai-video-editor",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "deevid.ai/ai-video-editor"
-      },
-      {
         "id": "676751a37daf1cc6c10726de411ad6322a513d8a",
         "title": "AI Avatar",
         "url": "https://deevid.ai/ai-avatar",
@@ -321,6 +249,24 @@
         "publishedAt": "",
         "updatedAt": "",
         "canonicalKey": "deevid.ai/ai-music-generator"
+      },
+      {
+        "id": "5f597b2ce781d1cb75fea2969b9aa1f5249b255a",
+        "title": "Reference To Video",
+        "url": "https://deevid.ai/reference-to-video",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "deevid.ai/reference-to-video"
+      },
+      {
+        "id": "334a5c199900e9c8c64fbe470753205fbf50d45d",
+        "title": "AI Video Editor",
+        "url": "https://deevid.ai/ai-video-editor",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "deevid.ai/ai-video-editor"
       },
       {
         "id": "7c575a6e3fe12699be966d45cbf1d75991a48ade",
@@ -373,9 +319,9 @@
         "id": "4c3710ddbdf676b4c24085f36eea9774cd3ee0a6",
         "title": "AI Video Generator",
         "url": "https://www.topview.ai/ai-video-generator",
-        "lastmod": "2026-10-09T03:30:21Z",
+        "lastmod": "2026-12-14T01:46:31Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-10-09T03:30:21Z",
+        "updatedAt": "2026-12-14T01:46:31Z",
         "canonicalKey": "topview.ai/ai-video-generator"
       },
       {
@@ -436,9 +382,9 @@
         "id": "ed5e8440d6af277d50e65833c82805095382d602",
         "title": "AI Image Generator",
         "url": "https://www.topview.ai/ai-image-generator",
-        "lastmod": "2026-12-02T03:38:43Z",
+        "lastmod": "2026-12-14T01:46:31Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-02T03:38:43Z",
+        "updatedAt": "2026-12-14T01:46:31Z",
         "canonicalKey": "topview.ai/ai-image-generator"
       },
       {
