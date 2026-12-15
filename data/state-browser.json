@@ -8,18 +8,6 @@
     "WeShop AI": [],
     "Atlas Cloud": [
       {
-        "key": "c5b20eff3a74b993bddc6ac08d5085f4f85300a0",
-        "url": "https://www.atlascloud.ai/blog/ai-updates/seedance-2.0-mini-overview",
-        "date": "2026-12-07T15:21:24.196Z",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "12b03e06d6fbfef21b4b440d8cfb4f13a0251361",
-        "url": "https://www.atlascloud.ai/blog/case-studies/how-to-access-seedance-2-0-api-free",
-        "date": "2026-12-07T15:20:17.375Z",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
         "key": "b65b2398384de969fdb552d01ca27231019b2dfd",
         "url": "https://www.atlascloud.ai/blog/guides/ai-api-for-batch-generation",
         "date": "2026-12-10T10:47:44.334Z",
@@ -107,72 +95,6 @@
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "df0c6d91948ad1f852455a370a6484a4ac78396b",
-        "url": "https://pollo.ai/hub/viral-sora-prompts",
-        "date": "Dec 8, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "41d4af047f5f6e33d0823f535b5f664b3471080d",
-        "url": "https://pollo.ai/hub/how-to-use-happywan",
-        "date": "Dec 8, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "be9b15738de8ad6b4f0c9b5c122229eacbd58133",
-        "url": "https://pollo.ai/hub/what-is-happywan",
-        "date": "Dec 8, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "2d95732f866d5dd9dd6a152b0de2fe987bb3bd3a",
-        "url": "https://pollo.ai/hub/how-to-use-midjourney-in-chatgpt",
-        "date": "Dec 8, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "bac272dcab58731e3dcb5da1b24f7a289a4e1afc",
-        "url": "https://pollo.ai/hub/happywan-prompt-guide",
-        "date": "Dec 8, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "133f9cb51385f76041b1bd7dadc9533672ac8b19",
-        "url": "https://pollo.ai/hub/how-to-use-midjourney-in-claude",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "d80385fb1b23c0a244013ce103afc80ec69b3147",
-        "url": "https://pollo.ai/hub/how-to-use-nano-banana-2-in-claude",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "a50eb67797b604f1cbb055f5efe6f813326b0315",
-        "url": "https://pollo.ai/hub/how-to-make-ugc-video-ads-in-claude",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "2813e476fa2ee4dfd94b877be867140a55451b4e",
-        "url": "https://pollo.ai/hub/how-to-make-ai-video-of-photo-without-looking-strange",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "9a67f6856bfaf1edf686d1adbcd260eef5a1b8a0",
-        "url": "https://pollo.ai/hub/how-to-make-video-using-photos-and-music",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "3124fd8b99f8fc2106a659b33faba0e3d15f1c64",
-        "url": "https://pollo.ai/hub/how-to-make-a-video-clearer",
-        "date": "Dec 7, 2026",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
       {
         "key": "548f4162a423369961625d8ccf4554278e9e5403",
         "url": "https://pollo.ai/hub/nano-banana-3-overview",
@@ -430,21 +352,81 @@
         "url": "https://pollo.ai/hub/best-tiktok-talking-head-video-tools",
         "date": "Dec 14, 2026",
         "reportedAt": "2026-12-14T15:31:40.146Z"
+      },
+      {
+        "key": "200c5a56137ca4ff650730ae18c6e481da887a5c",
+        "url": "https://pollo.ai/hub/pixverse-v7-tutorial",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "ac6e4c3210187e39de06c2ae5ab62e57e1190d34",
+        "url": "https://pollo.ai/hub/best-pixverse-v7-prompts",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "bab35eadaebfdb96bff66f38c1d063c6512a45e7",
+        "url": "https://pollo.ai/hub/kling-4-5-tutorial",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "2d4c111cc3fb2de3fec5cfda9616f728ab91960e",
+        "url": "https://pollo.ai/hub/pixverse-v7-overview",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "d952d641560f2fa53c5b01cdb0f773cd95b2e6e2",
+        "url": "https://pollo.ai/hub/kling-4-5-overview",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "a53ee95f4bcced7fd80b56583417114ee1d39680",
+        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-claude",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "99d9cbedafefd2560815ece8bdf9c10587c8a8f6",
+        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-chatgpt",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "3837baedcd79a273ea5cf8669a77ba88bb0b138c",
+        "url": "https://pollo.ai/hub/best-chatgpt-plugins-for-video",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "229c95b5fdec2fe975da243ecc07baaf50c94628",
+        "url": "https://pollo.ai/hub/best-claude-plugins-for-video",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "bd1c0cfc0e2341843f9afc96e55237789195f4ab",
+        "url": "https://pollo.ai/hub/can-claude-generate-images",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "9c1f48780f6b27777ae97109d039e79e666ee1e3",
+        "url": "https://pollo.ai/hub/can-claude-generate-videos",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "8e539ddcc88f42a243107f5fc47ab2a908388983",
+        "url": "https://pollo.ai/hub/best-higgsfield-alternative-chatgpt-claude",
+        "date": "Dec 15, 2026",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "3fc73f9fb0dec6fb5a2b50cbd97a5019a52e313d",
-        "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
-        "date": "2026-12-07T18:00:00.000Z",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
-      {
-        "key": "07bcefd8d1898fe0456f5611bfd37352f06838de",
-        "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield",
-        "date": "2026-12-07T16:46:00.000Z",
-        "reportedAt": "2026-12-08T11:48:59.980Z"
-      },
       {
         "key": "99db397c466c34e4abdb1f5b7c0cc015e992f458",
         "url": "https://higgsfield.ai/blog/how-to-make-ai-avatar-2026",
@@ -606,6 +588,24 @@
         "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
         "date": "2026-12-12T17:53:00.000Z",
         "reportedAt": "2026-12-13T14:21:44.163Z"
+      },
+      {
+        "key": "136cdffaa24cebd1ddbe5c920a2ab7ce4f3e6ae2",
+        "url": "https://higgsfield.ai/blog/best-ways-to-use-kling-4-5",
+        "date": "2026-12-15T16:46:00.000Z",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "9fa6affb392f3cffed7acdb9c70d333d65108879",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-15T16:46:00.000Z",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "297ab72ad1c454a0f46452df4763213261019ff1",
+        "url": "https://higgsfield.ai/blog/best-openart-alternatives-2027",
+        "date": "2026-12-15T16:04:00.000Z",
+        "reportedAt": "2026-12-15T20:15:09.822Z"
       }
     ]
   }
