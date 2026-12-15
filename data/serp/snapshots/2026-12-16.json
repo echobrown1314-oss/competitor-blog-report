@@ -1,0 +1,1597 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "queries": {
+    "dbc090b12772a16c8cac9bf203f1ac76d47eb52948e7cce1e9c937cd7970d291": {
+      "id": "dbc090b12772a16c8cac9bf203f1ac76d47eb52948e7cce1e9c937cd7970d291",
+      "keyword": "ai video generator",
+      "device": "desktop",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:20:48.497Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "url": "https://www.canva.com/features/ai-video-generator/",
+          "domain": "canva.com",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free AI Video Generator",
+          "url": "https://higgsfield.ai/ai-video",
+          "domain": "higgsfield.ai",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "AI Video Generator: Create Videos from Text",
+          "url": "https://picsart.com/ai-video-generator/",
+          "domain": "picsart.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Free AI Video Generator",
+          "url": "https://invideo.io/make/ai-video-generator/",
+          "domain": "invideo.io",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "Free AI Video Generator | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
+          "domain": "adobe.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "AI Video Generator",
+          "url": "https://runway.com/product/ai-video-generator",
+          "domain": "runway.com",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "AI Video Generator - Create Videos with Kling, Seedance & ...",
+          "url": "https://openart.ai/ai-video-generator/",
+          "domain": "openart.ai",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "rank": 9,
+          "title": "Free AI Video Generator - Text to Video & Image to Video",
+          "url": "https://www.krea.ai/features/ai-video-generator",
+          "domain": "krea.ai",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "rank": 10,
+          "title": "VideoGPT - AI Video Generator - App Store - Apple",
+          "url": "https://apps.apple.com/us/app/videogpt-ai-video-generator/id6451396274",
+          "domain": "apps.apple.com",
+          "source_position": 4,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a120b84bf94bb95784ae",
+          "source_created_at": "2026-12-15 20:20:48 UTC",
+          "organic_count": 8,
+          "next_offset": 10,
+          "pagination_source": "provider_next"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a121d12e2e88022081c0",
+          "source_created_at": "2026-12-15 20:20:49 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "url": "https://www.canva.com/features/ai-video-generator/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com › Video Editor",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator",
+          "url": "https://higgsfield.ai/ai-video",
+          "domain": "higgsfield.ai",
+          "displayed_link": "https://higgsfield.ai › ai-video",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator: Create Videos from Text",
+          "url": "https://picsart.com/ai-video-generator/",
+          "domain": "picsart.com",
+          "displayed_link": "https://picsart.com › Video",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator",
+          "url": "https://invideo.io/make/ai-video-generator/",
+          "domain": "invideo.io",
+          "displayed_link": "https://invideo.io › make › ai-video-generator",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com › products › firefly › features",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator",
+          "url": "https://runway.com/product/ai-video-generator",
+          "domain": "runway.com",
+          "displayed_link": "https://runway.com › Product",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator - Create Videos with Kling, Seedance & ...",
+          "url": "https://openart.ai/ai-video-generator/",
+          "domain": "openart.ai",
+          "displayed_link": "https://openart.ai › ai-video-generator",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "displayed_link": "https://leonardo.ai › ai-video-generator",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator - Create Videos with Kling, Seedance & ...",
+          "url": "https://openart.ai/ai-video-generator/",
+          "domain": "openart.ai",
+          "displayed_link": "https://openart.ai › ai-video-generator",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "displayed_link": "https://leonardo.ai › ai-video-generator",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator - Text to Video & Image to Video",
+          "url": "https://www.krea.ai/features/ai-video-generator",
+          "domain": "krea.ai",
+          "displayed_link": "https://www.krea.ai › features › ai-video-generator",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "VideoGPT - AI Video Generator - App Store - Apple",
+          "url": "https://apps.apple.com/us/app/videogpt-ai-video-generator/id6451396274",
+          "domain": "apps.apple.com",
+          "displayed_link": "https://apps.apple.com › app › videogpt-ai-video-gener...",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator – Text & Image to Video",
+          "url": "https://www.renderforest.com/ai-video-generator",
+          "domain": "renderforest.com",
+          "displayed_link": "https://www.renderforest.com › AI Tools",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "AI Video Generator - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=ai.video.generator&hl=en_US",
+          "domain": "play.google.com",
+          "displayed_link": "https://play.google.com › store › apps › details › id=ai.vi...",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "‎AI Video Generator & Maker with Veo 3",
+          "url": "https://gemini.google.com/videos",
+          "domain": "gemini.google.com",
+          "displayed_link": "https://gemini.google.com › videos",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "The 16 best AI video generators in 2026",
+          "url": "https://zapier.com/blog/best-ai-video-generator/",
+          "domain": "zapier.com",
+          "displayed_link": "https://zapier.com › App picks › Best apps",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "AI Text To Video Generator — Free. Pro Quality.",
+          "url": "https://www.kapwing.com/ai/text-to-video",
+          "domain": "kapwing.com",
+          "displayed_link": "https://www.kapwing.com › ai › text-to-video",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator: Create Amazing Videos with AI",
+          "url": "https://deevid.ai/",
+          "domain": "deevid.ai",
+          "displayed_link": "https://deevid.ai",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    },
+    "0390f2134c6bdd6b1278a38522ffd3804c1976288a1166cca3872f95142fb348": {
+      "id": "0390f2134c6bdd6b1278a38522ffd3804c1976288a1166cca3872f95142fb348",
+      "keyword": "ai video generator",
+      "device": "mobile",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:20:50.790Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "url": "https://www.canva.com/features/ai-video-generator/",
+          "domain": "canva.com",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free AI Video Generator",
+          "url": "https://higgsfield.ai/ai-video",
+          "domain": "higgsfield.ai",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "AI Video Generator: Create Videos from Text",
+          "url": "https://picsart.com/ai-video-generator/",
+          "domain": "picsart.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Free AI Video Generator",
+          "url": "https://invideo.io/make/ai-video-generator/",
+          "domain": "invideo.io",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "Free AI Video Generator | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
+          "domain": "adobe.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "AI Video Generator",
+          "url": "https://runway.com/product/ai-video-generator",
+          "domain": "runway.com",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "Free AI Video Generator",
+          "url": "https://www.veed.io/tools/ai-video",
+          "domain": "veed.io",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Free AI Video Generator - Make Stunning Videos with AI",
+          "url": "https://www.heygen.com/tool/ai-video-generator",
+          "domain": "heygen.com",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "rank": 9,
+          "title": "Free AI Video Generator - Text to Video & Image to Video",
+          "url": "https://www.krea.ai/features/ai-video-generator",
+          "domain": "krea.ai",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "rank": 10,
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "source_position": 3,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a1222cd7a1159171b63a",
+          "source_created_at": "2026-12-15 20:20:50 UTC",
+          "organic_count": 7,
+          "next_offset": 10,
+          "pagination_source": "provider_next"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a12588f291b7d2176114",
+          "source_created_at": "2026-12-15 20:20:53 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "url": "https://www.canva.com/features/ai-video-generator/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator",
+          "url": "https://higgsfield.ai/ai-video",
+          "domain": "higgsfield.ai",
+          "displayed_link": "https://higgsfield.ai",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator: Create Videos from Text",
+          "url": "https://picsart.com/ai-video-generator/",
+          "domain": "picsart.com",
+          "displayed_link": "https://picsart.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator",
+          "url": "https://invideo.io/make/ai-video-generator/",
+          "domain": "invideo.io",
+          "displayed_link": "https://invideo.io",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "AI Video Generator",
+          "url": "https://runway.com/product/ai-video-generator",
+          "domain": "runway.com",
+          "displayed_link": "https://runway.com",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator",
+          "url": "https://www.veed.io/tools/ai-video",
+          "domain": "veed.io",
+          "displayed_link": "https://www.veed.io",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator - Make Stunning Videos with AI",
+          "url": "https://www.heygen.com/tool/ai-video-generator",
+          "domain": "heygen.com",
+          "displayed_link": "https://www.heygen.com",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator - Text to Video & Image to Video",
+          "url": "https://www.krea.ai/features/ai-video-generator",
+          "domain": "krea.ai",
+          "displayed_link": "https://www.krea.ai",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "displayed_link": "https://leonardo.ai",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator – Text & Image to Video",
+          "url": "https://www.renderforest.com/ai-video-generator",
+          "domain": "renderforest.com",
+          "displayed_link": "https://www.renderforest.com",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "AI Video Generator - Create Videos with Kling, Seedance & Veo 3 | OpenArt",
+          "url": "https://openart.ai/ai-video-generator/",
+          "domain": "openart.ai",
+          "displayed_link": "https://openart.ai",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "‎AI Video Generator & Maker with Veo 3",
+          "url": "https://gemini.google.com/videos",
+          "domain": "gemini.google.com",
+          "displayed_link": "https://gemini.google.com",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "The 16 best AI video generators in 2026",
+          "url": "https://zapier.com/blog/best-ai-video-generator/",
+          "domain": "zapier.com",
+          "displayed_link": "https://zapier.com",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator: Create Amazing Videos with AI",
+          "url": "https://deevid.ai/",
+          "domain": "deevid.ai",
+          "displayed_link": "https://deevid.ai",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "AI Text To Video Generator — Free. Pro Quality.",
+          "url": "https://www.kapwing.com/ai/text-to-video",
+          "domain": "kapwing.com",
+          "displayed_link": "https://www.kapwing.com",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator – Unlimited, No Sign-up",
+          "url": "https://raphael.app/ai-video-generator",
+          "domain": "raphael.app",
+          "displayed_link": "https://raphael.app",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    },
+    "b719d42153e76aa3b7bb569668a42e257c5a6691c24a0a88a360a7029cf6be61": {
+      "id": "b719d42153e76aa3b7bb569668a42e257c5a6691c24a0a88a360a7029cf6be61",
+      "keyword": "ai image generator",
+      "device": "desktop",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:20:54.346Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Free AI Image Generator: Text to Image, Photos & Art",
+          "url": "https://higgsfield.ai/ai-image",
+          "domain": "higgsfield.ai",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free AI Image Generator: Text to Image",
+          "url": "https://www.canva.com/ai-image-generator/",
+          "domain": "canva.com",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "AI Image Generator",
+          "url": "https://chatgpt.com/images/",
+          "domain": "chatgpt.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Free Online AI Text to Image Generator",
+          "url": "https://www.adobe.com/products/firefly/features/text-to-image.html",
+          "domain": "adobe.com",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "AI Image Generator",
+          "url": "https://deepai.org/machine-learning-model/text2img",
+          "domain": "deepai.org",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "AI Image Generator - Create Free Text to Images with 30+ ...",
+          "url": "https://www.imagine.art/ai-image-generator",
+          "domain": "imagine.art",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "Create Custom AI Images From Your Photos",
+          "url": "https://gemini.google.com/images",
+          "domain": "gemini.google.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Free AI Image Generator - Bing Image Creator",
+          "url": "https://www.bing.com/images/create/ai-image-generator",
+          "domain": "bing.com",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "rank": 9,
+          "title": "AI Image Generator: Create Images from Text",
+          "url": "https://picsart.com/ai-image-generator/",
+          "domain": "picsart.com",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "rank": 10,
+          "title": "AI Image Generator",
+          "url": "https://www.design.com/ai-image-generator",
+          "domain": "design.com",
+          "source_position": 1,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a126bd62cd05079280ea",
+          "source_created_at": "2026-12-15 20:20:54 UTC",
+          "organic_count": 9,
+          "next_offset": 10,
+          "pagination_source": "provider_next"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a127a02ca9169e4c5735",
+          "source_created_at": "2026-12-15 20:20:55 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "Free AI Image Generator: Text to Image, Photos & Art",
+          "url": "https://higgsfield.ai/ai-image",
+          "domain": "higgsfield.ai",
+          "displayed_link": "https://higgsfield.ai › ai-image",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Image Generator: Text to Image",
+          "url": "https://www.canva.com/ai-image-generator/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com › ai-image-generator",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://chatgpt.com/images/",
+          "domain": "chatgpt.com",
+          "displayed_link": "https://chatgpt.com › images",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Free Online AI Text to Image Generator",
+          "url": "https://www.adobe.com/products/firefly/features/text-to-image.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com › products › firefly › features",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://deepai.org/machine-learning-model/text2img",
+          "domain": "deepai.org",
+          "displayed_link": "https://deepai.org › machine-learning-model",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator - Create Free Text to Images with 30+ ...",
+          "url": "https://www.imagine.art/ai-image-generator",
+          "domain": "imagine.art",
+          "displayed_link": "https://www.imagine.art › ai-image-generator",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "Create Custom AI Images From Your Photos",
+          "url": "https://gemini.google.com/images",
+          "domain": "gemini.google.com",
+          "displayed_link": "https://gemini.google.com › images",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Image Generator - Bing Image Creator",
+          "url": "https://www.bing.com/images/create/ai-image-generator",
+          "domain": "bing.com",
+          "displayed_link": "https://www.bing.com › images › create › ai-image-gen...",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator: Create Images from Text",
+          "url": "https://picsart.com/ai-image-generator/",
+          "domain": "picsart.com",
+          "displayed_link": "https://picsart.com › Image",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://www.design.com/ai-image-generator",
+          "domain": "design.com",
+          "displayed_link": "https://www.design.com › ai-image-generator",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator - Create Art from Text",
+          "url": "https://dream.ai/create",
+          "domain": "dream.ai",
+          "displayed_link": "https://dream.ai › ... › Download for Android",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI image and photo generator: every top model",
+          "url": "https://morphic.com/resources/tools/ai-image-generator",
+          "domain": "morphic.com",
+          "displayed_link": "https://morphic.com › Resources › Tools",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "Leonardo.Ai - Image Generator - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=ai.leonardo.leonardo&hl=en_US",
+          "domain": "play.google.com",
+          "displayed_link": "https://play.google.com › store › apps › details › id=ai.le...",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Image Generator - Text to Image | Felo AI",
+          "url": "https://felo.ai/tools/ai-image",
+          "domain": "felo.ai",
+          "displayed_link": "https://felo.ai › tools › ai-image",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "Free Text to Image & AI Photo Generator",
+          "url": "https://www.krea.ai/features/ai-image-generator",
+          "domain": "krea.ai",
+          "displayed_link": "https://www.krea.ai › features › ai-image-generator",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator - Create AI Images for Free",
+          "url": "https://leonardo.ai/ai-image-generator",
+          "domain": "leonardo.ai",
+          "displayed_link": "https://leonardo.ai › ai-image-generator",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "DALL-E Free AI Image Generator | Powered by Dall-E",
+          "url": "https://www.dall-efree.com/",
+          "domain": "dall-efree.com",
+          "displayed_link": "https://www.dall-efree.com",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator from Text Online for Free",
+          "url": "https://monica.im/image-tools/ai-image-generator-from-text",
+          "domain": "monica.im",
+          "displayed_link": "https://monica.im › image-tools › ai-image-generator-fro...",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator: Features and Use Cases",
+          "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer/ai-image-generator",
+          "domain": "microsoft.com",
+          "displayed_link": "https://www.microsoft.com › en-us › microsoft-designer",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    },
+    "89b81741bd08fb73609577fa4f1baa90b226fdad043f0fb94984db3c3b21efa9": {
+      "id": "89b81741bd08fb73609577fa4f1baa90b226fdad043f0fb94984db3c3b21efa9",
+      "keyword": "ai image generator",
+      "device": "mobile",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:20:56.751Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Free AI Image Generator: Text to Image, Photos & Art",
+          "url": "https://higgsfield.ai/ai-image",
+          "domain": "higgsfield.ai",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free AI Image Generator: Text to Image",
+          "url": "https://www.canva.com/ai-image-generator/",
+          "domain": "canva.com",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "AI Image Generator",
+          "url": "https://chatgpt.com/images/",
+          "domain": "chatgpt.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Free Online AI Text to Image Generator",
+          "url": "https://www.adobe.com/products/firefly/features/text-to-image.html",
+          "domain": "adobe.com",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "AI Image Generator",
+          "url": "https://deepai.org/machine-learning-model/text2img",
+          "domain": "deepai.org",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "AI Image Generator - Create Free Text to Images with 30+ Models",
+          "url": "https://www.imagine.art/ai-image-generator",
+          "domain": "imagine.art",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "Create Custom AI Images From Your Photos",
+          "url": "https://gemini.google.com/images",
+          "domain": "gemini.google.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Free AI Image Generator - Bing Image Creator",
+          "url": "https://www.bing.com/images/create/ai-image-generator",
+          "domain": "bing.com",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "rank": 9,
+          "title": "AI Image Generator: Create Images from Text",
+          "url": "https://picsart.com/ai-image-generator/",
+          "domain": "picsart.com",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "rank": 10,
+          "title": "AI Image Generator (free, no sign-up, unlimited)",
+          "url": "https://perchance.org/ai-text-to-image-generator",
+          "domain": "perchance.org",
+          "source_position": 2,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a128f61b7df40629fb67",
+          "source_created_at": "2026-12-15 20:20:56 UTC",
+          "organic_count": 9,
+          "next_offset": 10,
+          "pagination_source": "provider_next"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a129f3f3539c748d423a",
+          "source_created_at": "2026-12-15 20:20:57 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "Free AI Image Generator: Text to Image, Photos & Art",
+          "url": "https://higgsfield.ai/ai-image",
+          "domain": "higgsfield.ai",
+          "displayed_link": "https://higgsfield.ai",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Image Generator: Text to Image",
+          "url": "https://www.canva.com/ai-image-generator/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://chatgpt.com/images/",
+          "domain": "chatgpt.com",
+          "displayed_link": "https://chatgpt.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Free Online AI Text to Image Generator",
+          "url": "https://www.adobe.com/products/firefly/features/text-to-image.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://deepai.org/machine-learning-model/text2img",
+          "domain": "deepai.org",
+          "displayed_link": "https://deepai.org",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator - Create Free Text to Images with 30+ Models",
+          "url": "https://www.imagine.art/ai-image-generator",
+          "domain": "imagine.art",
+          "displayed_link": "https://www.imagine.art",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "Create Custom AI Images From Your Photos",
+          "url": "https://gemini.google.com/images",
+          "domain": "gemini.google.com",
+          "displayed_link": "https://gemini.google.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Image Generator - Bing Image Creator",
+          "url": "https://www.bing.com/images/create/ai-image-generator",
+          "domain": "bing.com",
+          "displayed_link": "https://www.bing.com",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator: Create Images from Text",
+          "url": "https://picsart.com/ai-image-generator/",
+          "domain": "picsart.com",
+          "displayed_link": "https://picsart.com",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image Generator: Create Images from Text",
+          "url": "https://picsart.com/ai-image-generator/",
+          "domain": "picsart.com",
+          "displayed_link": "https://picsart.com",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator (free, no sign-up, unlimited)",
+          "url": "https://perchance.org/ai-text-to-image-generator",
+          "domain": "perchance.org",
+          "displayed_link": "https://perchance.org",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://www.design.com/ai-image-generator",
+          "domain": "design.com",
+          "displayed_link": "https://www.design.com",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator - Create Images from Text or Photos",
+          "url": "https://openart.ai/ai-image-generator/",
+          "domain": "openart.ai",
+          "displayed_link": "https://openart.ai",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator - Create Art from Text",
+          "url": "https://dream.ai/create",
+          "domain": "dream.ai",
+          "displayed_link": "https://dream.ai",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Image Generator Online",
+          "url": "https://kling.ai/feature/ai-image-generator",
+          "domain": "kling.ai",
+          "displayed_link": "https://kling.ai",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Image Generator - No Watermark, No Sign Up",
+          "url": "https://magichour.ai/products/ai-image-generator",
+          "domain": "magichour.ai",
+          "displayed_link": "https://magichour.ai",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI image and photo generator: every top model",
+          "url": "https://morphic.com/resources/tools/ai-image-generator",
+          "domain": "morphic.com",
+          "displayed_link": "https://morphic.com",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "Free Text to Image & AI Photo Generator",
+          "url": "https://www.krea.ai/features/ai-image-generator",
+          "domain": "krea.ai",
+          "displayed_link": "https://www.krea.ai",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image Generator",
+          "url": "https://deevid.ai/ai-image-generator",
+          "domain": "deevid.ai",
+          "displayed_link": "https://deevid.ai",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    },
+    "9576b08c1db263b2f09a48d9722f18ba7c833ff4ea3430bcaa2ebe1ba0c0fff4": {
+      "id": "9576b08c1db263b2f09a48d9722f18ba7c833ff4ea3430bcaa2ebe1ba0c0fff4",
+      "keyword": "image to video ai",
+      "device": "desktop",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:20:58.684Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Free AI Image to Video Generator",
+          "url": "https://www.veed.io/tools/image-to-video-ai",
+          "domain": "veed.io",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free Image to Video AI Generator Online (No Sign Up)",
+          "url": "https://magichour.ai/products/image-to-video",
+          "domain": "magichour.ai",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "Free Online Image to Video AI | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/image-to-video.html",
+          "domain": "adobe.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Image to Video AI - Turn Photos into Animated Videos",
+          "url": "https://www.genspark.ai/tools/image-to-video-ai",
+          "domain": "genspark.ai",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "Free Image to Video AI Generator, Animate Any Photo",
+          "url": "https://www.heygen.com/tool/image-to-video",
+          "domain": "heygen.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "Free Image & Photo to Video AI Generator",
+          "url": "https://viggle.ai/tools/image-to-video-ai",
+          "domain": "viggle.ai",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "Free online image to video AI generator",
+          "url": "https://www.canva.com/ai-image-to-video/",
+          "domain": "canva.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "rank": 9,
+          "title": "Free Image to Video AI Generator",
+          "url": "https://deevid.ai/image-to-video",
+          "domain": "deevid.ai",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "rank": 10,
+          "title": "Image-to-video AI generation tools",
+          "url": "https://artlist.io/ai/video-generator/image-to-video",
+          "domain": "artlist.io",
+          "source_position": 1,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a12ac9d30d3c0e5a3ea6",
+          "source_created_at": "2026-12-15 20:20:58 UTC",
+          "organic_count": 9,
+          "next_offset": 10,
+          "pagination_source": "provider_next"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a12bd181690fb35479a1",
+          "source_created_at": "2026-12-15 20:20:59 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "Free AI Image to Video Generator",
+          "url": "https://www.veed.io/tools/image-to-video-ai",
+          "domain": "veed.io",
+          "displayed_link": "https://www.veed.io › VEED Tools",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image to Video AI Generator Online (No Sign Up)",
+          "url": "https://magichour.ai/products/image-to-video",
+          "domain": "magichour.ai",
+          "displayed_link": "https://magichour.ai › Tools",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "Free Online Image to Video AI | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/image-to-video.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com › products › firefly › features",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Image to Video AI - Turn Photos into Animated Videos",
+          "url": "https://www.genspark.ai/tools/image-to-video-ai",
+          "domain": "genspark.ai",
+          "displayed_link": "https://www.genspark.ai › Tools",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image to Video AI Generator, Animate Any Photo",
+          "url": "https://www.heygen.com/tool/image-to-video",
+          "domain": "heygen.com",
+          "displayed_link": "https://www.heygen.com › Tool",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image & Photo to Video AI Generator",
+          "url": "https://viggle.ai/tools/image-to-video-ai",
+          "domain": "viggle.ai",
+          "displayed_link": "https://viggle.ai › tools › image-to-video-ai",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "Free online image to video AI generator",
+          "url": "https://www.canva.com/ai-image-to-video/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com › ai-image-to-video",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://leonardo.ai/ai-video-generator",
+          "domain": "leonardo.ai",
+          "displayed_link": "https://leonardo.ai › ai-video-generator",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image to Video AI Generator",
+          "url": "https://deevid.ai/image-to-video",
+          "domain": "deevid.ai",
+          "displayed_link": "https://deevid.ai › image-to-video",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "title": "Image-to-video AI generation tools",
+          "url": "https://artlist.io/ai/video-generator/image-to-video",
+          "domain": "artlist.io",
+          "displayed_link": "https://artlist.io › Artlist AI › Video Generator",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "Imgveo AI - Free AI Video Generator | Text & Image to Video",
+          "url": "https://imgveo.com/",
+          "domain": "imgveo.com",
+          "displayed_link": "https://imgveo.com",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image to Video Generator — Animate Any Photo Free",
+          "url": "https://www.vidu.com/ai-image-to-video",
+          "domain": "vidu.com",
+          "displayed_link": "https://www.vidu.com › ai-image-to-video",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image to Video Generator | VioEvo",
+          "url": "https://www.vioevo.com/image-to-video",
+          "domain": "vioevo.com",
+          "displayed_link": "https://www.vioevo.com › image-to-video",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "Image to Video AI Generator | invideo",
+          "url": "https://invideo.io/make/image-to-videos/",
+          "domain": "invideo.io",
+          "displayed_link": "https://invideo.io › make › image-to-videos",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "Image to Video AI: How to Turn Any Photo Into a Video",
+          "url": "https://www.youtube.com/watch?v=tgwoRjhJ2ak",
+          "domain": "youtube.com",
+          "displayed_link": "4.4K+ views",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image to Video Generator - Free Online, No Watermark",
+          "url": "https://myedit.online/en/video-editor/image-to-video",
+          "domain": "myedit.online",
+          "displayed_link": "https://myedit.online › Home › MyEdit Video",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "Image to Video AI — Animate Stills Into Clips",
+          "url": "https://layer.ai/features/image-to-video",
+          "domain": "layer.ai",
+          "displayed_link": "https://layer.ai › Features",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "AI Image to Video Generator: Create Cinematic Video",
+          "url": "https://letsenhance.io/ai-image-to-video",
+          "domain": "letsenhance.io",
+          "displayed_link": "https://letsenhance.io › ai-image-to-video",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "Free Image to Video AI: Animate Photos, 15+ Models",
+          "url": "https://fliki.ai/features/image-to-video",
+          "domain": "fliki.ai",
+          "displayed_link": "https://fliki.ai › Features",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    },
+    "caa62d92350d8fa46bffd4ab20665cf8ab129c617928c092c26ee4b37816868b": {
+      "id": "caa62d92350d8fa46bffd4ab20665cf8ab129c617928c092c26ee4b37816868b",
+      "keyword": "image to video ai",
+      "device": "mobile",
+      "profile": {
+        "engine": "google",
+        "google_domain": "google.com",
+        "gl": "us",
+        "hl": "en",
+        "location": "United States",
+        "depth": 10,
+        "ranking": "organic-url-sequence-v2-direct-links"
+      },
+      "captured_at": "2026-12-15T20:21:00.512Z",
+      "status": "ok",
+      "requests": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Free AI Image to Video Generator",
+          "url": "https://www.veed.io/tools/image-to-video-ai",
+          "domain": "veed.io",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "rank": 2,
+          "title": "Free online image to video AI generator",
+          "url": "https://www.canva.com/ai-image-to-video/",
+          "domain": "canva.com",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "rank": 3,
+          "title": "Free Online Image to Video AI | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/image-to-video.html",
+          "domain": "adobe.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "rank": 4,
+          "title": "Free Image to Video AI Generator",
+          "url": "https://deevid.ai/image-to-video",
+          "domain": "deevid.ai",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "rank": 5,
+          "title": "Free Image to Video AI Generator, Animate Any Photo",
+          "url": "https://www.heygen.com/tool/image-to-video",
+          "domain": "heygen.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "rank": 6,
+          "title": "Free Image & Photo to Video AI Generator",
+          "url": "https://viggle.ai/tools/image-to-video-ai",
+          "domain": "viggle.ai",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "rank": 7,
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://pixlr.com/video-generator/",
+          "domain": "pixlr.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "rank": 8,
+          "title": "Image To Video AI: Transform Photos Into Videos",
+          "url": "https://elevenlabs.io/image-video",
+          "domain": "elevenlabs.io",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "rank": 9,
+          "title": "AI Image to Video Generator — Animate Any Photo Free",
+          "url": "https://www.vidu.com/ai-image-to-video",
+          "domain": "vidu.com",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "rank": 10,
+          "title": "Free Image to Video AI Generator Online | ImageToVid",
+          "url": "https://imagetovid.ai/",
+          "domain": "imagetovid.ai",
+          "source_position": 2,
+          "source_start": 10
+        }
+      ],
+      "pages": [
+        {
+          "start": 0,
+          "search_id": "6b21a12c6a1f11b3d1794225",
+          "source_created_at": "2026-12-15 20:21:00 UTC",
+          "organic_count": 9,
+          "next_offset": 10,
+          "pagination_source": "manual_start"
+        },
+        {
+          "start": 10,
+          "search_id": "6b21a12d2cd7a113cae65875",
+          "source_created_at": "2026-12-15 20:21:01 UTC",
+          "organic_count": 10
+        }
+      ],
+      "observations": [
+        {
+          "title": "Free AI Image to Video Generator",
+          "url": "https://www.veed.io/tools/image-to-video-ai",
+          "domain": "veed.io",
+          "displayed_link": "https://www.veed.io",
+          "source_position": 1,
+          "source_start": 0
+        },
+        {
+          "title": "Free online image to video AI generator",
+          "url": "https://www.canva.com/ai-image-to-video/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com",
+          "source_position": 2,
+          "source_start": 0
+        },
+        {
+          "title": "Free Online Image to Video AI | Adobe Firefly",
+          "url": "https://www.adobe.com/products/firefly/features/image-to-video.html",
+          "domain": "adobe.com",
+          "displayed_link": "https://www.adobe.com",
+          "source_position": 3,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image to Video AI Generator",
+          "url": "https://deevid.ai/image-to-video",
+          "domain": "deevid.ai",
+          "displayed_link": "https://deevid.ai",
+          "source_position": 4,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image to Video AI Generator, Animate Any Photo",
+          "url": "https://www.heygen.com/tool/image-to-video",
+          "domain": "heygen.com",
+          "displayed_link": "https://www.heygen.com",
+          "source_position": 5,
+          "source_start": 0
+        },
+        {
+          "title": "Free Image & Photo to Video AI Generator",
+          "url": "https://viggle.ai/tools/image-to-video-ai",
+          "domain": "viggle.ai",
+          "displayed_link": "https://viggle.ai",
+          "source_position": 6,
+          "source_start": 0
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://pixlr.com/video-generator/",
+          "domain": "pixlr.com",
+          "displayed_link": "https://pixlr.com",
+          "source_position": 7,
+          "source_start": 0
+        },
+        {
+          "title": "Image To Video AI: Transform Photos Into Videos",
+          "url": "https://elevenlabs.io/image-video",
+          "domain": "elevenlabs.io",
+          "displayed_link": "https://elevenlabs.io",
+          "source_position": 8,
+          "source_start": 0
+        },
+        {
+          "title": "AI Image to Video Generator — Animate Any Photo Free",
+          "url": "https://www.vidu.com/ai-image-to-video",
+          "domain": "vidu.com",
+          "displayed_link": "https://www.vidu.com",
+          "source_position": 9,
+          "source_start": 0
+        },
+        {
+          "title": "Image To Video AI: Transform Photos Into Videos",
+          "url": "https://elevenlabs.io/image-video",
+          "domain": "elevenlabs.io",
+          "displayed_link": "https://elevenlabs.io",
+          "source_position": 1,
+          "source_start": 10
+        },
+        {
+          "title": "Free Image to Video AI Generator Online | ImageToVid",
+          "url": "https://imagetovid.ai/",
+          "domain": "imagetovid.ai",
+          "displayed_link": "https://imagetovid.ai",
+          "source_position": 2,
+          "source_start": 10
+        },
+        {
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "url": "https://pixlr.com/video-generator/",
+          "domain": "pixlr.com",
+          "displayed_link": "https://pixlr.com",
+          "source_position": 3,
+          "source_start": 10
+        },
+        {
+          "title": "Imgveo AI - Free AI Video Generator | Text & Image to Video",
+          "url": "https://imgveo.com/",
+          "domain": "imgveo.com",
+          "displayed_link": "https://imgveo.com",
+          "source_position": 4,
+          "source_start": 10
+        },
+        {
+          "title": "Photo to Video AI Generator - Animate Images Free",
+          "url": "https://www.domoai.app/create/animate",
+          "domain": "domoai.app",
+          "displayed_link": "https://www.domoai.app",
+          "source_position": 5,
+          "source_start": 10
+        },
+        {
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "url": "https://www.canva.com/features/ai-video-generator/",
+          "domain": "canva.com",
+          "displayed_link": "https://www.canva.com",
+          "source_position": 6,
+          "source_start": 10
+        },
+        {
+          "title": "Image to Video AI Generator | invideo",
+          "url": "https://invideo.io/make/image-to-videos/",
+          "domain": "invideo.io",
+          "displayed_link": "https://invideo.io",
+          "source_position": 7,
+          "source_start": 10
+        },
+        {
+          "title": "AI Video Generator - Text & Image to Video | Felo AI",
+          "url": "https://felo.ai/ai-video-generator",
+          "domain": "felo.ai",
+          "displayed_link": "https://felo.ai",
+          "source_position": 8,
+          "source_start": 10
+        },
+        {
+          "title": "Free Image to Video AI: Animate Photos, 15+ Models",
+          "url": "https://fliki.ai/features/image-to-video",
+          "domain": "fliki.ai",
+          "displayed_link": "https://fliki.ai",
+          "source_position": 9,
+          "source_start": 10
+        },
+        {
+          "title": "MindVideo AI: All-in-One AI Video Generator & Creative Platform",
+          "url": "https://www.mindvideo.ai/",
+          "domain": "mindvideo.ai",
+          "displayed_link": "https://www.mindvideo.ai",
+          "source_position": 10,
+          "source_start": 10
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-15T20:21:01.950Z"
+}
