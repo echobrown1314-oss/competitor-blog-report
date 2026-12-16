@@ -135,15 +135,6 @@
         "publishedAt": "",
         "updatedAt": "",
         "canonicalKey": "higgsfield.ai/canvas"
-      },
-      {
-        "id": "2d2be644c06edd3922d0facea9c6d7f5e1995ec7",
-        "title": "Supercomputer",
-        "url": "https://higgsfield.ai/supercomputer",
-        "lastmod": "",
-        "publishedAt": "",
-        "updatedAt": "",
-        "canonicalKey": "higgsfield.ai/supercomputer"
       }
     ],
     "LibTV": [
@@ -162,18 +153,18 @@
         "id": "36c00591bfcd05064aa6fef6935dd87b68328a2c",
         "title": "Skill",
         "url": "https://www.flova.ai/en/skill/",
-        "lastmod": "2026-12-15T13:39:12.089Z",
+        "lastmod": "2026-12-16T11:19:09.596Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-15T13:39:12.089Z",
+        "updatedAt": "2026-12-16T11:19:09.596Z",
         "canonicalKey": "flova.ai/skill"
       },
       {
         "id": "da5948162c254fbb846e788414c253c4f8c05c8e",
         "title": "Agent CLI",
         "url": "https://www.flova.ai/en/agent-cli/",
-        "lastmod": "2026-12-15T13:39:12.089Z",
+        "lastmod": "2026-12-16T11:19:09.596Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-15T13:39:12.089Z",
+        "updatedAt": "2026-12-16T11:19:09.596Z",
         "canonicalKey": "flova.ai/agent-cli"
       },
       {
