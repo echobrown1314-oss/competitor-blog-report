@@ -96,60 +96,6 @@
     "JXP": [],
     "Pollo AI": [
       {
-        "key": "548f4162a423369961625d8ccf4554278e9e5403",
-        "url": "https://pollo.ai/hub/nano-banana-3-overview",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "f810b73e34d6ace149307a29fa96ad5de2d8ed87",
-        "url": "https://pollo.ai/hub/best-nano-banana-3-prompts",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "78b2bdbbb6f2b455af6c9f75636533ee20865822",
-        "url": "https://pollo.ai/hub/christmas-video-prompts",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "7c531ad4c3e8ee6ba08350bf4b66d53ec2983d0a",
-        "url": "https://pollo.ai/hub/ai-video-pricing-in-chatgpt",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "ad5bacad2fb9d289a09a2f0362277132665e85f5",
-        "url": "https://pollo.ai/hub/happywan-vs-seedance-2-5",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "6aa679ab2c0ed979c038e43a5ee9411b759eb576",
-        "url": "https://pollo.ai/hub/ai-video-cost-calculator",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "a6e69f3f5152dfbe98242ca965873a9a6a0149ef",
-        "url": "https://pollo.ai/hub/how-to-use-happywan",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "e2f113056ffef536153c3408f5e9c0ed0d6f1d38",
-        "url": "https://pollo.ai/hub/what-is-happywan",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "67832ac4f312f7d82824dde00cbb30c68fcd388a",
-        "url": "https://pollo.ai/hub/happywan-prompt-guide",
-        "date": "Dec 9, 2026",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
         "key": "b7b34f745462b71000e1ff27577c49daee564971",
         "url": "https://pollo.ai/hub/nano-banana-3-vs-seedream-5-5",
         "date": "Dec 10, 2026",
@@ -496,39 +442,27 @@
         "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-chatgpt",
         "date": "Dec 16, 2026",
         "reportedAt": "2026-12-16T12:18:32.249Z"
+      },
+      {
+        "key": "3aaaf880b9cdede0b638f4f2f1e73abf528c7742",
+        "url": "https://pollo.ai/hub/how-to-create-narrated-explainer-video-in-chatgpt",
+        "date": "Dec 17, 2026",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "89283a7c48281e1261512cd063a0c3aa5ee86989",
+        "url": "https://pollo.ai/hub/ugc-video-ad-prompts-ecommerce-brands",
+        "date": "Dec 17, 2026",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "43511131e67ff540a376b5cde7d39d9f1c643f18",
+        "url": "https://pollo.ai/hub/how-to-use-seedance-2-6",
+        "date": "Dec 17, 2026",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "99db397c466c34e4abdb1f5b7c0cc015e992f458",
-        "url": "https://higgsfield.ai/blog/how-to-make-ai-avatar-2026",
-        "date": "2026-12-08T22:14:00.000Z",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "d8bcafa8eee91d768db23d4465a0f00709d69972",
-        "url": "https://higgsfield.ai/blog/nano-banana-3-on-higgsfield",
-        "date": "2026-12-08T18:00:00.000Z",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "e98c4423017f1860ac6d378552ab0b5b84b93359",
-        "url": "https://higgsfield.ai/blog/higgsfield-vs-magnific-2026",
-        "date": "2026-12-08T17:15:00.000Z",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "80393a4aefffa874bef4bcd8c75eaa6347a1a573",
-        "url": "https://higgsfield.ai/blog/higgsfield-vs-adobe-firefly-2026",
-        "date": "2026-12-08T16:10:00.000Z",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
-      {
-        "key": "654b9a19e50feef8075be2af90a8677620a4dc37",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-08",
-        "reportedAt": "2026-12-09T12:39:43.431Z"
-      },
       {
         "key": "2c025a16558b5bd041451da363fbf514da14552f",
         "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
@@ -678,6 +612,36 @@
         "url": "https://higgsfield.ai/blog/best-openart-alternatives-2027",
         "date": "2026-12-15T16:04:00.000Z",
         "reportedAt": "2026-12-15T20:15:09.822Z"
+      },
+      {
+        "key": "2cb359ca8bc0a60e4444380cb9289f3bf099aac9",
+        "url": "https://higgsfield.ai/blog/best-ways-to-access-meta-muse",
+        "date": "2026-12-16T23:13:00.000Z",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "25fc0a72bee19ec64f66f0043345beec52f92cd3",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-16T23:13:00.000Z",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "f2aa042c7c39dc885c1fb68e57981ba35ca9fbb8",
+        "url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield",
+        "date": "2026-12-16T19:43:00.000Z",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "e131d6c62f8149a3a7f800a0e25ae391f8eb7583",
+        "url": "https://higgsfield.ai/blog/how-to-generate-ai-videos-and-images-in-cursor-and-codex",
+        "date": "2026-12-16T17:22:00.000Z",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
+      },
+      {
+        "key": "1914efe8c9b68945d012d70bf84f36c08350125b",
+        "url": "https://higgsfield.ai/blog/best-krea-alternatives",
+        "date": "2026-12-16T17:01:00.000Z",
+        "reportedAt": "2026-12-17T07:10:00.801Z"
       }
     ]
   }
