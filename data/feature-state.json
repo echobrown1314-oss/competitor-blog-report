@@ -153,18 +153,18 @@
         "id": "36c00591bfcd05064aa6fef6935dd87b68328a2c",
         "title": "Skill",
         "url": "https://www.flova.ai/en/skill/",
-        "lastmod": "2026-12-17T06:49:36.470Z",
+        "lastmod": "2026-12-18T15:07:31.881Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-17T06:49:36.470Z",
+        "updatedAt": "2026-12-18T15:07:31.881Z",
         "canonicalKey": "flova.ai/skill"
       },
       {
         "id": "da5948162c254fbb846e788414c253c4f8c05c8e",
         "title": "Agent CLI",
         "url": "https://www.flova.ai/en/agent-cli/",
-        "lastmod": "2026-12-17T06:49:36.470Z",
+        "lastmod": "2026-12-18T15:07:31.881Z",
         "publishedAt": "",
-        "updatedAt": "2026-12-17T06:49:36.470Z",
+        "updatedAt": "2026-12-18T15:07:31.881Z",
         "canonicalKey": "flova.ai/agent-cli"
       },
       {
@@ -301,54 +301,54 @@
         "id": "2655f5d0b06c642c1f1d1984a23c3018b0137c0a",
         "title": "AI Avatar",
         "url": "https://www.topview.ai/ai-avatar",
-        "lastmod": "2026-12-04T09:10:26Z",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-04T09:10:26Z",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/ai-avatar"
       },
       {
         "id": "4c3710ddbdf676b4c24085f36eea9774cd3ee0a6",
         "title": "AI Video Generator",
         "url": "https://www.topview.ai/ai-video-generator",
-        "lastmod": "2026-12-14T01:46:31Z",
+        "lastmod": "2026-12-18T08:33:24Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-14T01:46:31Z",
+        "updatedAt": "2026-12-18T08:33:24Z",
         "canonicalKey": "topview.ai/ai-video-generator"
       },
       {
         "id": "578cdb11daed52555ba57a02cfb69d22b4a325aa",
         "title": "Motion Control",
         "url": "https://www.topview.ai/motion-control",
-        "lastmod": "2026-12-09T06:25:11Z",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-09T06:25:11Z",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/motion-control"
       },
       {
         "id": "a5675ae361acb38e92d9a1787aa66614bfd18fc1",
         "title": "Image Character Swap",
         "url": "https://www.topview.ai/image-character-swap",
-        "lastmod": "2026-04-23",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-04-23",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/image-character-swap"
       },
       {
         "id": "595fe5ffcec7047fa6ee69a3f119260f42026683",
         "title": "Image Face Swap",
         "url": "https://www.topview.ai/image-face-swap",
-        "lastmod": "2026-04-23",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-04-23",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/image-face-swap"
       },
       {
         "id": "8f5d8b8c8513ddbf986c0b78e6231dc92bdc09e1",
         "title": "Image Upscale",
         "url": "https://www.topview.ai/image-upscale",
-        "lastmod": "2026-12-04T14:23:53Z",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-04T14:23:53Z",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/image-upscale"
       },
       {
@@ -373,18 +373,18 @@
         "id": "ed5e8440d6af277d50e65833c82805095382d602",
         "title": "AI Image Generator",
         "url": "https://www.topview.ai/ai-image-generator",
-        "lastmod": "2026-12-14T01:46:31Z",
+        "lastmod": "2026-12-18T08:33:24Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-14T01:46:31Z",
+        "updatedAt": "2026-12-18T08:33:24Z",
         "canonicalKey": "topview.ai/ai-image-generator"
       },
       {
         "id": "9b49fd78d5219283dff382a7cf1ac03f5acbfd29",
         "title": "Motion Studio",
         "url": "https://www.topview.ai/motion-studio",
-        "lastmod": "2026-12-02T03:38:43Z",
+        "lastmod": "2026-12-17T11:06:54Z",
         "publishedAt": "2026",
-        "updatedAt": "2026-12-02T03:38:43Z",
+        "updatedAt": "2026-12-17T11:06:54Z",
         "canonicalKey": "topview.ai/motion-studio"
       },
       {
@@ -456,7 +456,7 @@
         "url": "https://www.topview.ai/virtual-try-on",
         "lastmod": "",
         "publishedAt": "2026",
-        "updatedAt": "Thu, 17 Dec 2026 06:57:25 GMT",
+        "updatedAt": "",
         "canonicalKey": "topview.ai/virtual-try-on"
       },
       {
@@ -1399,22 +1399,22 @@
     ],
     "Artlist": [
       {
-        "id": "b2f7f4c19a860ff3e5d3204c1ea6642b2dfa865f",
-        "title": "Voice Generator",
-        "url": "https://artlist.io/ai/voice-generator",
+        "id": "764870a2105937796bdad50b131902e22ecc4116",
+        "title": "Music Generator",
+        "url": "https://artlist.io/ai/music-generator",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "artlist.io/ai/voice-generator"
+        "canonicalKey": "artlist.io/ai/music-generator"
       },
       {
-        "id": "4d86fee824c67da633d22e2a6e55f2b4fc32c33f",
-        "title": "Seedream 5 0",
-        "url": "https://artlist.io/ai/models/seedream-5-0",
+        "id": "bf9d70c9abb2cc31b4495d83231190013a6460ba",
+        "title": "Image Generator",
+        "url": "https://artlist.io/ai/image-generator",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "artlist.io/ai/models/seedream-5-0"
+        "canonicalKey": "artlist.io/ai/image-generator"
       },
       {
         "id": "13b622234896e0d99500ad12790c4a9521f4ea38",
@@ -1426,13 +1426,121 @@
         "canonicalKey": "artlist.io/ai/video-generator"
       },
       {
-        "id": "e6d2f4f8dcfb0be6b4a14a89000985c888f97b1e",
-        "title": "Studio",
-        "url": "https://artlist.io/studio",
+        "id": "b2f7f4c19a860ff3e5d3204c1ea6642b2dfa865f",
+        "title": "Voice Generator",
+        "url": "https://artlist.io/ai/voice-generator",
         "lastmod": "",
         "publishedAt": "",
         "updatedAt": "",
-        "canonicalKey": "artlist.io/studio"
+        "canonicalKey": "artlist.io/ai/voice-generator"
+      },
+      {
+        "id": "1e9552059048c7dbc50b96ddac3ee4e9f2fc8b73",
+        "title": "Voice Over Generator",
+        "url": "https://toolkit.artlist.io/voice-over-generator",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "toolkit.artlist.io/voice-over-generator"
+      },
+      {
+        "id": "83fae6e05f2de090ca5827c389d081bcfdbdd333",
+        "title": "Avatars",
+        "url": "https://artlist.io/ai/avatars",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/avatars"
+      },
+      {
+        "id": "42ae5f5e7cb009c9dd6935f9a46d1f34381167e9",
+        "title": "Dubbing",
+        "url": "https://artlist.io/ai/dubbing",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/dubbing"
+      },
+      {
+        "id": "6ea844005f51e0a006ed237f984a5741c9bb060d",
+        "title": "3d Model Generator",
+        "url": "https://artlist.io/ai/3d-model-generator",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/3d-model-generator"
+      },
+      {
+        "id": "c25ef1070ea92987487f9d3e135a6e757db308e4",
+        "title": "Image Editor",
+        "url": "https://artlist.io/ai/image-editor",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/image-editor"
+      },
+      {
+        "id": "b80bfd7e18e3a44a1a9603e0a31983392328b637",
+        "title": "New",
+        "url": "https://image-editor.artlist.io/project/new",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "image-editor.artlist.io/project/new"
+      },
+      {
+        "id": "753a949eb34ca22a778e52c660dfb41f369282fe",
+        "title": "Agent",
+        "url": "https://artlist.io/ai/agent",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/agent"
+      },
+      {
+        "id": "15a5a40b332802d3f425b2400b23e1d9a1bb7954",
+        "title": "Chats",
+        "url": "https://toolkit.artlist.io/chats",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "toolkit.artlist.io/chats"
+      },
+      {
+        "id": "866317f1a6d9fae3527bafbc08c2cc0a86e05753",
+        "title": "Nano Banana 3",
+        "url": "https://artlist.io/ai/models/nano-banana-3",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/models/nano-banana-3"
+      },
+      {
+        "id": "e0294720b145b4b9158613224b8a28f500456f6c",
+        "title": "29489082949405 A Free Trial Explained",
+        "url": "https://help.artlist.io/hc/en-us/articles/29489082949405-A-free-Trial-explained",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "help.artlist.io/hc/en-us/articles/29489082949405-a-free-trial-explained"
+      },
+      {
+        "id": "3dcd30df6c3c96655f06700cba9bcb29606778d0",
+        "title": "Lipsync",
+        "url": "https://artlist.io/ai/lipsync",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/lipsync"
+      },
+      {
+        "id": "ecccbf983dba3528b4438799106e717e6e35bb09",
+        "title": "33334572931997 AI Plans",
+        "url": "https://help.artlist.io/hc/en-us/sections/33334572931997-AI-Plans",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "help.artlist.io/hc/en-us/sections/33334572931997-ai-plans"
       },
       {
         "id": "0e5a42081e5286e9ce3d310798462b1d368fd266",
@@ -1442,6 +1550,24 @@
         "publishedAt": "",
         "updatedAt": "",
         "canonicalKey": "help.artlist.io/hc/en-us/categories/33334424159005-ai-toolkit"
+      },
+      {
+        "id": "4d86fee824c67da633d22e2a6e55f2b4fc32c33f",
+        "title": "Seedream 5 0",
+        "url": "https://artlist.io/ai/models/seedream-5-0",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/ai/models/seedream-5-0"
+      },
+      {
+        "id": "e6d2f4f8dcfb0be6b4a14a89000985c888f97b1e",
+        "title": "Studio",
+        "url": "https://artlist.io/studio",
+        "lastmod": "",
+        "publishedAt": "",
+        "updatedAt": "",
+        "canonicalKey": "artlist.io/studio"
       },
       {
         "id": "9a899ceffcf7ac7f1c839d2c9afb5987f3b7890e",
