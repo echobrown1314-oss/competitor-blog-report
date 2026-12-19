@@ -8,12 +8,6 @@
     "WeShop AI": [],
     "Atlas Cloud": [
       {
-        "key": "4cc5cf14753880e860fa6ac7d800d4986437e376",
-        "url": "https://www.atlascloud.ai/blog/case-studies/open-vs-closed-ai-models-2026",
-        "date": "2026-12-10T17:27:13.354Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
         "key": "ec23ec369db642ae16b49a73dcdacaf51dbb697b",
         "url": "https://www.atlascloud.ai/blog/case-studies/open-vs-closed-ai-models-2026",
         "date": "2026-12-11T18:27:47.983Z",
@@ -29,66 +23,6 @@
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "6a5756b83fb4c1083689e5ebbc0bc446f7998e1f",
-        "url": "https://pollo.ai/hub/best-ai-image-model-for-ads",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "fe4d44f3a02bf2f0b4bb5f5ce8c575bdff2078d1",
-        "url": "https://pollo.ai/hub/how-to-create-your-own-superhero-story",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "0cd89e321f1d0ca1fee3dcea583be669cd89ba03",
-        "url": "https://pollo.ai/hub/best-heygen-alternatives-2027",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "dac33d8a1ffd2a39460f4d843b4faa3da973d364",
-        "url": "https://pollo.ai/hub/sora-in-claude",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "e7520ae62a6f6d38823b0837fe8728f7de198779",
-        "url": "https://pollo.ai/hub/best-talking-head-video-editors",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "7abdb128ea5f162e5a1318a250d8ed38a677f282",
-        "url": "https://pollo.ai/hub/best-talking-head-tools-in-chatgpt",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "b62179f4ca08f09334e9b9165617dfa82394de92",
-        "url": "https://pollo.ai/hub/image-to-video-prompts-for-creators",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "bd1a39c25ba5e35d446cf2293c733abe20cbf342",
-        "url": "https://pollo.ai/hub/image-to-video-prompts-fun-creative",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "6a5d47065658aba47b663200af45bc451dde1d5e",
-        "url": "https://pollo.ai/hub/image-to-video-prompts-family-memories",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "7610d2b26d3847c5af84e9acc1f8ad694ef09e2d",
-        "url": "https://pollo.ai/hub/image-to-video-prompts",
-        "date": "Dec 11, 2026",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
       {
         "key": "002e43c0f90cffd9e2b5c771624294f07a6f53f4",
         "url": "https://pollo.ai/hub/best-midjourney-prompts",
@@ -394,45 +328,81 @@
         "url": "https://pollo.ai/hub/best-talking-head-video-templates",
         "date": "Dec 17, 2026",
         "reportedAt": "2026-12-18T06:28:51.132Z"
+      },
+      {
+        "key": "08a93157393a808fa9daed96aa514056f7706931",
+        "url": "https://pollo.ai/hub/midjourney-fashion-photography-prompts",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "e5fbcef20f9a0dbdaf8e096791bd67d8f03ff6a8",
+        "url": "https://pollo.ai/hub/midjourney-prompts-for-interior-design",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "07ffffe83cf25f46a053b9fde3af5e5c7d28246c",
+        "url": "https://pollo.ai/hub/midjourney-realistic-portrait-prompts",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "2932652cdceae09d2477e0b71f6f85b4a78db52c",
+        "url": "https://pollo.ai/hub/midjourney-couple-photo-prompts",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "81592d3eca38289ceb2dec18b5d4b2885a8f3c1d",
+        "url": "https://pollo.ai/hub/midjourney-negative-prompts",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "5a99d548ced5ea67422ed8bb7db90935f010a37d",
+        "url": "https://pollo.ai/hub/dreamina-vs-openart-vs-pollo-ai",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "1a3bbc119133551c4bf5cb3615a65d5c718400e5",
+        "url": "https://pollo.ai/hub/ai-model-benchmark-for-product-videos",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "9478f47d1a9c94bf9fcdf944707f09bae8818d2f",
+        "url": "https://pollo.ai/hub/midjourney-prompts-for-product-photography",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "3b6d6974b266713d00f7366658a37dc459ec5bee",
+        "url": "https://pollo.ai/hub/adobe-firefly-vs-canva-vs-pollo-ai",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "22de4b7f2e7a2048732ddaf14b40fb67b116a565",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-runway-vs-kling-ai",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "9f487da2edfbdf29f63393f2bcb54237b075b119",
+        "url": "https://pollo.ai/hub/krea-vs-leonardo-vs-pollo-ai",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "f1689399ea004fae1a20ecab5659af33ae27394c",
+        "url": "https://pollo.ai/hub/midjourney-prompts-for-ecommerce-and-ad-creatives",
+        "date": "Dec 18, 2026",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "23b71710acdf05bc0f449f8ed5a879068f2911eb",
-        "url": "https://higgsfield.ai/blog/how-to-turn-manga-into-anime-with-ai",
-        "date": "2026-12-11T01:34:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "a98ba6494b06b97794e032cc3df940853a20a8ee",
-        "url": "https://higgsfield.ai/blog/best-ai-video-translators",
-        "date": "2026-12-10T20:11:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "5461338fa1573e5039776a0b392a5c34abcb5e1c",
-        "url": "https://higgsfield.ai/blog/best-all-in-one-subscription-ai-images-video",
-        "date": "2026-12-10T18:34:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "ee031973c08fc98b25f2e8053f4c142907f1b231",
-        "url": "https://higgsfield.ai/blog/higgsfield-musical-cards",
-        "date": "2026-12-10T17:24:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "e4dddb75b6e6f37469b72145ba2e467c2aa8a161",
-        "url": "https://higgsfield.ai/blog/best-ai-video-generators-long-videos",
-        "date": "2026-12-10T16:23:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
-      {
-        "key": "41ff7fe8227a8fec1ff73822916766e7b7fbb8e8",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-10T16:23:00.000Z",
-        "reportedAt": "2026-12-11T16:18:31.474Z"
-      },
       {
         "key": "f01acea0c27f5687115c685622867e149e2acb78",
         "url": "https://higgsfield.ai/blog/how-to-make-real-estate-video-ads-with-ai",
@@ -552,6 +522,48 @@
         "url": "https://higgsfield.ai/blog/ai-video-prompts",
         "date": "2026-12-17T15:14:00.000Z",
         "reportedAt": "2026-12-18T06:28:51.132Z"
+      },
+      {
+        "key": "6be944df4687f8d792ac6b44211b9957f490ef22",
+        "url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+        "date": "2026-12-19T02:38:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "41a0f648b212afdb064a76f3e9a831f877575435",
+        "url": "https://higgsfield.ai/blog/higgsfield-chatgpt-for-marketing",
+        "date": "2026-12-18T18:28:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "bf1b7788d29638c031564066e26ad3ce52038c3a",
+        "url": "https://higgsfield.ai/blog/best-ai-photo-editors",
+        "date": "2026-12-18T17:18:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "90bf60fa473b6ae23471e8bf02da7913545d9fa6",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-18T17:18:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "642d55ca5924440bb9b2491c63f6c4f9412ab096",
+        "url": "https://higgsfield.ai/blog/how-to-make-videos-with-seedance-2-6",
+        "date": "2026-12-18T14:57:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "e936db4e65c76a4baf0da8c5cd66153b8b977fcc",
+        "url": "https://higgsfield.ai/blog/seedance-2-6-on-higgsfield",
+        "date": "2026-12-18T13:23:00.000Z",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "66f4aa2e256cbe69596748bdbf8ed92823655d37",
+        "url": "https://higgsfield.ai/blog/news",
+        "date": "2026-12-18",
+        "reportedAt": "2026-12-19T06:06:07.917Z"
       }
     ]
   }
