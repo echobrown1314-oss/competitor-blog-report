@@ -6,20 +6,7 @@
     "DataCamp": [],
     "WaveSpeed": [],
     "WeShop AI": [],
-    "Atlas Cloud": [
-      {
-        "key": "ec23ec369db642ae16b49a73dcdacaf51dbb697b",
-        "url": "https://www.atlascloud.ai/blog/case-studies/open-vs-closed-ai-models-2026",
-        "date": "2026-12-11T18:27:47.983Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "050c0001774a7de125eb73038bc1b0dcbf18ae8d",
-        "url": "https://www.atlascloud.ai/blog/case-studies/ai-media-trends-november-2026",
-        "date": "2026-12-11T18:27:47.299Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      }
-    ],
+    "Atlas Cloud": [],
     "TopMediai": [],
     "JXP": [],
     "Pollo AI": [
@@ -404,60 +391,6 @@
     ],
     "Higgsfield": [
       {
-        "key": "f01acea0c27f5687115c685622867e149e2acb78",
-        "url": "https://higgsfield.ai/blog/how-to-make-real-estate-video-ads-with-ai",
-        "date": "2026-12-12T13:53:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "eb568309d19fef173a225b2db79c986d1e014c6e",
-        "url": "https://higgsfield.ai/blog/ai-video-production-workflow-social-media-agencies",
-        "date": "2026-12-12T11:06:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "22696ef985fd68d33325978df2398b51246a2d98",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-12T11:06:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "5efd4cba20845d2522eb67c29e4e76017df1bb95",
-        "url": "https://higgsfield.ai/blog/keep-ai-character-consistent",
-        "date": "2026-12-12T09:57:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "c1f1c87112e16fa8210b310637b06205b5f35200",
-        "url": "https://higgsfield.ai/blog/best-ai-video-editing-tools-professionals-2026",
-        "date": "2026-12-11T20:57:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "9dab07220d7b615320dcc85bddab190a86151490",
-        "url": "https://higgsfield.ai/blog/why-ai-video-generations-fail",
-        "date": "2026-12-11T19:00:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "225f94ae26f70d273e47232a824c9a4f3e7e1faa",
-        "url": "https://higgsfield.ai/blog/credits-vs-unlimited-ai-video-generation",
-        "date": "2026-12-11T17:55:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "919f0bac8f92cf34900cc2f2a19610bfdbcb078a",
-        "url": "https://higgsfield.ai/blog/soungyun-park-woojin-park-mute",
-        "date": "2026-12-11T16:22:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
-        "key": "793297a31c68ff63079ab650fe70cd7ebfedd0c7",
-        "url": "https://higgsfield.ai/blog/creatorstories",
-        "date": "2026-12-11T16:22:00.000Z",
-        "reportedAt": "2026-12-12T15:32:17.370Z"
-      },
-      {
         "key": "1145f4176dd8c8baf6d06ac9fe2554ca2ea9b5a1",
         "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
         "date": "2026-12-12T17:53:00.000Z",
@@ -564,6 +497,36 @@
         "url": "https://higgsfield.ai/blog/news",
         "date": "2026-12-18",
         "reportedAt": "2026-12-19T06:06:07.917Z"
+      },
+      {
+        "key": "9154baac0b0cd224eb909a5397c1f0c4985cb4d5",
+        "url": "https://higgsfield.ai/blog/ai-tiktok-pipeline-2026",
+        "date": "2026-12-20T22:48:00.000Z",
+        "reportedAt": "2026-12-20T06:10:25.189Z"
+      },
+      {
+        "key": "930e089705b4670fe34856114972311099d78fe3",
+        "url": "https://higgsfield.ai/blog/how-to-make-anime-videos",
+        "date": "2026-12-20T22:28:00.000Z",
+        "reportedAt": "2026-12-20T06:10:25.189Z"
+      },
+      {
+        "key": "360081278598f288c1de992ad31186a3409e0e95",
+        "url": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video",
+        "date": "2026-12-19T18:30:00.000Z",
+        "reportedAt": "2026-12-20T06:10:25.189Z"
+      },
+      {
+        "key": "32e76f3095870f258b6d403181ed36f423bbcb40",
+        "url": "https://higgsfield.ai/blog/ai-video-api-pricing-vs-subscriptions",
+        "date": "2026-12-19T15:11:00.000Z",
+        "reportedAt": "2026-12-20T06:10:25.189Z"
+      },
+      {
+        "key": "6b0747e1bf6158505ad2760cc00055d5acc98918",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-19T14:34:00.000Z",
+        "reportedAt": "2026-12-20T06:10:25.189Z"
       }
     ]
   }
