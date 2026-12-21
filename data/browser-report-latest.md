@@ -1,12 +1,18 @@
 # 竞品博客监测日报
 
-生成时间：2026/12/20 14:10（上海）
+生成时间：2026/12/21 15:10（上海）
 
-新增文章总数：5
+新增文章总数：11
 
-## Higgsfield（5）
-- [How to Build an AI-Powered TikTok Content Pipeline (Step by Step)](https://higgsfield.ai/blog/ai-tiktok-pipeline-2026) | 2026-12-20T22:48:00.000Z
-- [How to Make AI Anime Videos](https://higgsfield.ai/blog/how-to-make-anime-videos) | 2026-12-20T22:28:00.000Z
-- [How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide](https://higgsfield.ai/blog/kling-4-5-multi-shot-video) | 2026-12-19T18:30:00.000Z
-- [AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale](https://higgsfield.ai/blog/ai-video-api-pricing-vs-subscriptions) | 2026-12-19T15:11:00.000Z
-- [Comparisons — articles from the Higgsfield blog](https://higgsfield.ai/blog/Comparisons) | 2026-12-19T14:34:00.000Z
+## Pollo AI（11）
+- [Just a moment...](https://pollo.ai/hub/midjourney-v8-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/best-descript-alternative-in-chatgpt) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/seedream-5-5-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/nano-banana-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/nano-banana-2-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/nano-banana-2-1-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/gpt-image-2-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/gpt-image-2-6-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/gpt-image-2-5-prompts) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/gemini-photo-editing-prompt) | Dec 21, 2026
+- [Just a moment...](https://pollo.ai/hub/chatgpt-photo-editing-prompts) | Dec 21, 2026
