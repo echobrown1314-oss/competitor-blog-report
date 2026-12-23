@@ -18,78 +18,6 @@
     "JXP": [],
     "Pollo AI": [
       {
-        "key": "200c5a56137ca4ff650730ae18c6e481da887a5c",
-        "url": "https://pollo.ai/hub/pixverse-v7-tutorial",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "ac6e4c3210187e39de06c2ae5ab62e57e1190d34",
-        "url": "https://pollo.ai/hub/best-pixverse-v7-prompts",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "bab35eadaebfdb96bff66f38c1d063c6512a45e7",
-        "url": "https://pollo.ai/hub/kling-4-5-tutorial",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "2d4c111cc3fb2de3fec5cfda9616f728ab91960e",
-        "url": "https://pollo.ai/hub/pixverse-v7-overview",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "d952d641560f2fa53c5b01cdb0f773cd95b2e6e2",
-        "url": "https://pollo.ai/hub/kling-4-5-overview",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "a53ee95f4bcced7fd80b56583417114ee1d39680",
-        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-claude",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "99d9cbedafefd2560815ece8bdf9c10587c8a8f6",
-        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-chatgpt",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "3837baedcd79a273ea5cf8669a77ba88bb0b138c",
-        "url": "https://pollo.ai/hub/best-chatgpt-plugins-for-video",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "229c95b5fdec2fe975da243ecc07baaf50c94628",
-        "url": "https://pollo.ai/hub/best-claude-plugins-for-video",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "bd1c0cfc0e2341843f9afc96e55237789195f4ab",
-        "url": "https://pollo.ai/hub/can-claude-generate-images",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "9c1f48780f6b27777ae97109d039e79e666ee1e3",
-        "url": "https://pollo.ai/hub/can-claude-generate-videos",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "8e539ddcc88f42a243107f5fc47ab2a908388983",
-        "url": "https://pollo.ai/hub/best-higgsfield-alternative-chatgpt-claude",
-        "date": "Dec 15, 2026",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
         "key": "7c51929dc7955339da2595d6181cf60fc4a4b2f9",
         "url": "https://pollo.ai/hub/what-is-seedance-2-6",
         "date": "Dec 16, 2026",
@@ -406,27 +334,39 @@
         "url": "https://pollo.ai/hub/text-to-video-prompts",
         "date": "Dec 21, 2026",
         "reportedAt": "2026-12-22T07:29:40.985Z"
+      },
+      {
+        "key": "46acda82e9ccb627f2cf71ceaeef8f092c8243ac",
+        "url": "https://pollo.ai/hub/how-to-turn-one-product-photo-into-ecommerce-images-and-videos-in-chatgpt",
+        "date": "Dec 23, 2026",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "89ccee930ee6ba86b2deabe1a97732c7bd39e917",
+        "url": "https://pollo.ai/hub/how-to-create-ugc-video-ads-in-chatgpt",
+        "date": "Dec 23, 2026",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "f5a5c2ac83df31d752430f79c3ac9ca00a40a575",
+        "url": "https://pollo.ai/hub/product-photos-to-lifestyle-images-prompts",
+        "date": "Dec 23, 2026",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "df37b9477785bb04418e2caa46aca14df084c06c",
+        "url": "https://pollo.ai/hub/text-to-video-prompts",
+        "date": "Dec 23, 2026",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "1b5f39c0b3609f8b8165c703c4cb894a73ec08eb",
+        "url": "https://pollo.ai/hub/how-to-create-product-video-ads-in-claude",
+        "date": "Dec 22, 2026",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "136cdffaa24cebd1ddbe5c920a2ab7ce4f3e6ae2",
-        "url": "https://higgsfield.ai/blog/best-ways-to-use-kling-4-5",
-        "date": "2026-12-15T16:46:00.000Z",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "9fa6affb392f3cffed7acdb9c70d333d65108879",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-15T16:46:00.000Z",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
-      {
-        "key": "297ab72ad1c454a0f46452df4763213261019ff1",
-        "url": "https://higgsfield.ai/blog/best-openart-alternatives-2027",
-        "date": "2026-12-15T16:04:00.000Z",
-        "reportedAt": "2026-12-15T20:15:09.822Z"
-      },
       {
         "key": "2cb359ca8bc0a60e4444380cb9289f3bf099aac9",
         "url": "https://higgsfield.ai/blog/best-ways-to-access-meta-muse",
@@ -564,6 +504,24 @@
         "url": "https://higgsfield.ai/blog/best-grok-image-alternatives",
         "date": "2026-12-21T22:27:00.000Z",
         "reportedAt": "2026-12-22T07:29:40.985Z"
+      },
+      {
+        "key": "5e338cd09441bcce21a93ce7efde4ff6dc4d321e",
+        "url": "https://higgsfield.ai/blog/best-ai-image-background-removers",
+        "date": "2026-12-23T00:02:00.000Z",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "4bdd8fbe6a8d061d8b2837e347bf03b1d13017e7",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-23T00:02:00.000Z",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "4e31cfc3e0692044b85163879021b4ce7e3764b9",
+        "url": "https://higgsfield.ai/blog/best-platforms-to-use-nano-banana-3",
+        "date": "2026-12-22T23:07:00.000Z",
+        "reportedAt": "2026-12-23T07:09:14.022Z"
       }
     ]
   }
