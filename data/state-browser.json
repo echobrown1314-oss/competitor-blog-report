@@ -1,7 +1,14 @@
 {
   "reported": {
     "LitMedia": [],
-    "MindVideo": [],
+    "MindVideo": [
+      {
+        "key": "de0ae56c212d053f95df1ecdda6bcf127c4aad59",
+        "url": "https://www.mindvideo.ai/blog/new-year-ai-photo-prompts/",
+        "date": "2026-12-23",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      }
+    ],
     "Topview": [],
     "DataCamp": [],
     "WaveSpeed": [],
@@ -13,100 +20,16 @@
         "url": "https://www.topmediai.com/video-tips/best-dance-music-videos/",
         "date": "2026-12-22T14:29:40+08:00",
         "reportedAt": "2026-12-22T07:29:40.985Z"
+      },
+      {
+        "key": "d07b411125a6bf893ae4fa9ffce2c0178c272f3a",
+        "url": "https://www.topmediai.com/video-tips/how-to-make-a-video-with-pictures-and-music/",
+        "date": "2026-12-23T16:15:39+08:00",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
       }
     ],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "7c51929dc7955339da2595d6181cf60fc4a4b2f9",
-        "url": "https://pollo.ai/hub/what-is-seedance-2-6",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "6ec08a49b7c461b18ebad892da010ef6f1ff7e6d",
-        "url": "https://pollo.ai/hub/seedance-2-6-v-s-seedance-2-5",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "26ddb8b0c8ac5418064885e16aa32c427752e31b",
-        "url": "https://pollo.ai/hub/how-to-use-seedance-2-6",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "287fdc1b35d49bc7ef98d65a19149b9f2945cbc8",
-        "url": "https://pollo.ai/hub/seedance-2-6-best-use-cases",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "8731ece80367718df84104a5732c001977a4bf98",
-        "url": "https://pollo.ai/hub/best-magi-2-prompts",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "67a82c7ad323539dbb7e6314f645551f497db36c",
-        "url": "https://pollo.ai/hub/best-kling-4-5-prompts",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "ec0526e0772092cb22a28fb0887d46753b229ff2",
-        "url": "https://pollo.ai/hub/seedance-2-6-vs-kling-4-5",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "289e12de8533050ef7cd501360455a0568a70525",
-        "url": "https://pollo.ai/hub/how-to-create-multi-scene-films-in-chatgpt",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "d59cc69b0472ebe2fea76e89f3337b6ce4f3803d",
-        "url": "https://pollo.ai/hub/best-seedance-2-6-prompts",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "68e7d2b6ab960cffa8e6559aa905ee355b738c99",
-        "url": "https://pollo.ai/hub/best-topview-ai-alternatives",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "fc4be1b2db08ab70a120f7d910c12d1f2b56815a",
-        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-claude",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "30919f0525e5f8903acc3df80716797de854e093",
-        "url": "https://pollo.ai/hub/how-to-use-kling-4-5-in-chatgpt",
-        "date": "Dec 16, 2026",
-        "reportedAt": "2026-12-16T12:18:32.249Z"
-      },
-      {
-        "key": "3aaaf880b9cdede0b638f4f2f1e73abf528c7742",
-        "url": "https://pollo.ai/hub/how-to-create-narrated-explainer-video-in-chatgpt",
-        "date": "Dec 17, 2026",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "89283a7c48281e1261512cd063a0c3aa5ee86989",
-        "url": "https://pollo.ai/hub/ugc-video-ad-prompts-ecommerce-brands",
-        "date": "Dec 17, 2026",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "43511131e67ff540a376b5cde7d39d9f1c643f18",
-        "url": "https://pollo.ai/hub/how-to-use-seedance-2-6",
-        "date": "Dec 17, 2026",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
       {
         "key": "09534d51a78acbbaf03c255681891bbcd96b5ced",
         "url": "https://pollo.ai/hub/text-to-video-prompts-tiktok-reels-youtube-shorts",
@@ -364,39 +287,81 @@
         "url": "https://pollo.ai/hub/how-to-create-product-video-ads-in-claude",
         "date": "Dec 22, 2026",
         "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "3fcd2de90e7b2bd4ce77fcf1e89fa3a153df42a8",
+        "url": "https://pollo.ai/hub/how-to-create-product-photos-and-videos-in-claude",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "82e937e9b24184ea33f855c68b93f90cfd9a0ce3",
+        "url": "https://pollo.ai/hub/ai-video-prompts-for-mcp",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "a36890069c18d0592321e64068870d8b94d4ff33",
+        "url": "https://pollo.ai/hub/character-consistency-prompt-formulas-multiple-scenes",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "dd70035803f633b3ef09ca938440e7af0de2d54a",
+        "url": "https://pollo.ai/hub/ai-video-models-comparison",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "6299d06a8d1d306f2183ef4a2d1869fd44f51511",
+        "url": "https://pollo.ai/hub/ai-image-models-comparison",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "1c2d0c21f0a06f65f66c20e03865a8dca992960e",
+        "url": "https://pollo.ai/hub/midjourney-fashion-photography-prompts",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "2629262d0fc47fb1e6c0a0e0a6e72fd65ce621ca",
+        "url": "https://pollo.ai/hub/midjourney-prompts-for-interior-design",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "eec0a88313061ac9a8f4864099c061f637438468",
+        "url": "https://pollo.ai/hub/midjourney-realistic-portrait-prompts",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "da9ab92653eb4100a563d3523667cded17b84b6b",
+        "url": "https://pollo.ai/hub/midjourney-couple-photo-prompts",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "848192e8731ace076478ab3e8ad7afe731544702",
+        "url": "https://pollo.ai/hub/midjourney-v8-prompts",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "a557f483347d04a879636763396be52fbe990193",
+        "url": "https://pollo.ai/hub/best-descript-alternative-in-chatgpt",
+        "date": "Dec 24, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
+      },
+      {
+        "key": "a25b435f4a93980ec7f5ed857539c200c1e2a8c9",
+        "url": "https://pollo.ai/hub/how-to-make-video-ads-with-gpt-astra",
+        "date": "Dec 23, 2026",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "2cb359ca8bc0a60e4444380cb9289f3bf099aac9",
-        "url": "https://higgsfield.ai/blog/best-ways-to-access-meta-muse",
-        "date": "2026-12-16T23:13:00.000Z",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "25fc0a72bee19ec64f66f0043345beec52f92cd3",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-16T23:13:00.000Z",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "f2aa042c7c39dc885c1fb68e57981ba35ca9fbb8",
-        "url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield",
-        "date": "2026-12-16T19:43:00.000Z",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "e131d6c62f8149a3a7f800a0e25ae391f8eb7583",
-        "url": "https://higgsfield.ai/blog/how-to-generate-ai-videos-and-images-in-cursor-and-codex",
-        "date": "2026-12-16T17:22:00.000Z",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
-      {
-        "key": "1914efe8c9b68945d012d70bf84f36c08350125b",
-        "url": "https://higgsfield.ai/blog/best-krea-alternatives",
-        "date": "2026-12-16T17:01:00.000Z",
-        "reportedAt": "2026-12-17T07:10:00.801Z"
-      },
       {
         "key": "1cb10dc9186a233a6cdd0fc451d0a4e2eaca7a9f",
         "url": "https://higgsfield.ai/blog/how-to-make-an-ai-movie-trailer",
@@ -522,6 +487,12 @@
         "url": "https://higgsfield.ai/blog/best-platforms-to-use-nano-banana-3",
         "date": "2026-12-22T23:07:00.000Z",
         "reportedAt": "2026-12-23T07:09:14.022Z"
+      },
+      {
+        "key": "30f696baea40210c82908de0521381b90baf47e5",
+        "url": "https://higgsfield.ai/blog/how-to-make-product-photos-with-ai",
+        "date": "2026-12-23T23:15:00.000Z",
+        "reportedAt": "2026-12-24T07:20:50.655Z"
       }
     ]
   }
