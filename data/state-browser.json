@@ -37,72 +37,6 @@
     "JXP": [],
     "Pollo AI": [
       {
-        "key": "2feb025d1be6341ed2d3cc883a5fcd7d2d7a5c7a",
-        "url": "https://pollo.ai/hub/midjourney-v8-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "1b796591452760751e4ba88df199ee3a3cd09583",
-        "url": "https://pollo.ai/hub/best-descript-alternative-in-chatgpt",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "1596eaf026516033bf5d5b1509c1424467c5fc20",
-        "url": "https://pollo.ai/hub/seedream-5-5-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "883c2c5f12e243940afe38f64faf4d4f83257522",
-        "url": "https://pollo.ai/hub/nano-banana-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "538a6ab177dadfa38176820c385600230e47678a",
-        "url": "https://pollo.ai/hub/nano-banana-2-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "5ffbd5aeebc4b39025f40488883ff117e17f0f1b",
-        "url": "https://pollo.ai/hub/nano-banana-2-1-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "2b0553737c9ad101d544a613068908c7ece90ec2",
-        "url": "https://pollo.ai/hub/gpt-image-2-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "8b8e9e4153d4d98ba5d89b63936bb9415c0c745a",
-        "url": "https://pollo.ai/hub/gpt-image-2-6-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "356efa677ea1f74cdd0b76f68554600e8eb64e5f",
-        "url": "https://pollo.ai/hub/gpt-image-2-5-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "6b81f44115f6ac800acf5fc418adf35a3d7955b4",
-        "url": "https://pollo.ai/hub/gemini-photo-editing-prompt",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
-        "key": "7499e6c0881958e2308edb7da4f2ae9b94440442",
-        "url": "https://pollo.ai/hub/chatgpt-photo-editing-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-21T07:10:33.930Z"
-      },
-      {
         "key": "043a7332578f65104a87f2f5f955f83ff7101f5c",
         "url": "https://pollo.ai/hub/character-consistency-prompt-formulas-multiple-scenes",
         "date": "Dec 22, 2026",
@@ -293,6 +227,54 @@
         "url": "https://pollo.ai/hub/pollo-ai-vs-google-veo",
         "date": "Dec 25, 2026",
         "reportedAt": "2026-12-26T07:12:03.771Z"
+      },
+      {
+        "key": "bd37e2377bd6243bee7c977ab02a55908ba3081d",
+        "url": "https://pollo.ai/hub/how-to-create-an-ad-campaign-in-claude",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "54c6c9243e4fca4655a2c8955317bbd303c14f2d",
+        "url": "https://pollo.ai/hub/how-to-use-wan-3-0-in-chatgpt",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "e87f9a2a6db3f0a6e5ebf43293d4f6fa7e4a9d76",
+        "url": "https://pollo.ai/hub/how-to-change-photo-background-color-with-ai",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "f81ca56d88b83e371bf0b6941619aff897df40a4",
+        "url": "https://pollo.ai/hub/how-to-fix-lighting-in-a-photo-with-ai",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "cfffcd0c3574ca4e784ddaf4d62616ceb64e1f0e",
+        "url": "https://pollo.ai/hub/ai-model-benchmark-for-character-consistency",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "65016f81439386beeadbee28c31ada28fe438f00",
+        "url": "https://pollo.ai/hub/best-google-veo-alternatives",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "da0780b56efb8e9d561a7b2f6ac69a1b0357550a",
+        "url": "https://pollo.ai/hub/ai-video-prompts-for-mcp",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "16dd5ece218d2f769ee9b57ded8802ab0e304bdb",
+        "url": "https://pollo.ai/hub/how-to-make-video-ads-with-gpt-astra",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-28T07:59:36.264Z"
       }
     ],
     "Higgsfield": [
