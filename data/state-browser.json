@@ -16,12 +16,6 @@
     "Atlas Cloud": [],
     "TopMediai": [
       {
-        "key": "d6d4f8e010f24497f3bdef4f91ec16d159970d6e",
-        "url": "https://www.topmediai.com/video-tips/best-dance-music-videos/",
-        "date": "2026-12-22T14:29:40+08:00",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
         "key": "d07b411125a6bf893ae4fa9ffce2c0178c272f3a",
         "url": "https://www.topmediai.com/video-tips/how-to-make-a-video-with-pictures-and-music/",
         "date": "2026-12-23T16:15:39+08:00",
@@ -36,24 +30,6 @@
     ],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "043a7332578f65104a87f2f5f955f83ff7101f5c",
-        "url": "https://pollo.ai/hub/character-consistency-prompt-formulas-multiple-scenes",
-        "date": "Dec 22, 2026",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
-        "key": "44287f79a8e433f438e168e7f0c3fb1bbe07da11",
-        "url": "https://pollo.ai/hub/product-photos-to-lifestyle-images-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
-        "key": "1eba73608fe97335d93b5e72e54b4988d6038233",
-        "url": "https://pollo.ai/hub/text-to-video-prompts",
-        "date": "Dec 21, 2026",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
       {
         "key": "46acda82e9ccb627f2cf71ceaeef8f092c8243ac",
         "url": "https://pollo.ai/hub/how-to-turn-one-product-photo-into-ecommerce-images-and-videos-in-chatgpt",
@@ -275,33 +251,81 @@
         "url": "https://pollo.ai/hub/how-to-make-video-ads-with-gpt-astra",
         "date": "Dec 28, 2026",
         "reportedAt": "2026-12-28T07:59:36.264Z"
+      },
+      {
+        "key": "5e4b47f03434c77e40aff1bb095e9da17f7141a4",
+        "url": "https://pollo.ai/hub/sora-2-in-claude",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "a8f480060b7bbae018bb050f38e8cf7191754bfd",
+        "url": "https://pollo.ai/hub/can-you-use-hyperframes-with-claude",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "e1b3ae541d4274a506b04d509244ead0debec3e7",
+        "url": "https://pollo.ai/hub/real-estate-ai-video-models-test",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "951584c93fb74b2801de87cd276db550d3118cee",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-pika",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "56a7e67df1e836f6ad02608e92931a8f76ee569f",
+        "url": "https://pollo.ai/hub/pollo-ai-vs-luma-ai",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "4245c0a6fad50340dc44b654ab71afcf2c9c31e8",
+        "url": "https://pollo.ai/hub/edit-text-in-image",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "453ed144d5e21859065a2ad7c8a2c5d37251703b",
+        "url": "https://pollo.ai/hub/how-to-make-your-photos-look-professional",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "e7cc2834abd3eb570438dd11f65c0709545b5698",
+        "url": "https://pollo.ai/hub/how-to-change-color-of-object-in-photo-with-ai",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "1f68b51e02259b6dc020dcd4b2ac7ab3fd4a1650",
+        "url": "https://pollo.ai/hub/best-photo-editing-software-for-beginners",
+        "date": "Dec 29, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "c919bfbfa6cb30a644a1e46195042a2c08b12268",
+        "url": "https://pollo.ai/hub/how-to-create-consistent-ai-characters-in-claude",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "86dd07fdd4f87d984dfa8a02c1a35737597ae701",
+        "url": "https://pollo.ai/hub/prompt-to-improve-image-quality",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "ffed7d3961770785cf8460b7e787b11f952962be",
+        "url": "https://pollo.ai/hub/gemini-photo-prompts-for-girls",
+        "date": "Dec 28, 2026",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "4fcb0187a4f41f95aa3b0c3fdbe17b36e336d5d1",
-        "url": "https://higgsfield.ai/blog/video-ads-small-business-ai",
-        "date": "2026-12-22T14:46:00.000Z",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
-        "key": "836ea376d3dde6c68a7372ff2fe238c786b59806",
-        "url": "https://higgsfield.ai/blog/best-ai-anime-generators",
-        "date": "2026-12-21T23:09:00.000Z",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
-        "key": "e6dcc9897f4176d49487d45ccf42f6d8cd05a53a",
-        "url": "https://higgsfield.ai/blog/Comparisons",
-        "date": "2026-12-21T23:09:00.000Z",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
-      {
-        "key": "96ec5e31ab8aa89bded371182655ea1ecc527647",
-        "url": "https://higgsfield.ai/blog/best-grok-image-alternatives",
-        "date": "2026-12-21T22:27:00.000Z",
-        "reportedAt": "2026-12-22T07:29:40.985Z"
-      },
       {
         "key": "5e338cd09441bcce21a93ce7efde4ff6dc4d321e",
         "url": "https://higgsfield.ai/blog/best-ai-image-background-removers",
@@ -427,6 +451,36 @@
         "url": "https://higgsfield.ai/blog/nano-banana-3-prompt-guide",
         "date": "2026-12-26T12:36:00.000Z",
         "reportedAt": "2026-12-27T07:04:30.434Z"
+      },
+      {
+        "key": "1b0f62b0f2f9a145d629990f598e5662467f46fb",
+        "url": "https://higgsfield.ai/blog/higgsfield-vs-kling-2026",
+        "date": "2026-12-29T17:19:00.000Z",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "0d44500932396f80460ee50561805718ff9a2754",
+        "url": "https://higgsfield.ai/blog/best-free-ai-video-generators",
+        "date": "2026-12-29T00:17:30.937Z",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "b64ade25cfb454c1d72738296d5204dd8b24fa74",
+        "url": "https://higgsfield.ai/blog/Comparisons",
+        "date": "2026-12-29T00:17:30.937Z",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "2d31feb0960f4e57308a197a40396d0d0259542b",
+        "url": "https://higgsfield.ai/blog/how-to-master-ai-filmmaking",
+        "date": "2026-12-28T22:18:32.887Z",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
+      },
+      {
+        "key": "34edc705f27b4a4359d34b30ed4d53e99cd5ffaf",
+        "url": "https://higgsfield.ai/blog/higgsfield-unlimited-models-mcp",
+        "date": "2026-12-28T15:47:00.000Z",
+        "reportedAt": "2026-12-29T08:13:06.550Z"
       }
     ]
   }
