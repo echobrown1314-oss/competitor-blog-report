@@ -1,26 +1,56 @@
 {
   "reported": {
     "LitMedia": [],
-    "MindVideo": [
-      {
-        "key": "de0ae56c212d053f95df1ecdda6bcf127c4aad59",
-        "url": "https://www.mindvideo.ai/blog/new-year-ai-photo-prompts/",
-        "date": "2026-12-23",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      }
-    ],
+    "MindVideo": [],
     "Topview": [],
     "DataCamp": [],
-    "WaveSpeed": [],
+    "WaveSpeed": [
+      {
+        "key": "d555f50bbbbba74a6000525545c8a7851399664f",
+        "url": "https://wavespeed.ai/blog/posts/2-model-trainers-now-live-on-wavespeedal-train-your-own-wan-or-flux-for-lora/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "42f6eaf907bca65b335eee261ad53ae02c4839c4",
+        "url": "https://wavespeed.ai/blog/posts/best-text-to-video-api-2026/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "405bca1da17333f24dfd950500c6614fc2383785",
+        "url": "https://wavespeed.ai/blog/posts/blog-z-image-turbo-lora-guide/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "e7ff1be697775af187f7a7e44b6f47802ba3bc57",
+        "url": "https://wavespeed.ai/blog/posts/complete-guide-ai-image-apis-2026/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "46524a8055aa4fcdc14d416326e0d9f2aeecf3bc",
+        "url": "https://wavespeed.ai/blog/posts/complete-guide-ai-video-apis-2026/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "0b00f5575187457aeeb8b08cceb8b53d8cd0eae2",
+        "url": "https://wavespeed.ai/blog/posts/kling-2-0-complete-guide-2026/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "9648b068831c0bf2007ab1bed1599f3c1d2cb267",
+        "url": "https://wavespeed.ai/blog/posts/wan-2-6-complete-guide-2026/",
+        "date": "2026-12-30",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      }
+    ],
     "WeShop AI": [],
     "Atlas Cloud": [],
     "TopMediai": [
-      {
-        "key": "d07b411125a6bf893ae4fa9ffce2c0178c272f3a",
-        "url": "https://www.topmediai.com/video-tips/how-to-make-a-video-with-pictures-and-music/",
-        "date": "2026-12-23T16:15:39+08:00",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
       {
         "key": "a05043a2b0332da6f32c6b37ae3474403b43e076",
         "url": "https://www.topmediai.com/video-tips/ai-video-character-consistency-workflow/",
@@ -30,78 +60,6 @@
     ],
     "JXP": [],
     "Pollo AI": [
-      {
-        "key": "3fcd2de90e7b2bd4ce77fcf1e89fa3a153df42a8",
-        "url": "https://pollo.ai/hub/how-to-create-product-photos-and-videos-in-claude",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "82e937e9b24184ea33f855c68b93f90cfd9a0ce3",
-        "url": "https://pollo.ai/hub/ai-video-prompts-for-mcp",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "a36890069c18d0592321e64068870d8b94d4ff33",
-        "url": "https://pollo.ai/hub/character-consistency-prompt-formulas-multiple-scenes",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "dd70035803f633b3ef09ca938440e7af0de2d54a",
-        "url": "https://pollo.ai/hub/ai-video-models-comparison",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "6299d06a8d1d306f2183ef4a2d1869fd44f51511",
-        "url": "https://pollo.ai/hub/ai-image-models-comparison",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "1c2d0c21f0a06f65f66c20e03865a8dca992960e",
-        "url": "https://pollo.ai/hub/midjourney-fashion-photography-prompts",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "2629262d0fc47fb1e6c0a0e0a6e72fd65ce621ca",
-        "url": "https://pollo.ai/hub/midjourney-prompts-for-interior-design",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "eec0a88313061ac9a8f4864099c061f637438468",
-        "url": "https://pollo.ai/hub/midjourney-realistic-portrait-prompts",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "da9ab92653eb4100a563d3523667cded17b84b6b",
-        "url": "https://pollo.ai/hub/midjourney-couple-photo-prompts",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "848192e8731ace076478ab3e8ad7afe731544702",
-        "url": "https://pollo.ai/hub/midjourney-v8-prompts",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "a557f483347d04a879636763396be52fbe990193",
-        "url": "https://pollo.ai/hub/best-descript-alternative-in-chatgpt",
-        "date": "Dec 24, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
-      {
-        "key": "a25b435f4a93980ec7f5ed857539c200c1e2a8c9",
-        "url": "https://pollo.ai/hub/how-to-make-video-ads-with-gpt-astra",
-        "date": "Dec 23, 2026",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
       {
         "key": "0bca299ae9864457a9ac6d06b382c94c0f51cc52",
         "url": "https://pollo.ai/hub/ai-image-models-comparison",
@@ -329,15 +287,81 @@
         "url": "https://pollo.ai/hub/family-photo-prompts",
         "date": "Dec 29, 2026",
         "reportedAt": "2026-12-30T07:50:26.997Z"
+      },
+      {
+        "key": "75b79fd180c76c89deaba95479981e7f1001f8c1",
+        "url": "https://pollo.ai/hub/how-to-create-a-video-with-pollo-mcp",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "b81adaa1d177998aac5f1179db5a3542a6f25bb7",
+        "url": "https://pollo.ai/hub/how-to-sync-video-clips-to-music-beats",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "aba4324609775dd985ce578019187113966b1729",
+        "url": "https://pollo.ai/hub/how-to-plan-a-video-through-pollo-mcp",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "d77d526cb58a93bc7036d3139673e8a47bf789de",
+        "url": "https://pollo.ai/hub/how-to-remove-text-and-watermarks-from-photos",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "27906d1f9b5aee389f2e3d1b85e43f21a35cb455",
+        "url": "https://pollo.ai/hub/gpt-6-3-astra-videos",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "98548f3d5a0e2ac1b31c8e4bd28b037ffb9680b5",
+        "url": "https://pollo.ai/hub/professional-photo-prompts",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "b4eb975b15635ef88423ca97ec19c1262c371ff0",
+        "url": "https://pollo.ai/hub/chatgpt-portrait-prompts",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "4a4405ccfb36dab695da23830a4deb2acb923c85",
+        "url": "https://pollo.ai/hub/chatgpt-photo-editing-prompts-for-girls",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "eb87bc64bb4678dabc766070e2726b10992a1850",
+        "url": "https://pollo.ai/hub/chatgpt-hairstyle-prompts",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "03225a755d310b7ce5fad2121558a01b4b4b1bfb",
+        "url": "https://pollo.ai/hub/chatgpt-astrology-prompts",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "20e3c12a97a502719705249c7b1508c27bcbd2ee",
+        "url": "https://pollo.ai/hub/how-to-create-on-brand-social-media-content-in-chatgpt",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
+      },
+      {
+        "key": "63c5b6ee268b9ac0f5938dc64dddef5313571e98",
+        "url": "https://pollo.ai/hub/storyboard-to-video-in-claude-with-seedance-2-0",
+        "date": "Dec 31, 2026",
+        "reportedAt": "2026-12-31T07:54:19.411Z"
       }
     ],
     "Higgsfield": [
-      {
-        "key": "30f696baea40210c82908de0521381b90baf47e5",
-        "url": "https://higgsfield.ai/blog/how-to-make-product-photos-with-ai",
-        "date": "2026-12-23T23:15:00.000Z",
-        "reportedAt": "2026-12-24T07:20:50.655Z"
-      },
       {
         "key": "920a1a56edb8ef50cd2bb0cc160691941e745ee8",
         "url": "https://higgsfield.ai/blog/best-ai-video-makers-for-youtube",
